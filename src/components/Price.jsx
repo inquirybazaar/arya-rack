@@ -151,7 +151,7 @@ export default function Price() {
                 </span>
               </motion.div>
 
-              <motion.h1
+              <motion.h2
                 variants={fadeUp}
                 className="mt-5 text-[38px] font-extrabold leading-[1.08] tracking-tight text-[#10294b] sm:text-5xl xl:text-[52px]"
               >
@@ -159,7 +159,7 @@ export default function Price() {
                 <span className="block text-[#f36b0b]">
                   by Sizes
                 </span>
-              </motion.h1>
+              </motion.h2>
 
               <motion.div
                 variants={fadeUp}
