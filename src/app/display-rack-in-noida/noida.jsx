@@ -992,7 +992,7 @@ const projects = [
   { type: "Supermarket", title: "Gondola Supermarket Racks", detail: "Double-sided gondola shelving for organised aisle displays", image: "/product/Bright White Gondola Shelf Studio Shot.webp", slug: "double-sided-gondola-supermarket-rack" },
   { type: "Grocery", title: "Wall & Perforated-Panel Racks", detail: "Single-sided wall racks with perforated back panels", image: "/product/Perforated Pegboard Wall Panel.webp", slug: "perforated-back-panel-grocery-rack" },
   { type: "Bulk supply", title: "Heavy-Duty Display Racks", detail: "Custom rack sizes and bulk pricing for retail and dealer requirements", image: "/product/Heavy Duty Supermarket Storage Rack.webp", slug: "heavy-duty-supermarket-storage-rack" },
-  { type: "Produce", title: "Fruit & Vegetable Display Racks", detail: "Tiered displays that keep fresh produce visible and easy to reach", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp", slug: "fruit-and-vegetable-display-rack" },
+  { type: "Produce", title: "Fruit & Vegetable Display Racks", detail: "Tiered displays that keep fresh produce visible and easy to reach", image: "/product/Fruit-Vegetable-Display-Rack.webp", slug: "fruit-and-vegetable-display-rack" },
   { type: "Garment", title: "Garment & Clothing Racks", detail: "Flexible apparel displays for organized browsing", image: "/product/Four Way Garment Display Rack.webp", slug: "four-way-garment-display-rack" },
   { type: "Pharmacy", title: "Pharmacy Display Racks", detail: "Shelving layouts for clear product grouping and visibility", image: "/product/Pharmacy Gondola Display Rack.webp", slug: "pharmacy-gondola-display-rack" },
 ];

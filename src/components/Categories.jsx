@@ -44,17 +44,17 @@ const CATEGORIES = [
   },
   {
     title: "Books & Stationery Display Racks",
-    image: "/Books & Stationery Display.jpg",
+    image: "/Books-Stationery-Display.jpg",
     href: "/stationery-book-toy-display-racks",
   },
   {
     title: "Bakery & Confectionery Display Racks",
-    image: "/Bakery & Display Racks.jpg",
+    image: "/Bakery-Display-Racks.jpg",
     href: "/bakery-snacks-confectionery-display-racks",
   },
   {
     title: "Home & Kitchen Display Racks",
-    image: "/Home & Kitchen Display Racks.jpg",
+    image: "/Home-Kitchen-Display-Racks.jpg",
     href: "/products",
   },
 ];

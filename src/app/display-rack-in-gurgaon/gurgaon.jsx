@@ -1310,7 +1310,7 @@ const projects = [
     type: "Produce",
     title: "Fruit & Vegetable Display Racks",
     detail: "Tiered displays that keep fresh produce visible and easy to reach",
-    image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp",
+    image: "/product/Fruit-Vegetable-Display-Rack.webp",
     slug: "fruit-and-vegetable-display-rack",
   },
   {

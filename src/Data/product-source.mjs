@@ -24,7 +24,7 @@ export const CATEGORIES = [
     title: "Fruit & Vegetable Display Racks",
     icon: Apple,
     image: "/supermarket.webp",
-    href: "/fruit-vegetable-display-racks",
+    href: "product/fruit-vegetable-display-rack.webps",
   },
   {
     title: "Garment & Clothing Display Racks",
@@ -603,7 +603,7 @@ These display racks are intended for packaged food & fmcg. Retailers, dealers, s
       { title: "Heavy Duty Supermarket Storage Rack", slug: "heavy-duty-supermarket-storage-rack", image: "/product/Heavy Duty Supermarket Storage Rack.webp" },
       { title: "Wooden Finish Supermarket Rack", slug: "wooden-finish-supermarket-rack", image: "/product/Wooden Finish Supermarket Rack.webp" },
       { title: "Gravity Bin Dry Fruit Display Rack", slug: "gravity-bin-dry-fruit-display-rack", image: "/product/Gravity Bin Dry Fruit Display Rack.webp" },
-      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
     ],
   },
   {
@@ -688,7 +688,7 @@ These display racks are intended for backstore inventory, cartons and bulk stock
     relatedProducts: [
       { title: "Wooden Finish Supermarket Rack", slug: "wooden-finish-supermarket-rack", image: "/product/Wooden Finish Supermarket Rack.webp" },
       { title: "Gravity Bin Dry Fruit Display Rack", slug: "gravity-bin-dry-fruit-display-rack", image: "/product/Gravity Bin Dry Fruit Display Rack.webp" },
-      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Double Sided Gondola Supermarket Rack", slug: "double-sided-gondola-supermarket-rack", image: "/product/Bright White Gondola Shelf Studio Shot.webp" },
     ],
   },
@@ -773,7 +773,7 @@ These display racks are intended for premium & organic stores. Retailers, dealer
     // Related products (same category)
     relatedProducts: [
       { title: "Gravity Bin Dry Fruit Display Rack", slug: "gravity-bin-dry-fruit-display-rack", image: "/product/Gravity Bin Dry Fruit Display Rack.webp" },
-      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Double Sided Gondola Supermarket Rack", slug: "double-sided-gondola-supermarket-rack", image: "/product/Bright White Gondola Shelf Studio Shot.webp" },
       { title: "Single Sided Wall Gondola Rack", slug: "single-sided-wall-gondola-rack", image: "/product/Single Sided Wall Gondola Rack.webp" },
     ],
@@ -858,7 +858,7 @@ These display racks are intended for dry fruits & bulk foods. Retailers, dealers
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Rice & Pulses Bin Display Rack", slug: "rice-and-pulses-bin-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Double Sided Gondola Supermarket Rack", slug: "double-sided-gondola-supermarket-rack", image: "/product/Bright White Gondola Shelf Studio Shot.webp" },
       { title: "Single Sided Wall Gondola Rack", slug: "single-sided-wall-gondola-rack", image: "/product/Single Sided Wall Gondola Rack.webp" },
       { title: "End Cap Gondola Display Rack", slug: "end-cap-gondola-display-rack", image: "/product/End Cap Gondola Display Rack.webp" },
@@ -960,7 +960,7 @@ These display racks are intended for loose grains & staples. Retailers, dealers,
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "product/Fruit%20&%20Vegetable%20Display%20Rack.webp",
+    image: "product/Fruit-Vegetable-Display-Rack.webp",
     gallery: ["/images/products/fruit-and-vegetable-display-rack.webp"],
 
     // Hero short description
@@ -1120,7 +1120,7 @@ These display racks are intended for fruit shops & supermarkets. Retailers, deal
       { title: "Vegetable Display Stand", slug: "vegetable-display-stand", image: "/product/Vegetable Display Stand.webp" },
       { title: "Stainless Steel Vegetable Display Rack", slug: "stainless-steel-vegetable-display-rack", image: "/product/Stainless Steel Vegetable Display Rack.webp" },
       { title: "Basket Type Fruit Display Rack", slug: "basket-type-fruit-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
-      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "product/Fruit-Vegetable-Display-Rack.webp" },
     ],
   },
   {
@@ -1205,7 +1205,7 @@ These display racks are intended for organic & premium stores. Retailers, dealer
     relatedProducts: [
       { title: "Stainless Steel Vegetable Display Rack", slug: "stainless-steel-vegetable-display-rack", image: "/product/Stainless Steel Vegetable Display Rack.webp" },
       { title: "Basket Type Fruit Display Rack", slug: "basket-type-fruit-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
-      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Wall Mounted Vegetable Display Rack", slug: "wall-mounted-vegetable-display-rack", image: "/product/Wall Mounted Vegetable Display Rack.webp" },
     ],
   },
@@ -1290,7 +1290,7 @@ These display racks are intended for wet & fresh produce areas. Retailers, deale
     // Related products (same category)
     relatedProducts: [
       { title: "Basket Type Fruit Display Rack", slug: "basket-type-fruit-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
-      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Wall Mounted Vegetable Display Rack", slug: "wall-mounted-vegetable-display-rack", image: "/product/Wall Mounted Vegetable Display Rack.webp" },
       { title: "Onion & Potato Storage Display Rack", slug: "onion-and-potato-storage-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
     ],
@@ -1375,7 +1375,7 @@ These display racks are intended for fruit shops & mini marts. Retailers, dealer
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Island Fruit & Vegetable Display Table", slug: "island-fruit-and-vegetable-display-table", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Wall Mounted Vegetable Display Rack", slug: "wall-mounted-vegetable-display-rack", image: "/product/Wall Mounted Vegetable Display Rack.webp" },
       { title: "Onion & Potato Storage Display Rack", slug: "onion-and-potato-storage-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
       { title: "Stackable Vegetable Rack", slug: "stackable-vegetable-rack", image: "/product/Stackable Vegetable Rack.webp" },
@@ -1390,7 +1390,7 @@ These display racks are intended for fruit shops & mini marts. Retailers, dealer
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp",
+    image: "product/Fruit-Vegetable-Display-Rack.webp",
     gallery: ["/images/products/island-fruit-and-vegetable-display-table.webp"],
 
     // Hero short description
@@ -1464,7 +1464,7 @@ These display racks are intended for store centre fresh zone. Retailers, dealers
       { title: "Wall Mounted Vegetable Display Rack", slug: "wall-mounted-vegetable-display-rack", image: "/product/Wall Mounted Vegetable Display Rack.webp" },
       { title: "Onion & Potato Storage Display Rack", slug: "onion-and-potato-storage-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
       { title: "Stackable Vegetable Rack", slug: "stackable-vegetable-rack", image: "/product/Stackable Vegetable Rack.webp" },
-      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "product/Fruit-Vegetable-Display-Rack.webp" },
     ],
   },
   {
@@ -1549,7 +1549,7 @@ These display racks are intended for vegetable shops (wall side). Retailers, dea
     relatedProducts: [
       { title: "Onion & Potato Storage Display Rack", slug: "onion-and-potato-storage-display-rack", image: "/product/retail_rack_light_gray_square.webp" },
       { title: "Stackable Vegetable Rack", slug: "stackable-vegetable-rack", image: "/product/Stackable Vegetable Rack.webp" },
-      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Stepped Fruit Display Rack", slug: "stepped-fruit-display-rack", image: "/product/Stepped Fruit Display Rack.webp" },
     ],
   },
@@ -1634,7 +1634,7 @@ These display racks are intended for vegetable shops & kirana. Retailers, dealer
     // Related products (same category)
     relatedProducts: [
       { title: "Stackable Vegetable Rack", slug: "stackable-vegetable-rack", image: "/product/Stackable Vegetable Rack.webp" },
-      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Stepped Fruit Display Rack", slug: "stepped-fruit-display-rack", image: "/product/Stepped Fruit Display Rack.webp" },
       { title: "Vegetable Display Stand", slug: "vegetable-display-stand", image: "/product/Vegetable Display Stand.webp" },
     ],
@@ -1719,7 +1719,7 @@ These display racks are intended for mandi & vegetable vendors. Retailers, deale
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "/product/Fruit%20&%20Vegetable%20Display%20Rack.webp" },
+      { title: "Fruit & Vegetable Display Rack", slug: "fruit-and-vegetable-display-rack", image: "product/Fruit-Vegetable-Display-Rack.webp" },
       { title: "Stepped Fruit Display Rack", slug: "stepped-fruit-display-rack", image: "/product/Stepped Fruit Display Rack.webp" },
       { title: "Vegetable Display Stand", slug: "vegetable-display-stand", image: "/product/Vegetable Display Stand.webp" },
       { title: "Stainless Steel Vegetable Display Rack", slug: "stainless-steel-vegetable-display-rack", image: "/product/Stainless Steel Vegetable Display Rack.webp" },
@@ -2756,7 +2756,7 @@ These display racks are intended for footwear shops. Retailers, dealers, store p
       { title: "Glass & Acrylic Shelf Shoe Display Rack", slug: "glass-and-acrylic-shelf-shoe-display-rack", image: "/product/Glass%20%26%20Acrylic%20Shelf%20Shoe%20Display%20Rack.webp" },
       { title: "Shoe Display Rack", slug: "shoe-display-rack", image: "/product/Shoe Display Rack.webp" },
       { title: "Sports Shoe Display Rack", slug: "sports-shoe-display-rack", image: "/product/Sports Shoe Display Rack.webp" },
-      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/Ladies%20&%20Kids%20Footwear%20Display%20Rack.webp" },
+      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/ladies-and-kids-footwear-display-rack.webp" },
     ],
   },
   
@@ -2841,8 +2841,8 @@ These display racks are intended for boutique footwear stores. Retailers, dealer
     // Related products (same category)
     relatedProducts: [
       { title: "Sports Shoe Display Rack", slug: "sports-shoe-display-rack", image: "/product/Sports Shoe Display Rack.webp" },
-      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/Ladies%20&%20Kids%20Footwear%20Display%20Rack.webp" },
-      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/Slipper%20&%20Chappal%20Display%20Rack.webp" },
+      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/ladies-and-kids-footwear-display-rack.webp" },
+      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/slipper-and-chappal-display-rack.webp" },
       { title: "Socks Display Rack", slug: "socks-display-rack", image: "/product/Socks Display Rack.webp" },
     ],
   },
@@ -2926,8 +2926,8 @@ These display racks are intended for sports stores. Retailers, dealers, store pl
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/Ladies%20&%20Kids%20Footwear%20Display%20Rack.webp" },
-      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/Slipper%20&%20Chappal%20Display%20Rack.webp" },
+      { title: "Ladies & Kids Footwear Display Rack", slug: "ladies-and-kids-footwear-display-rack", image: "/product/ladies-and-kids-footwear-display-rack.webp" },
+      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/slipper-and-chappal-display-rack.webp" },
       { title: "Socks Display Rack", slug: "socks-display-rack", image: "/product/Socks Display Rack.webp" },
       { title: "Wall Mounted Shoe Display Rack", slug: "wall-mounted-shoe-display-rack", image: "/product/Wall Mounted Shoe Display Rack.webp" },
     ],
@@ -2941,8 +2941,8 @@ These display racks are intended for sports stores. Retailers, dealers, store pl
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Ladies%20&%20Kids%20Footwear%20Display%20Rack.webp",
-    gallery: ["/product/Ladies%20&%20Kids%20Footwear%20Display%20Rack.webp"],
+    image: "/product/ladies-and-kids-footwear-display-rack.webp",
+    gallery: ["/product/ladies-and-kids-footwear-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for ladies' sandals, heels, children's shoes and footwear sections. Custom configurations are available as per product and store requirements.",
@@ -3012,7 +3012,7 @@ These display racks are intended for ladies' sandals, heels, children's shoes an
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/Slipper%20&%20Chappal%20Display%20Rack.webp" },
+      { title: "Slipper & Chappal Display Rack", slug: "slipper-and-chappal-display-rack", image: "/product/slipper-and-chappal-display-rack.webp" },
       { title: "Socks Display Rack", slug: "socks-display-rack", image: "/product/Socks Display Rack.webp" },
       { title: "Wall Mounted Shoe Display Rack", slug: "wall-mounted-shoe-display-rack", image: "/product/Wall Mounted Shoe Display Rack.webp" },
       { title: "Floor Standing Shoe Display Rack", slug: "floor-standing-shoe-display-rack", image: "/product/Floor Standing Shoe Display Rack.webp" },
@@ -3027,8 +3027,8 @@ These display racks are intended for ladies' sandals, heels, children's shoes an
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Slipper%20&%20Chappal%20Display%20Rack.webp",
-    gallery: ["/product/Slipper%20&%20Chappal%20Display%20Rack.webp"],
+    image: "/product/slipper-and-chappal-display-rack.webp",
+    gallery: ["/product/slipper-and-chappal-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for footwear & general stores. Custom configurations are available as per product and store requirements.",
@@ -4048,7 +4048,7 @@ These display racks are intended for mobile shops. Retailers, dealers, store pla
     relatedProducts: [
       { title: "Slatwall Mobile Accessories Rack", slug: "slatwall-mobile-accessories-rack", image: "/product/Slatwall Mobile Accessories Rack.webp" },
       { title: "Revolving Mobile Accessories Stand", slug: "revolving-mobile-accessories-stand", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/Earphone & Headphone Display Stand.webp" },
+      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/earphone-and-headphone-display-stand.webp" },
       { title: "Smartwatch Display Stand", slug: "smartwatch-display-stand", image: "/electronics.webp" },
     ],
   },
@@ -4133,7 +4133,7 @@ These display racks are intended for mobile accessory shops. Retailers, dealers,
     // Related products (same category)
     relatedProducts: [
       { title: "Revolving Mobile Accessories Stand", slug: "revolving-mobile-accessories-stand", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/Earphone & Headphone Display Stand.webp" },
+      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/earphone-and-headphone-display-stand.webp" },
       { title: "Smartwatch Display Stand", slug: "smartwatch-display-stand", image: "/electronics.webp" },
       { title: "Mobile Phone Display Counter", slug: "mobile-phone-display-counter", image: "/product/Home%20Appliance%20Display%20Rack.webp" },
     ],
@@ -4218,10 +4218,10 @@ These display racks are intended for mobile shop counters. Retailers, dealers, s
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/Earphone & Headphone Display Stand.webp" },
+      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/earphone-and-headphone-display-stand.webp" },
       { title: "Smartwatch Display Stand", slug: "smartwatch-display-stand", image: "/electronics.webp" },
       { title: "Mobile Phone Display Counter", slug: "mobile-phone-display-counter", image: "/product/Home%20Appliance%20Display%20Rack.webp" },
-      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/Tablet & Laptop Display Table.webp" },
+      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/tablet-and-laptop-display-table.webp" },
     ],
   },
   {
@@ -4233,7 +4233,7 @@ These display racks are intended for mobile shop counters. Retailers, dealers, s
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Earphone & Headphone Display Stand.webp",
+    image: "/product/earphone-and-headphone-display-stand.webp",
     gallery: ["/images/products/earphone-and-headphone-display-stand.webp"],
 
     // Hero short description
@@ -4306,7 +4306,7 @@ These display racks are intended for electronics stores. Retailers, dealers, sto
     relatedProducts: [
       { title: "Smartwatch Display Stand", slug: "smartwatch-display-stand", image: "/electronics.webp" },
       { title: "Mobile Phone Display Counter", slug: "mobile-phone-display-counter", image: "/product/Home%20Appliance%20Display%20Rack.webp" },
-      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/Tablet & Laptop Display Table.webp" },
+      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/tablet-and-laptop-display-table.webp" },
       { title: "Electronics Gondola Display Rack", slug: "electronics-gondola-display-rack", image: "/product/Empty Cream Gondola Shelving in Supermarket.webp" },
     ],
   },
@@ -4391,7 +4391,7 @@ These display racks are intended for electronics & watch stores. Retailers, deal
     // Related products (same category)
     relatedProducts: [
       { title: "Mobile Phone Display Counter", slug: "mobile-phone-display-counter", image: "/product/Home%20Appliance%20Display%20Rack.webp" },
-      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/Tablet & Laptop Display Table.webp" },
+      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/tablet-and-laptop-display-table.webp" },
       { title: "Electronics Gondola Display Rack", slug: "electronics-gondola-display-rack", image: "/product/Empty Cream Gondola Shelving in Supermarket.webp" },
       { title: "TV Display Wall Rack", slug: "tv-display-wall-rack", image: "/product/TV Display Wall Rack.webp" },
     ],
@@ -4476,7 +4476,7 @@ These display racks are intended for mobile showrooms. Retailers, dealers, store
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/Tablet & Laptop Display Table.webp" },
+      { title: "Tablet & Laptop Display Table", slug: "tablet-and-laptop-display-table", image: "/product/tablet-and-laptop-display-table.webp" },
       { title: "Electronics Gondola Display Rack", slug: "electronics-gondola-display-rack", image: "/product/Empty Cream Gondola Shelving in Supermarket.webp" },
       { title: "TV Display Wall Rack", slug: "tv-display-wall-rack", image: "/product/TV Display Wall Rack.webp" },
       { title: "Home Appliance Display Rack", slug: "home-appliance-display-rack", image: "/product/Home Appliance Display Rack.webp" },
@@ -4491,7 +4491,7 @@ These display racks are intended for mobile showrooms. Retailers, dealers, store
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Tablet & Laptop Display Table.webp",
+    image: "/product/tablet-and-laptop-display-table.webp",
     gallery: ["/images/products/tablet-and-laptop-display-table.webp"],
 
     // Hero short description
@@ -4565,7 +4565,7 @@ These display racks are intended for electronics showrooms. Retailers, dealers, 
       { title: "Electronics Gondola Display Rack", slug: "electronics-gondola-display-rack", image: "/product/Empty Cream Gondola Shelving in Supermarket.webp" },
       { title: "TV Display Wall Rack", slug: "tv-display-wall-rack", image: "/product/TV Display Wall Rack.webp" },
       { title: "Home Appliance Display Rack", slug: "home-appliance-display-rack", image: "/product/Home Appliance Display Rack.webp" },
-      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
     ],
   },
   {
@@ -4650,7 +4650,7 @@ These display racks are intended for electronics hypermarkets. Retailers, dealer
     relatedProducts: [
       { title: "TV Display Wall Rack", slug: "tv-display-wall-rack", image: "/product/TV Display Wall Rack.webp" },
       { title: "Home Appliance Display Rack", slug: "home-appliance-display-rack", image: "/product/Home Appliance Display Rack.webp" },
-      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Slatwall Mobile Accessories Rack", slug: "slatwall-mobile-accessories-rack", image: "/product/Slatwall Mobile Accessories Rack.webp" },
     ],
   },
@@ -4735,7 +4735,7 @@ These display racks are intended for electronics showrooms. Retailers, dealers, 
     // Related products (same category)
     relatedProducts: [
       { title: "Home Appliance Display Rack", slug: "home-appliance-display-rack", image: "/product/Home Appliance Display Rack.webp" },
-      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Slatwall Mobile Accessories Rack", slug: "slatwall-mobile-accessories-rack", image: "/product/Slatwall Mobile Accessories Rack.webp" },
       { title: "Revolving Mobile Accessories Stand", slug: "revolving-mobile-accessories-stand", image: "/product/Revolving Mobile Accessories Stand.webp" },
     ],
@@ -4820,10 +4820,10 @@ These display racks are intended for appliance stores. Retailers, dealers, store
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Mobile Accessories Display Rack", slug: "mobile-accessories-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Slatwall Mobile Accessories Rack", slug: "slatwall-mobile-accessories-rack", image: "/product/Slatwall Mobile Accessories Rack.webp" },
       { title: "Revolving Mobile Accessories Stand", slug: "revolving-mobile-accessories-stand", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/Earphone & Headphone Display Stand.webp" },
+      { title: "Earphone & Headphone Display Stand", slug: "earphone-and-headphone-display-stand", image: "/product/earphone-and-headphone-display-stand.webp" },
     ],
   },
   // ===================== Cosmetic, Beauty & Accessories Display Racks =====================
@@ -5168,7 +5168,7 @@ These display racks are intended for billing counters. Retailers, dealers, store
       { title: "Makeup Counter Display Unit", slug: "makeup-counter-display-unit", image: "/product/Makeup Counter Display Unit.webp" },
       { title: "Perfume Display Rack", slug: "perfume-display-rack", image: "/product/Perfume Display Rack.webp" },
       { title: "Skin Care Products Display Rack", slug: "skin-care-products-display-rack", image: "/product/Skin Care Products Display Rack.webp" },
-      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/Salon & Hair Care Products Display Rack.webp" },
+      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/salon-and-hair-care-products-display-rack.webp" },
     ],
   },
   {
@@ -5253,7 +5253,7 @@ These display racks are intended for beauty stores & malls. Retailers, dealers, 
     relatedProducts: [
       { title: "Perfume Display Rack", slug: "perfume-display-rack", image: "/product/Perfume Display Rack.webp" },
       { title: "Skin Care Products Display Rack", slug: "skin-care-products-display-rack", image: "/product/Skin Care Products Display Rack.webp" },
-      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/Salon & Hair Care Products Display Rack.webp" },
+      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/salon-and-hair-care-products-display-rack.webp" },
       { title: "Imitation Jewellery Display Rack", slug: "imitation-jewellery-display-rack", image: "/product/Imitation Jewellery Display Rack.webp" },
     ],
   },
@@ -5338,9 +5338,9 @@ These display racks are intended for perfume & gift stores. Retailers, dealers, 
     // Related products (same category)
     relatedProducts: [
       { title: "Skin Care Products Display Rack", slug: "skin-care-products-display-rack", image: "/product/Skin Care Products Display Rack.webp" },
-      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/Salon & Hair Care Products Display Rack.webp" },
+      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/salon-and-hair-care-products-display-rack.webp" },
       { title: "Imitation Jewellery Display Rack", slug: "imitation-jewellery-display-rack", image: "/product/Imitation Jewellery Display Rack.webp" },
-      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/Sunglasses & Optical Display Stand.webp" },
+      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/sunglasses-and-optical-display-stand.webp" },
     ],
   },
   {
@@ -5423,9 +5423,9 @@ These display racks are intended for beauty & pharmacy stores. Retailers, dealer
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/Salon & Hair Care Products Display Rack.webp" },
+      { title: "Salon & Hair Care Products Display Rack", slug: "salon-and-hair-care-products-display-rack", image: "/product/salon-and-hair-care-products-display-rack.webp" },
       { title: "Imitation Jewellery Display Rack", slug: "imitation-jewellery-display-rack", image: "/product/Imitation Jewellery Display Rack.webp" },
-      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/Sunglasses & Optical Display Stand.webp" },
+      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/sunglasses-and-optical-display-stand.webp" },
       { title: "Cosmetic Display Rack", slug: "cosmetic-display-rack", image: "/product/Cosmetic Display Rack.webp" },
     ],
   },
@@ -5438,8 +5438,8 @@ These display racks are intended for beauty & pharmacy stores. Retailers, dealer
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Salon & Hair Care Products Display Rack.webp",
-    gallery: ["/product/Salon & Hair Care Products Display Rack.webp"],
+    image: "/product/salon-and-hair-care-products-display-rack.webp",
+    gallery: ["/product/salon-and-hair-care-products-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for salons & spas. Custom configurations are available as per product and store requirements.",
@@ -5510,7 +5510,7 @@ These display racks are intended for salons & spas. Retailers, dealers, store pl
     // Related products (same category)
     relatedProducts: [
       { title: "Imitation Jewellery Display Rack", slug: "imitation-jewellery-display-rack", image: "/product/Imitation Jewellery Display Rack.webp" },
-      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/Sunglasses & Optical Display Stand.webp" },
+      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/sunglasses-and-optical-display-stand.webp" },
       { title: "Cosmetic Display Rack", slug: "cosmetic-display-rack", image: "/product/Cosmetic Display Rack.webp" },
       { title: "Wall Mounted Cosmetic Display Rack", slug: "wall-mounted-cosmetic-display-rack", image: "/product/Wall Mounted Cosmetic Display Rack.webp" },
     ],
@@ -5595,7 +5595,7 @@ These display racks are intended for fancy & artificial jewellery stores. Retail
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/Sunglasses & Optical Display Stand.webp" },
+      { title: "Sunglasses & Optical Display Stand", slug: "sunglasses-and-optical-display-stand", image: "/product/sunglasses-and-optical-display-stand.webp" },
       { title: "Cosmetic Display Rack", slug: "cosmetic-display-rack", image: "/product/Cosmetic Display Rack.webp" },
       { title: "Wall Mounted Cosmetic Display Rack", slug: "wall-mounted-cosmetic-display-rack", image: "/product/Wall Mounted Cosmetic Display Rack.webp" },
       { title: "Cosmetic Display Stand", slug: "cosmetic-display-stand", image: "/product/Cosmetic Display Stand (1).webp" },
@@ -5610,8 +5610,8 @@ These display racks are intended for fancy & artificial jewellery stores. Retail
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Sunglasses & Optical Display Stand.webp",
-    gallery: ["/product/Sunglasses & Optical Display Stand.webp"],
+    image: "/product/sunglasses-and-optical-display-stand.webp",
+    gallery: ["/product/sunglasses-and-optical-display-stand.webp"],
 
     // Hero short description
     desc: "MS steel countertop / freestanding display stand by Arya Insulation Pvt Ltd, designed for optical shops. Custom configurations are available as per product and store requirements.",
@@ -5769,9 +5769,9 @@ These display racks are intended for bakeries. Retailers, dealers, store planner
     // Related products (same category)
     relatedProducts: [
       { title: "Cake Display Rack", slug: "cake-display-rack", image: "/product/Cosmetic Display Stand (1).webp" },
-      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Countertop Bread Basket Stand", slug: "countertop-bread-basket-stand", image: "/product/Medical Store Wall Display Rack.webp" },
-      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/Rusk & Toast Display Rack.webp" },
+      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/rusk-and-toast-display-rack.webp" },
     ],
   },
   {
@@ -5854,9 +5854,9 @@ These display racks are intended for bakeries & cake shops. Retailers, dealers, 
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Countertop Bread Basket Stand", slug: "countertop-bread-basket-stand", image: "/product/Medical Store Wall Display Rack.webp" },
-      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/Rusk & Toast Display Rack.webp" },
+      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/rusk-and-toast-display-rack.webp" },
       { title: "Biscuit & Cookie Display Rack", slug: "biscuit-and-cookie-display-rack", image: "/product/Revolving Mobile Accessories Stand.webp" },
     ],
   },
@@ -5869,7 +5869,7 @@ These display racks are intended for bakeries & cake shops. Retailers, dealers, 
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "//product/Rice-Pulses-Bin-Display-Rack.webp",
+    image: "/product/Rice-Pulses-Bin-Display-Rack.webp",
     gallery: ["/images/products/cup-cake-display-stand.webp"],
 
     // Hero short description
@@ -5941,9 +5941,9 @@ These display racks are intended for bakeries & cafes. Retailers, dealers, store
     // Related products (same category)
     relatedProducts: [
       { title: "Countertop Bread Basket Stand", slug: "countertop-bread-basket-stand", image: "/product/Medical Store Wall Display Rack.webp" },
-      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/Rusk & Toast Display Rack.webp" },
+      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/rusk-and-toast-display-rack.webp" },
       { title: "Biscuit & Cookie Display Rack", slug: "biscuit-and-cookie-display-rack", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
+      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
     ],
   },
   {
@@ -6026,10 +6026,10 @@ These display racks are intended for bakery counters. Retailers, dealers, store 
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/Rusk & Toast Display Rack.webp" },
+      { title: "Rusk & Toast Display Rack", slug: "rusk-and-toast-display-rack", image: "/product/rusk-and-toast-display-rack.webp" },
       { title: "Biscuit & Cookie Display Rack", slug: "biscuit-and-cookie-display-rack", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
+      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
     ],
   },
   {
@@ -6041,8 +6041,8 @@ These display racks are intended for bakery counters. Retailers, dealers, store 
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Rusk & Toast Display Rack.webp",
-    gallery: ["/product/Rusk & Toast Display Rack.webp"],
+    image: "/product/rusk-and-toast-display-rack.webp",
+    gallery: ["/product/rusk-and-toast-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for bakeries & kirana. Custom configurations are available as per product and store requirements.",
@@ -6113,9 +6113,9 @@ These display racks are intended for bakeries & kirana. Retailers, dealers, stor
     // Related products (same category)
     relatedProducts: [
       { title: "Biscuit & Cookie Display Rack", slug: "biscuit-and-cookie-display-rack", image: "/product/Revolving Mobile Accessories Stand.webp" },
-      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/Chocolate & Candy Confectionery Display Stand.webp" },
+      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/chocolate-and-candy-confectionery-display-stand.webp" },
     ],
   },
   {
@@ -6198,9 +6198,9 @@ These display racks are intended for bakeries & general stores. Retailers, deale
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/Chocolate & Candy Confectionery Display Stand.webp" },
+      { title: "Namkeen & Snacks Display Rack", slug: "namkeen-and-snacks-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/chocolate-and-candy-confectionery-display-stand.webp" },
       { title: "Bakery Bread Display Rack", slug: "bakery-bread-display-rack", image: "/product/Perforated Pegboard Wall Panel.webp" },
     ],
   },
@@ -6213,8 +6213,8 @@ These display racks are intended for bakeries & general stores. Retailers, deale
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Namkeen & Snacks Display Rack.webp",
-    gallery: ["/product/Namkeen & Snacks Display Rack.webp"],
+    image: "/product/namkeen-and-snacks-display-rack.webp",
+    gallery: ["/product/namkeen-and-snacks-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for sweet & namkeen shops. Custom configurations are available as per product and store requirements.",
@@ -6284,8 +6284,8 @@ These display racks are intended for sweet & namkeen shops. Retailers, dealers, 
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/Namkeen & Snacks Display Rack.webp" },
-      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/Chocolate & Candy Confectionery Display Stand.webp" },
+      { title: "Chips Display Rack", slug: "chips-display-rack", image: "/product/namkeen-and-snacks-display-rack.webp" },
+      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/chocolate-and-candy-confectionery-display-stand.webp" },
       { title: "Bakery Bread Display Rack", slug: "bakery-bread-display-rack", image: "/product/Perforated Pegboard Wall Panel.webp" },
       { title: "Cake Display Rack", slug: "cake-display-rack", image: "/product/Cosmetic Display Stand (1).webp" },
     ],
@@ -6299,7 +6299,7 @@ These display racks are intended for sweet & namkeen shops. Retailers, dealers, 
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Namkeen & Snacks Display Rack.webp",
+    image: "/product/namkeen-and-snacks-display-rack.webp",
     gallery: ["/product/chips-display-rack.webp"],
 
     // Hero short description
@@ -6370,10 +6370,10 @@ These display racks are intended for general & kirana stores. Retailers, dealers
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/Chocolate & Candy Confectionery Display Stand.webp" },
+      { title: "Chocolate & Candy Confectionery Display Stand", slug: "chocolate-and-candy-confectionery-display-stand", image: "/product/chocolate-and-candy-confectionery-display-stand.webp" },
       { title: "Bakery Bread Display Rack", slug: "bakery-bread-display-rack", image: "/product/Perforated Pegboard Wall Panel.webp" },
       { title: "Cake Display Rack", slug: "cake-display-rack", image: "/product/Cosmetic Display Stand (1).webp" },
-      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
     ],
   },
   {
@@ -6385,8 +6385,8 @@ These display racks are intended for general & kirana stores. Retailers, dealers
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Chocolate & Candy Confectionery Display Stand.webp",
-    gallery: ["/product/Chocolate & Candy Confectionery Display Stand.webp"],
+    image: "/product/chocolate-and-candy-confectionery-display-stand.webp",
+    gallery: ["/product/chocolate-and-candy-confectionery-display-stand.webp"],
 
     // Hero short description
     desc: "MS steel countertop / freestanding display stand by Arya Insulation Pvt Ltd, designed for chocolates, candies, toffees and confectionery products. Custom configurations are available as per product and store requirements.",
@@ -6458,7 +6458,7 @@ These display racks are intended for chocolates, candies, toffees and confection
     relatedProducts: [
       { title: "Bakery Bread Display Rack", slug: "bakery-bread-display-rack", image: "/product/Perforated Pegboard Wall Panel.webp" },
       { title: "Cake Display Rack", slug: "cake-display-rack", image: "/product/Cosmetic Display Stand (1).webp" },
-      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Cup Cake Display Stand", slug: "cup-cake-display-stand", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
       { title: "Countertop Bread Basket Stand", slug: "countertop-bread-basket-stand", image: "/product/Medical Store Wall Display Rack.webp" },
     ],
   },
@@ -6632,7 +6632,7 @@ These display racks are intended for tool & hardware stores. Retailers, dealers,
       { title: "Fastener Bin Display Rack", slug: "fastener-bin-display-rack", image: "/product/Fastener Bin Display Rack.webp" },
       { title: "Paint Can Display Rack", slug: "paint-can-display-rack", image: "/product/Paint Can Display Rack.webp" },
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp" },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/Pipe & Fittings Display Rack.png" },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png" },
     ],
   },
   {
@@ -6717,7 +6717,7 @@ These display racks are intended for nut-bolt & screw stores. Retailers, dealers
     relatedProducts: [
       { title: "Paint Can Display Rack", slug: "paint-can-display-rack", image: "/product/Paint Can Display Rack.webp" },
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp" },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/Pipe & Fittings Display Rack.png" },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png" },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp" },
     ],
   },
@@ -6802,7 +6802,7 @@ These display racks are intended for paint & colour shops. Retailers, dealers, s
     // Related products (same category)
     relatedProducts: [
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp" },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/Pipe & Fittings Display Rack.png" },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png" },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp" },
       { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png" },
     ],
@@ -6887,7 +6887,7 @@ These display racks are intended for electrical shops. Retailers, dealers, store
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/Pipe & Fittings Display Rack.png" },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png" },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp" },
       { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png" },
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp" },
@@ -6902,8 +6902,8 @@ These display racks are intended for electrical shops. Retailers, dealers, store
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Pipe & Fittings Display Rack.png",
-    gallery: ["/product/Pipe & Fittings Display Rack.png"],
+    image: "/product/pipe-and-fittings-display-rack.png",
+    gallery: ["/product/pipe-and-fittings-display-rack.png"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for plumbing & sanitary stores. Custom configurations are available as per product and store requirements.",
@@ -6976,7 +6976,7 @@ These display racks are intended for plumbing & sanitary stores. Retailers, deal
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp" },
       { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png" },
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp" },
-      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
     ],
   },
   {
@@ -7061,8 +7061,8 @@ These display racks are intended for sanitaryware showrooms. Retailers, dealers,
     relatedProducts: [
       { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png" },
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp" },
-      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
-      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/Door Handle & Lock Display Board.webp" },
+      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/door-handle-and-lock-display-board.webp" },
     ],
   },
   {
@@ -7146,8 +7146,8 @@ These display racks are intended for bath fittings showrooms. Retailers, dealers
     // Related products (same category)
     relatedProducts: [
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp" },
-      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
-      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/Door Handle & Lock Display Board.webp" },
+      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/door-handle-and-lock-display-board.webp" },
       { title: "Automobile Spare Parts Display Rack", slug: "automobile-spare-parts-display-rack", image: "/product/Automobile Spare Parts Display Rack.webp" },
     ],
   },
@@ -7231,8 +7231,8 @@ These display racks are intended for tiles & ceramic showrooms. Retailers, deale
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "//product/Rice-Pulses-Bin-Display-Rack.webp" },
-      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/Door Handle & Lock Display Board.webp" },
+      { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp" },
+      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/door-handle-and-lock-display-board.webp" },
       { title: "Automobile Spare Parts Display Rack", slug: "automobile-spare-parts-display-rack", image: "/product/Automobile Spare Parts Display Rack.webp" },
       { title: "Lubricant Oil Display Rack", slug: "lubricant-oil-display-rack", image: "/product/Lubricant Oil Display Rack.webp" },
     ],
@@ -7246,8 +7246,8 @@ These display racks are intended for tiles & ceramic showrooms. Retailers, deale
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "//product/Rice-Pulses-Bin-Display-Rack.webp",
-    gallery: ["//product/Rice-Pulses-Bin-Display-Rack.webp"],
+    image: "/product/Rice-Pulses-Bin-Display-Rack.webp",
+    gallery: ["/product/Rice-Pulses-Bin-Display-Rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for plywood & laminate stores. Custom configurations are available as per product and store requirements.",
@@ -7317,7 +7317,7 @@ These display racks are intended for plywood & laminate stores. Retailers, deale
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/Door Handle & Lock Display Board.webp" },
+      { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/door-handle-and-lock-display-board.webp" },
       { title: "Automobile Spare Parts Display Rack", slug: "automobile-spare-parts-display-rack", image: "/product/Automobile Spare Parts Display Rack.webp" },
       { title: "Lubricant Oil Display Rack", slug: "lubricant-oil-display-rack", image: "/product/Lubricant Oil Display Rack.webp" },
       { title: "Tyre Display Rack", slug: "tyre-display-rack", image: "/product/Tyre Display Rack.webp" },
@@ -7332,8 +7332,8 @@ These display racks are intended for plywood & laminate stores. Retailers, deale
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Door Handle & Lock Display Board.webp",
-    gallery: ["/product/Door Handle & Lock Display Board.webp"],
+    image: "/product/door-handle-and-lock-display-board.webp",
+    gallery: ["/product/door-handle-and-lock-display-board.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for hardware & architectural stores. Custom configurations are available as per product and store requirements.",
@@ -7750,7 +7750,7 @@ These display racks are intended for stationery shops. Retailers, dealers, store
     relatedProducts: [
       { title: "Pen Display Stand", slug: "pen-display-stand", image: "/product/Pen Display Stand.webp" },
       { title: "Notebook Display Rack", slug: "notebook-display-rack", image: "/product/Library Book Rack.webp" },
-      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/Art & Craft Supplies Display Rack.webp" },
+      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/art-and-craft-supplies-display-rack.webp" },
       { title: "School Bag Display Rack", slug: "school-bag-display-rack", image: "/product/Toy Display Rack.webp" },
     ],
   },
@@ -7835,7 +7835,7 @@ These display racks are intended for stationery counters. Retailers, dealers, st
     // Related products (same category)
     relatedProducts: [
       { title: "Notebook Display Rack", slug: "notebook-display-rack", image: "/product/Library Book Rack.webp" },
-      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/Art & Craft Supplies Display Rack.webp" },
+      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/art-and-craft-supplies-display-rack.webp" },
       { title: "School Bag Display Rack", slug: "school-bag-display-rack", image: "/product/Toy Display Rack.webp" },
       { title: "Book Display Rack", slug: "book-display-rack", image: "/product/Stationery Display Rack.webp" },
     ],
@@ -7920,7 +7920,7 @@ These display racks are intended for stationery & book shops. Retailers, dealers
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/Art & Craft Supplies Display Rack.webp" },
+      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/art-and-craft-supplies-display-rack.webp" },
       { title: "School Bag Display Rack", slug: "school-bag-display-rack", image: "/product/Toy Display Rack.webp" },
       { title: "Book Display Rack", slug: "book-display-rack", image: "/product/Stationery Display Rack.webp" },
       { title: "Book Display Stand", slug: "book-display-stand", image: "/product/book-display-stand.webp" },
@@ -7935,8 +7935,8 @@ These display racks are intended for stationery & book shops. Retailers, dealers
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Art & Craft Supplies Display Rack.webp",
-    gallery: ["/product/Art & Craft Supplies Display Rack.webp"],
+    image: "/product/art-and-craft-supplies-display-rack.webp",
+    gallery: ["/product/art-and-craft-supplies-display-rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for stationery & hobby stores. Custom configurations are available as per product and store requirements.",
@@ -8526,7 +8526,7 @@ These display racks are intended for toy stores. Retailers, dealers, store plann
       { title: "Stationery Display Rack", slug: "stationery-display-rack", image: "/product/Stationery Display Rack.webp" },
       { title: "Pen Display Stand", slug: "pen-display-stand", image: "/product/Pen Display Stand.webp" },
       { title: "Notebook Display Rack", slug: "notebook-display-rack", image: "/product/Library Book Rack.webp" },
-      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/Art & Craft Supplies Display Rack.webp" },
+      { title: "Art & Craft Supplies Display Rack", slug: "art-and-craft-supplies-display-rack", image: "/product/art-and-craft-supplies-display-rack.webp" },
     ],
   },
   // ===================== Wall Mounted & Slatwall Display Systems =====================
@@ -9646,7 +9646,7 @@ These display racks are intended for shop corners. Retailers, dealers, store pla
 //       { title: "Branded Floor Standing Promotional Display Rack", slug: "branded-floor-standing-promotional-display-rack", image: "/product/Single%20Sided%20Wall%20Gondola%20Rack.webp" },
 //       { title: "Spinner Display Rack", slug: "spinner-display-rack", image: "/product/Socks%20Display%20Rack.webp" },
 //       { title: "Dump Bin Display rack", slug: "dump-bin-display-rack", image: "/product/Dump Bin Display rack.webp" },
-//       { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/Clip Strip & Sachet Hanging Display rack.webp" },
+//       { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/clip-strip-and-sachet-hanging-display-rack.webp" },
 //     ],
 //   },
   {
@@ -9731,7 +9731,7 @@ These display racks are intended for fmcg brand promotions. Retailers, dealers, 
     relatedProducts: [
       { title: "Spinner Display Rack", slug: "spinner-display-rack", image: "/product/Socks%20Display%20Rack.webp" },
       { title: "Dump Bin Display rack", slug: "dump-bin-display-rack", image: "/product/Dump Bin Display rack.webp" },
-      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/Clip Strip & Sachet Hanging Display rack.webp" },
+      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/clip-strip-and-sachet-hanging-display-rack.webp" },
       { title: "Brochure Display Stand", slug: "brochure-display-stand", image: "/product/Brochure Display Stand.webp" },
     ],
   },
@@ -9816,7 +9816,7 @@ These display racks are intended for small items & impulse buys. Retailers, deal
     // Related products (same category)
     relatedProducts: [
       { title: "Dump Bin Display rack", slug: "dump-bin-display-rack", image: "/product/Dump Bin Display rack.webp" },
-      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/Clip Strip & Sachet Hanging Display rack.webp" },
+      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/clip-strip-and-sachet-hanging-display-rack.webp" },
       { title: "Brochure Display Stand", slug: "brochure-display-stand", image: "/product/Brochure Display Stand.webp" },
       { title: "Portable Exhibition Display Stand", slug: "portable-exhibition-display-stand", image: "/product/Portable Exhibition Display Stand.webp" },
     ],
@@ -9901,7 +9901,7 @@ These display racks are intended for discount & clearance offers. Retailers, dea
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/Clip Strip & Sachet Hanging Display rack.webp" },
+      { title: "Clip Strip & Sachet Hanging Display rack", slug: "clip-strip-and-sachet-hanging-display-rack", image: "/product/clip-strip-and-sachet-hanging-display-rack.webp" },
       { title: "Brochure Display Stand", slug: "brochure-display-stand", image: "/product/Brochure Display Stand.webp" },
       { title: "Portable Exhibition Display Stand", slug: "portable-exhibition-display-stand", image: "/product/Portable Exhibition Display Stand.webp" },
       { title: "Countertop Promotional Display Stand", slug: "countertop-promotional-display-stand", image: "/product/countertop-promotional-display-stand.webp" },
@@ -9916,7 +9916,7 @@ These display racks are intended for discount & clearance offers. Retailers, dea
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Clip Strip & Sachet Hanging Display rack.webp",
+    image: "/product/clip-strip-and-sachet-hanging-display-rack.webp",
     gallery: ["/images/products/clip-strip-and-sachet-hanging-display-rack.webp"],
 
     // Hero short description

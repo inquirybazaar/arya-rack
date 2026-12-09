@@ -19,14 +19,14 @@ const INDUSTRIES = [
   {
     title: "Supermarkets & Hypermarkets",
     description: "Complete retail shelving and display solutions for supermarkets and hypermarkets.",
-    image: "/images/industries/Supermarkets & Hypermarkets.webp",
+    image: "/images/industries/Supermarkets.webp",
     icon: Store,
     href: "/industries/supermarkets-hypermarkets",
   },
   {
     title: "Kirana & Grocery Stores",
     description: "Smart and durable shelving solutions to organize everyday grocery products.",
-    image: "/images/industries/Kirana & Grocery Stores.webp",
+    image: "/images/industries/Grocery-Stores.webp",
     icon: ShoppingBasket,
     href: "/industries/kirana-grocery-stores",
   },
@@ -40,7 +40,7 @@ const INDUSTRIES = [
   {
     title: "Pharmacies & Medical Stores",
     description: "Organized shelving and product display systems for pharmacies and medical stores.",
-    image: "/images/industries/Bakeries & Sweet Shops.webp",
+    image: "/images/industries/Bakeries.webp",
     icon: BriefcaseMedical,
     href: "/industries/pharmacies-medical-stores",
   },
@@ -54,7 +54,7 @@ const INDUSTRIES = [
   {
     title: "Bakeries & Sweet Shops",
     description: "Elegant display solutions for bakery products, sweets and confectionery.",
-    image: "/images/industries/Bakeries & Sweet Shops.webp",
+    image: "/images/industries/Bakeries.webp",
     icon: CakeSlice,
     href: "/industries/bakeries-sweet-shops",
   },
