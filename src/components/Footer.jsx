@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 import { categoryList } from "@/Data/products";
 
 /*
@@ -178,6 +179,7 @@ export default function Footer() {
             <a
               className="af-action whatsapp"
               href={whatsappUrl}
+              onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
               target="_blank"
               rel="noreferrer"
             >
@@ -271,7 +273,12 @@ export default function Footer() {
                   <div>
                     <span className="af-contact-label">Call us</span>
                     <div className="af-contact-value">
-                      <a href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}>{site.phone}</a>
+                      <a
+                        href={`tel:${site.phone.replace(/[^\d+]/g, "")}`}
+                        onClick={() => handleCallClick({ source: "Website Navbar" })}
+                      >
+                        {site.phone}
+                      </a>
                     </div>
                   </div>
                 </div>

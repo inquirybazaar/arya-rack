@@ -14,6 +14,7 @@ import {
   Store,
   MapPin,
 } from "lucide-react";
+import { handleWhatsappClick } from "@/libs/track";
 
 const rackPrices = [
   { name: "Wall Rack, ", size: "6 ft × 3 ft", price: "₹4,000", type: "wall" },
@@ -218,6 +219,7 @@ export default function Price() {
               <motion.a
                 variants={fadeUp}
                 href="https://wa.me/918587901795"
+                onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
                 target="_blank"
                 rel="noopener noreferrer"
                 whileHover={{ scale: 1.03 }}
@@ -376,6 +378,7 @@ export default function Price() {
                       href={`https://wa.me/918587901795?text=${encodeURIComponent(
                         `Hello, I would like a custom price for ${product.name}.`
                       )}`}
+                      onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="mt-auto inline-flex items-center justify-between gap-2 rounded-xl bg-[#fff0e2] px-3 py-2.5 text-sm font-extrabold text-[#10294b] transition-colors hover:bg-[#ff7900] hover:text-white"

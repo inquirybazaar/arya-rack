@@ -6,6 +6,7 @@ import ContactInquiryForm from "@/components/ContactInquiryForm";
 import Price from "@/components/Price";
 import Products from "@/components/Products";
 import { ArrowUpRight, Building2, Mail, MapPin, Phone } from "lucide-react";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 
 /* ------------------------------------------------------------------
@@ -90,6 +91,12 @@ const ShelfLip = ({ className = "", orange = false }) => (
 
 /* Slanted button / link. The label is un-slanted so text stays straight. */
 function Cta({ as: Tag = "a", variant = "primary", size = "md", className = "", children, ...props }) {
+  const onClick = props.href?.startsWith("tel:")
+    ? (event) => {
+        props.onClick?.(event);
+        handleCallClick({ source: "Website Navbar" });
+      }
+    : props.onClick;
   const look =
     variant === "primary"
       ? "border-[#F97316] bg-[#F97316] text-white hover:border-[#202A35] hover:bg-[#202A35] hover:!text-white"
@@ -99,6 +106,7 @@ function Cta({ as: Tag = "a", variant = "primary", size = "md", className = "", 
     <Tag
       className={`inline-flex -skew-x-12 items-center justify-center rounded-md border-2 font-bold no-underline transition-colors motion-reduce:transition-none ${look} ${sz} ${focus} ${className}`}
       {...props}
+      onClick={onClick}
     >
       <span className="inline-block skew-x-12">{children}</span>
     </Tag>
@@ -351,6 +359,7 @@ export function Hero({ data = siteData, onSubmit }) {
 
               <a
                 href={data.phoneHref}
+                onClick={() => handleCallClick({ source: "Website Navbar" })}
                 className="inline-flex min-h-[50px] items-center gap-2 rounded-xl border border-white/50 bg-white/10 px-6 text-sm font-bold text-white backdrop-blur transition hover:bg-white hover:text-[#09243B]"
               >
                 Call Us Now
@@ -1273,6 +1282,7 @@ export function FindUs({ data = siteData }) {
             <div className="my-8 h-px bg-white/15" />
             <a
               href={data.phoneHref}
+              onClick={() => handleCallClick({ source: "Website Navbar" })}
               className="flex items-center gap-3 text-sm font-semibold transition hover:text-orange-400"
             >
               <Phone size={20} className="shrink-0 text-[#F97316]" />
@@ -1356,6 +1366,7 @@ export function WhatsAppButton({ data = siteData }) {
     <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3 max-md:bottom-3 max-md:right-3">
       <a
         href={data.phoneHref}
+        onClick={() => handleCallClick({ source: "Website Navbar" })}
         aria-label={`Call ${data.phone}`}
         className={`flex h-12 w-12 items-center justify-center rounded-full bg-[#F97316] shadow-[0_8px_24px_rgba(11,34,83,0.25)] transition-colors hover:bg-[#202A35] motion-reduce:transition-none ${focus}`}
       >
@@ -1365,6 +1376,7 @@ export function WhatsAppButton({ data = siteData }) {
       </a>
       <a
         href={data.whatsappHref}
+        onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
         aria-label="Chat with us on WhatsApp"
         className={`inline-flex min-h-[52px] items-center gap-2 rounded-full bg-[#202A35] px-5 text-[15px] font-bold text-white no-underline max-[420px]:min-h-[46px] max-[420px]:px-[14px] max-[420px]:text-[13px] shadow-[0_8px_24px_rgba(11,34,83,0.3)] ring-2 ring-[#F97316] transition-colors hover:bg-[#F97316] hover:text-white motion-reduce:transition-none ${focus}`}
       >

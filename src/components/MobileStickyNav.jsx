@@ -12,6 +12,7 @@ import {
   ChevronUp,
   MessageCircle,
 } from "lucide-react";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 
 
@@ -201,6 +202,7 @@ export default function MobileStickyNav({
           {/* CALL */}
           <a
             href="tel:+918587901795"
+            onClick={() => handleCallClick({ source: "Website Navbar" })}
             className="flex h-full flex-col items-center justify-center gap-1 text-[#17202c]"
           >
             <Phone size={17} strokeWidth={2.5} />
@@ -210,6 +212,7 @@ export default function MobileStickyNav({
                    {/* WHATSAPP */}
           <Link
             href="https://wa.me/918587901795"
+            onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
             className="flex h-full flex-col items-center justify-center gap-1 text-[#17202c]"
           >
             <MessageCircle size={17} strokeWidth={2.5} />

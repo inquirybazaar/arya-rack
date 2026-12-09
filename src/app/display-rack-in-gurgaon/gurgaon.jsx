@@ -6,6 +6,7 @@ import ContactInquiryForm from "@/components/ContactInquiryForm";
 import Price from "@/components/Price";
 import Products from "@/components/Products";
 import { ArrowUpRight, MapPin } from "lucide-react";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 /* ------------------------------------------------------------------
    GURGAON CITY PAGE
@@ -113,6 +114,12 @@ function Cta({
   children,
   ...props
 }) {
+  const onClick = props.href?.startsWith("tel:")
+    ? (event) => {
+        props.onClick?.(event);
+        handleCallClick({ source: "Website Navbar" });
+      }
+    : props.onClick;
   const look =
     variant === "primary"
       ? "border-[#C46A24] bg-[#C46A24] text-white hover:border-[#123047] hover:bg-[#123047] hover:!text-white"
@@ -129,6 +136,7 @@ function Cta({
         rounded-md border-2 font-bold no-underline transition-colors 
         motion-reduce:transition-none ${look} ${sz} ${focus} ${className}`}
       {...props}
+      onClick={onClick}
     >
       <span className="inline-flex items-center gap-2 skew-x-12">
         {children}
@@ -1554,6 +1562,7 @@ export function WhatsAppButton({ data = siteData }) {
     <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3 max-md:bottom-3 max-md:right-3">
       <a
         href={data.phoneHref}
+        onClick={() => handleCallClick({ source: "Website Navbar" })}
         aria-label={`Call ${data.phone}`}
         className={`flex h-12 w-12 items-center justify-center rounded-full bg-[#C46A24] shadow-[0_8px_24px_rgba(11,34,83,0.25)] transition-colors hover:bg-[#123047] ${focus}`}
       >
@@ -1564,6 +1573,7 @@ export function WhatsAppButton({ data = siteData }) {
 
       <a
         href={data.whatsappHref}
+        onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
         aria-label="Chat with us on WhatsApp"
         className={`inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#123047] px-4 text-sm font-bold text-white no-underline shadow-[0_8px_24px_rgba(11,34,83,0.3)] ring-2 ring-[#C46A24] transition-colors hover:bg-[#C46A24] ${focus}`}
       >

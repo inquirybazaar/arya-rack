@@ -6,6 +6,7 @@ import ContactInquiryForm from "@/components/ContactInquiryForm";
 import Price from "@/components/Price";
 import Products from "@/components/Products";
 import { ArrowUpRight, Building2, Mail, MapPin, Phone } from "lucide-react";
+import { handleCallClick } from "@/libs/track";
 
 
 
@@ -76,6 +77,12 @@ const ShelfLip = ({ className = "", orange = false }) => (
 
 /* Slanted button / link. The label is un-slanted so text stays straight. */
 function Cta({ as: Tag = "a", variant = "primary", size = "md", className = "", children, ...props }) {
+  const onClick = props.href?.startsWith("tel:")
+    ? (event) => {
+        props.onClick?.(event);
+        handleCallClick({ source: "Website Navbar" });
+      }
+    : props.onClick;
   const look =
     variant === "primary"
       ? "border-[#F97316] bg-[#F97316] text-white hover:border-[#202A35] hover:bg-[#202A35] hover:!text-white"
@@ -85,6 +92,7 @@ function Cta({ as: Tag = "a", variant = "primary", size = "md", className = "", 
     <Tag
       className={`inline-flex -skew-x-12 items-center justify-center rounded-md border-2 font-bold no-underline transition-colors motion-reduce:transition-none ${look} ${sz} ${focus} ${className}`}
       {...props}
+      onClick={onClick}
     >
       <span className="inline-block skew-x-12">{children}</span>
     </Tag>
@@ -410,6 +418,7 @@ export function Hero({ data = siteData, onSubmit }) {
 
               <a
                 href={data.phoneHref}
+                onClick={() => handleCallClick({ source: "Website Navbar" })}
                 className="inline-flex min-h-[48px] items-center justify-center rounded-lg border border-gray-300 bg-white px-5 text-sm font-semibold text-[#202A35] transition hover:border-[#F97316]"
               >
                 Call Us

@@ -5,6 +5,7 @@ import { useState } from "react";
 import Link from "next/link";
 import Popup from "./Popup";
 import { openInquiryWhatsApp, sendInquiry } from "@/lib/inquiries";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -309,6 +310,7 @@ const quickSpecs = [
   {/* Call Now */}
   <a
     href="tel:8587901795"
+    onClick={() => handleCallClick({ source: "Website Navbar" })}
     className="inline-flex h-10 flex-1 sm:flex-none items-center justify-center 
     gap-2 rounded-lg bg-red-600 px-5 sm:px-13 text-[15px] font-extrabold !text-white 
     shadow-md transition hover:bg-[#e56815]"
@@ -331,6 +333,7 @@ const quickSpecs = [
   ) : (
     <a
       href={whatsapp}
+      onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
       target="_blank"
       rel="noreferrer"
       className="inline-flex h-10 flex-1 sm:flex-none items-center justify-center gap-2 rounded-lg 

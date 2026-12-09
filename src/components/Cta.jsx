@@ -3,6 +3,7 @@
 import React from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Phone, MessageCircle } from "lucide-react";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 // Official contact details.
 const CONTACT_PHONE = "+918587901795";
@@ -43,6 +44,7 @@ export default function CTA() {
 
 <div className="flex w-full flex-row gap-2 sm:w-auto sm:min-w-[300px]">        <a
           href={`tel:${CONTACT_PHONE}`}
+  onClick={() => handleCallClick({ source: "Website Navbar" })}
           className="inline-flex min-h-11 flex-1 items-center justify-center gap-2
             rounded-xl border border-[#193653] bg-[#193653] px-5 py-3
             text-sm font-bold !text-white transition-all duration-300
@@ -54,6 +56,7 @@ export default function CTA() {
 
         <a
           href={`https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`}
+          onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
           target="_blank"
           rel="noreferrer"
           className="inline-flex min-h-11 flex-1 items-center justify-center gap-2

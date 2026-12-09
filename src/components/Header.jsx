@@ -23,6 +23,7 @@ import { usePathname } from "next/navigation";
 import Popup from "./Popup";
 import { categoryList } from "@/Data/products";
 import Link from "next/link";
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 /* ------------------------------------------------------------------ */
 /*  CONFIG                                                             */
@@ -196,7 +197,11 @@ if (pathname.startsWith("/admin")) return null;
                 clipPath: "polygon(6% 0,100% 0,100% 100%,0 100%)",
               }}
             >
-              <a href={`tel:${PHONE}`} className="flex items-center gap-2 whitespace-nowrap text-sm font-bold transition-opacity hover:opacity-80">
+              <a
+                href={`tel:${PHONE}`}
+                onClick={() => handleCallClick({ source: "Website Navbar" })}
+                className="flex items-center gap-2 whitespace-nowrap text-sm font-bold transition-opacity hover:opacity-80"
+              >
                 <Phone size={17} fill="currentColor" />
                 {PHONE_DISPLAY}
               </a>
@@ -489,7 +494,11 @@ if (pathname.startsWith("/admin")) return null;
                   </div>
 
                   <div className="mt-5 flex flex-col gap-3 border-t border-[#E3E9F4] pt-4 text-sm font-semibold text-[#33415f]">
-                    <a href={`tel:${PHONE}`} className="flex items-center gap-3">
+                    <a
+                      href={`tel:${PHONE}`}
+                      onClick={() => handleCallClick({ source: "Website Navbar" })}
+                      className="flex items-center gap-3"
+                    >
                       <Phone size={17} className="text-[#0B57E3]" /> {PHONE_DISPLAY}
                     </a>
                     <a href={`mailto:${EMAIL}`} className="flex items-center gap-3 break-all">
@@ -537,6 +546,13 @@ if (pathname.startsWith("/admin")) return null;
           <motion.a
             key={b.label}
             href={b.href}
+            onClick={
+              b.label === "Call us"
+                ? () => handleCallClick({ source: "Website Navbar" })
+                : b.label === "Chat on WhatsApp"
+                  ? () => handleWhatsappClick({ source: "Website Navbar" })
+                  : undefined
+            }
             aria-label={b.label}
             {...(b.ext ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             initial={reduce ? false : { opacity: 0, scale: 0, x: -30 }}

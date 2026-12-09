@@ -17,6 +17,7 @@ import {
   Factory,
   PackageCheck,
 } from "lucide-react"; 
+import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 import Popup from "@/components/Popup";
 import ContactInquiryForm from "@/components/ContactInquiryForm";
 
@@ -137,6 +138,7 @@ export default function Contact() {
 
               <a
                 href="https://wa.me/918587901795"
+                onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex w-full items-center justify-center gap-3 rounded-full border border-white/25 px-5 py-3.5 text-sm font-bold text-white transition hover:border-[#F26A12] hover:bg-white/10 sm:w-auto sm:px-7 sm:py-4"
@@ -198,6 +200,11 @@ export default function Contact() {
               <motion.a
                 key={item.title}
                 href={item.href}
+                onClick={
+                  item.href.startsWith("tel:")
+                    ? () => handleCallClick({ source: "Website Navbar" })
+                    : undefined
+                }
                 target={isOrange && item.href.startsWith("http") ? "_blank" : undefined}
                 rel={isOrange && item.href.startsWith("http") ? "noreferrer" : undefined}
                 initial={{ opacity: 0, y: 20 }}
@@ -301,6 +308,7 @@ export default function Contact() {
 
         <a
           href="tel:+918587901795"
+          onClick={() => handleCallClick({ source: "Website Navbar" })}
           className="flex items-center gap-3 text-sm font-semibold transition hover:text-orange-400"
         >
           <Phone size={20} className="shrink-0 text-[#F26A12]" />
