@@ -17,7 +17,7 @@ const staticPages = [
   "products",
   "privacy-policy",
   "terms-and-conditions",
-  "articles",
+  "articles",   
 ];
 
 export default async function sitemap() {
