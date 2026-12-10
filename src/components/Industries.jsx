@@ -87,7 +87,7 @@ export default function Industries() {
       id="industries"
       className="relative overflow-hidden bg-gray-50 py-10 sm:py-7 lg:py-10"
     >
-      <div className="mx-auto max-w-[1450px] px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1450px] px-3 sm:px-8 lg:px-10">
 
         {/* HEADER */}
         <motion.div

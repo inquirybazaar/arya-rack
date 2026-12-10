@@ -69,7 +69,7 @@ function Logo({ compact }) {
   return (
     <a href="/" aria-label="Arya Insulation home" className="group flex shrink-0 items-center gap-3">
 
-<img src="/dest-1.webp" alt="" className="h-full w-[60px] object-contain" />
+      <img src="/dest-1.webp" alt="" className="h-full w-[60px] object-contain" />
 
       <span className="leading-tight">
         <span className="block whitespace-nowrap text-[17px] font-extrabold tracking-tight text-[#0A2457] sm:text-[21px] lg:text-[24px]">
@@ -107,13 +107,6 @@ export default function Header() {
         : "N/A";
   const { scrollYProgress } = useScroll();
   const progress = useSpring(scrollYProgress, { stiffness: 140, damping: 28, mass: 0.3 });
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 10);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   // close menus: Escape, outside click, lock body scroll when mobile menu is open
   useEffect(() => {
@@ -158,34 +151,51 @@ export default function Header() {
     };
   }, [menuOpen, quoteOpen]);
 
-if (pathname.startsWith("/admin")) return null;
+  if (pathname.startsWith("/admin")) return null;
 
   const isActive = (href) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
     <>
       <header
-        className={`sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md transition-shadow duration-300 ${
-          scrolled ? "shadow-[0_10px_30px_rgba(10,36,87,0.14)]" : ""
-        }`}
+        className={`sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md transition-shadow duration-300 ${scrolled
+          ? "shadow-[0_10px_30px_rgba(10,36,87,0.14)]"
+          : ""
+          }`}
       >
         {/* ================= TOP INFORMATION BAR ================= */}
+
         <motion.div
           initial={false}
-          animate={{ height: scrolled ? 0 : "var(--tb-h)", opacity: scrolled ? 0 : 1 }}
-          transition={{ duration: reduce ? 0 : 0.35, ease: EASE }}
-          className="relative z-20 overflow-hidden text-white [--tb-h:40px] sm:[--tb-h:50px]"
-          style={{ background: `linear-gradient(100deg,${C.navy} 0%,#0d2f6b 100%)` }}
+          animate={{
+            height: scrolled ? 0 : 46,
+            opacity: scrolled ? 0 : 1,
+          }}
+          transition={{
+            height: {
+              duration: reduce ? 0 : 0.35,
+              ease: EASE,
+            },
+            opacity: {
+              duration: reduce ? 0 : 0.2,
+            },
+          }}
+          className="relative z-20 shrink-0 overflow-hidden text-white"
+          style={{
+            background: `linear-gradient(100deg,${C.navy} 0%,#0d2f6b 100%)`,
+            pointerEvents: scrolled ? "none" : "auto",
+          }}
         >
-          <div className="flex h-full items-center justify-between">
-            <div className="flex h-full items-center gap-2 px-4 text-[11px] font-semibold sm:gap-5 
-            sm:px-8 sm:text-[13px] lg:px-12">
+          <div className="flex h-[46px] items-center justify-between">
+            <div className="flex h-full items-center gap-2 px-4 text-[11px] font-semibold sm:gap-5 sm:px-8 sm:text-[13px] lg:px-12">
               <span className="flex items-center gap-2 whitespace-nowrap">
                 <MapPin size={16} className="shrink-0" style={{ color: C.orangeLight }} />
                 Delhi, India
               </span>
+
               <span className="h-4 w-px bg-white/35" />
-              <span className="flex items-center gap-2 whitespace-nowrap">
+
+              <span className="whitespace-nowrap">
                 GSTIN - 07ECEPM6891P1ZN
               </span>
             </div>
@@ -200,13 +210,18 @@ if (pathname.startsWith("/admin")) return null;
               <a
                 href={`tel:${PHONE}`}
                 onClick={() => handleCallClick({ source: "Website Navbar" })}
-                className="flex items-center gap-2 whitespace-nowrap text-sm font-bold transition-opacity hover:opacity-80"
+                className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"
               >
                 <Phone size={17} fill="currentColor" />
                 {PHONE_DISPLAY}
               </a>
+
               <span className="h-4 w-px bg-white/60" />
-              <a href={`mailto:${EMAIL}`} className="flex items-center gap-2 whitespace-nowrap text-sm font-bold transition-opacity hover:opacity-80">
+
+              <a
+                href={`mailto:${EMAIL}`}
+                className="flex items-center gap-2 whitespace-nowrap text-sm font-bold"
+              >
                 <Mail size={18} />
                 {EMAIL}
               </a>
@@ -214,13 +229,10 @@ if (pathname.startsWith("/admin")) return null;
           </div>
         </motion.div>
 
+
         {/* ================= MAIN NAVIGATION ================= */}
         <nav ref={navRef} aria-label="Main" className="relative border-b border-[#E3E9F4]">
-          <div
-            className={`relative mx-auto flex max-w-[1750px] items-center justify-between gap-4 px-4 transition-[height] duration-300 sm:px-6 lg:px-8 xl:px-12 ${
-              scrolled ? "h-[66px] sm:h-[72px]" : "h-[65px] sm:h-[86px] lg:h-[75px]"
-            }`}
-          >
+          <div className="relative mx-auto flex h-[68px] sm:h-[76px] lg:h-[80px] max-w-[1750px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 xl:px-12">
             <Logo compact={scrolled} />
 
             {/* DESKTOP LINKS */}
@@ -246,9 +258,8 @@ if (pathname.startsWith("/admin")) return null;
                       aria-haspopup={link.dropdown ? "true" : undefined}
                       aria-expanded={link.dropdown ? productOpen : undefined}
                       onFocus={() => link.dropdown && setProductOpen(true)}
-                      className={`relative flex items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-bold transition-colors 2xl:px-5 2xl:text-[15.5px] ${
-                        active ? "text-[#0B57E3]" : "text-[#1b2a4a] hover:text-[#0A2457]"
-                      }`}
+                      className={`relative flex items-center gap-1.5 whitespace-nowrap rounded-full px-4 py-2.5 text-[14px] font-bold transition-colors 2xl:px-5 2xl:text-[15.5px] ${active ? "text-[#0B57E3]" : "text-[#1b2a4a] hover:text-[#0A2457]"
+                        }`}
                     >
                       {hovered === link.label && (
                         <motion.span
@@ -298,7 +309,7 @@ if (pathname.startsWith("/admin")) return null;
                                 </p>
                               </div>
                               <button
-                               onClick={() => setQuoteOpen(true)}
+                                onClick={() => setQuoteOpen(true)}
                                 className="relative mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-white px-4 
                                 py-2.5 text-[13px] font-extrabold !text-[#0A2457] transition-transform hover:-translate-y-0.5"
                               >
@@ -425,9 +436,8 @@ if (pathname.startsWith("/admin")) return null;
                             href={link.href}
                             onClick={() => setMenuOpen(false)}
                             aria-current={isActive(link.href) ? "page" : undefined}
-                            className={`flex-1 py-4 text-[15px] font-bold transition-colors ${
-                              isActive(link.href) ? "text-[#0B57E3]" : "text-[#1b2a4a] hover:text-[#0B57E3]"
-                            }`}
+                            className={`flex-1 py-4 text-[15px] font-bold transition-colors ${isActive(link.href) ? "text-[#0B57E3]" : "text-[#1b2a4a] hover:text-[#0B57E3]"
+                              }`}
                           >
                             {link.label}
                           </a>
@@ -577,12 +587,12 @@ if (pathname.startsWith("/admin")) return null;
         ))}
       </div>
 
-        <Popup
-          open={quoteOpen}
-          onClose={() => setQuoteOpen(false)}
-          place={quotePlace}
-          lockBodyScroll={false}
-        />
+      <Popup
+        open={quoteOpen}
+        onClose={() => setQuoteOpen(false)}
+        place={quotePlace}
+        lockBodyScroll={false}
+      />
     </>
   );
 }

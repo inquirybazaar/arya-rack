@@ -228,7 +228,7 @@ export default function Form({
     <section
       id="get-a-quote"
       aria-labelledby="form-heading"
-      className="relative isolate w-full overflow-hidden bg-[#F4F7FC] px-5 py-16 
+      className="relative isolate w-full overflow-hidden bg-[#F4F7FC] px-3 py-16 
       sm:px-8 sm:py-13 lg:px-10 lg:py-15"
     >
       {/* BACKGROUND DECORATION */}
@@ -246,7 +246,7 @@ export default function Form({
 
 <motion.div
   {...fade(0.1, 25)}
-  className="relative flex min-h-full flex-col items-center overflow-hidden rounded-[24px] px-3 pb-8 pt-5 sm:px-6 sm:pt-8"
+  className="relative flex min-h-full flex-col items-center overflow-hidden rounded-[24px] px-1 pb-8 pt-5 sm:px-6 sm:pt-8"
 >
   {/* HEADING */}
 

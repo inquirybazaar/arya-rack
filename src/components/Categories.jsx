@@ -140,7 +140,7 @@ export default function Categories() {
       <div className="pointer-events-none absolute -right-16 top-28 h-56 w-56
         rounded-full border-[1px] border-[#F1F4F8]" />
 
-      <div className="relative z-10 mx-auto w-full max-w-[1500px] px-4 sm:px-7 lg:px-10">
+      <div className="relative z-10 mx-auto w-full max-w-[1500px] px-3 sm:px-7 lg:px-10">
         {/* Heading */}
         <div className="mb-7 flex flex-col justify-between gap-4 sm:mb-9 md:flex-row md:items-end">
           <div>

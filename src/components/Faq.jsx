@@ -92,7 +92,7 @@ export default function FAQ({
   return (
     <section
       id="faq"
-      className="relative isolate w-full overflow-hidden bg-white px-5 py-10 
+      className="relative isolate w-full overflow-hidden bg-white px-3 py-10 
       sm:px-8 sm:py-10 lg:px-10 lg:py-15"
     >
       {/* BACKGROUND DECORATION */}

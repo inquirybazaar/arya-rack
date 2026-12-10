@@ -126,7 +126,7 @@ export default function Price() {
 
       {/* ================= HERO SECTION ================= */}
 
-      <div className="relative px-4 pb-7 pt-8 sm:px-7 lg:px-10 lg:pt-10">
+      <div className="relative px-3 pb-7 pt-8 sm:px-7 lg:px-10 lg:pt-10">
         <div className="absolute -left-32 top-40 h-80 w-80 rounded-full bg-orange-100/50 blur-[100px]" />
 
         <div className="relative mx-auto max-w-[1750px]">

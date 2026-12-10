@@ -7,7 +7,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import HowWork from "@/components/HowWork";
 import Industries from "@/components/Industries";
-import Marquee from "@/components/Maequee";
+import FeatureMarquee from "@/components/Maequee";
 import Price from "@/components/Price";
 import Products from "@/components/Products";
 import VideosSection from "@/components/VideosSection";
@@ -24,25 +24,25 @@ export const metadata = {
 export default function Home() {
   return (
     <>
-  <Hero/>
-  <div className="flex flex-col">
-  <div className="order-3 md:order-2">
-    <About />
-  </div>
+      <Hero />
+      <div className="flex flex-col">
+        <div className="order-3 md:order-2">
+          <About />
+        </div>
 
-  <div className="order-1 md:order-2">
-    <Categories />
-  </div>
-  </div>
-  <CTA/>
-  <VideosSection/>
-  <Products/>
-  <Industries/>
-  <Price/>
-  <Marquee/>
-  <HowWork/>
-  <FAQ/>
-  <Form/>
-  </>
+        <div className="order-1 md:order-2">
+          <Categories />
+        </div>
+      </div>
+      <CTA />
+      <VideosSection />
+      <Products />
+      <Industries />
+      <Price />
+      <FeatureMarquee />
+      <HowWork />
+      <FAQ />
+      <Form />
+    </>
   );
 }
