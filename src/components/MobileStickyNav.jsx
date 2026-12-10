@@ -18,62 +18,62 @@ import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 
 const categories = [
   {
-    
+
     name: "Supermarket & Grocery Display Racks",
     slug: "supermarket-grocery-display-racks",
   },
   {
-    
+
     name: "Fruit & Vegetable Display Racks",
     slug: "fruit-vegetable-display-racks",
   },
   {
-    
+
     name: "Garment & Clothing Display Racks",
     slug: "garment-clothing-display-racks",
   },
   {
-    
+
     name: "Footwear & Shoe Display Racks",
     slug: "footwear-shoe-display-racks",
   },
   {
-  
+
     name: "Pharmacy & Medical Store Racks",
     slug: "pharmacy-medical-store-racks",
   },
   {
-    
+
     name: "Mobile & Electronics Display Racks",
     slug: "mobile-electronics-display-racks",
   },
   {
-   
+
     name: "Cosmetic, Beauty & Accessories Display Racks",
     slug: "cosmetic-beauty-accessories-display-racks",
   },
   {
-   
+
     name: "Bakery, Snacks & Confectionery Display Racks",
     slug: "bakery-snacks-confectionery-display-racks",
   },
   {
-   
+
     name: "Hardware, Paint & Tool Display Racks",
     slug: "hardware-paint-tool-display-racks",
   },
   {
-    
+
     name: "Stationery, Book & Toy Display Racks",
     slug: "stationery-book-toy-display-racks",
   },
   {
-    
+
     name: "Wall Mounted & Slatwall Display Systems",
     slug: "wall-mounted-slatwall-display-systems",
   },
   {
-   
+
     name: "Promotional & Countertop Display Stands",
     slug: "promotional-countertop-display-stands",
   },
@@ -114,7 +114,7 @@ export default function MobileStickyNav({
 
             {/* Popup Header */}
             <div className="mb-4 flex items-center justify-between border-b border-slate-100 pb-3">
-           
+
 
               <button
                 onClick={closePopup}
@@ -137,7 +137,7 @@ export default function MobileStickyNav({
                   }}
                   className="group flex min-w-0 items-start gap-2.5"
                 >
-        
+
 
                   {/* Category Name */}
                   <span className="pt-0.5 text-[12px] font-medium leading-[1.5] text-[#283b57] transition-colors group-active:text-[#f36b0b]">
@@ -154,8 +154,7 @@ export default function MobileStickyNav({
 
       <div className="fixed bottom-0 left-0 right-0 z-[9999] border-t border-slate-200 bg-white shadow-[0_-5px_20px_rgba(0,0,0,0.08)] md:hidden">
 
-        <div className="mx-auto grid h-[65px] max-w-xl grid-cols-5 items-center px-1 pb-[env(safe-area-inset-bottom)]">
-
+        <div className="mx-auto grid h-[70px] max-w-xl grid-cols-5 items-center py-3 px-1 pb-[env(safe-area-inset-bottom)]">
           {/* HOME */}
           <Link
             href="/"
@@ -181,9 +180,8 @@ export default function MobileStickyNav({
             className="relative flex h-full flex-col items-center justify-center gap-1 text-[#17202c]"
           >
             <span
-              className={`absolute -top-[17px] flex h-[43px] w-[43px] items-center justify-center rounded-full border-[3px] border-white bg-[#ffcc00] text-black shadow-md transition-transform ${
-                productsOpen ? "rotate-45" : ""
-              }`}
+              className={`absolute -top-[25px] flex h-[43px] w-[43px] items-center justify-center rounded-full border-[3px] border-white bg-[#ffcc00] text-black shadow-md transition-transform ${productsOpen ? "rotate-45" : ""
+                }`}
             >
               {productsOpen ? (
                 <X size={21} strokeWidth={2.8} />
@@ -197,8 +195,6 @@ export default function MobileStickyNav({
             </span>
           </button>
 
- 
-
           {/* CALL */}
           <a
             href="tel:+918587901795"
@@ -209,15 +205,15 @@ export default function MobileStickyNav({
             <span className="text-[12px] font-semibold">Call Now</span>
           </a>
 
-                   {/* WHATSAPP */}
-          <Link
+          {/* WHATSAPP */}
+          <a
             href="https://wa.me/918587901795"
             onClick={() => handleWhatsappClick({ source: "Website Navbar" })}
             className="flex h-full flex-col items-center justify-center gap-1 text-[#17202c]"
           >
             <MessageCircle size={17} strokeWidth={2.5} />
             <span className="text-[12px] font-semibold">WhatsApp</span>
-          </Link>
+          </a>
         </div>
       </div>
 
