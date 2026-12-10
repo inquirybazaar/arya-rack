@@ -161,9 +161,11 @@ These display racks are intended for central aisles, supermarkets and hypermarke
 
     // SEO
     seo: {
-      title: "Double Sided Gondola Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures double sided gondola supermarket rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Double Sided Gondola Supermarket Rack | Arya Insulation",
+      description: "Explore the double sided gondola supermarket rack for merchandising products on both sides of supermarket aisles. Contact Arya Insulation for product details.",
       slug: "double-sided-gondola-supermarket-rack",
+      primaryKeyword: "double sided gondola supermarket rack",
+      canonical: "/double-sided-gondola-supermarket-rack",
     },
 
     brochure: "",
@@ -248,8 +250,10 @@ These display racks are intended for supermarket wall sections. Retailers, deale
     // SEO
     seo: {
       title: "Single Sided Wall Gondola Rack | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures single sided wall gondola rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      description: "Explore the single sided wall gondola rack for wall-side merchandising in supermarkets. Contact Arya Insulation for product details.",
       slug: "single-sided-wall-gondola-rack",
+      primaryKeyword: "single sided wall gondola rack",
+      canonical: "/single-sided-wall-gondola-rack",
     },
 
     brochure: "",
@@ -333,9 +337,11 @@ These display racks are intended for aisle ends & offer displays. Retailers, dea
 
     // SEO
     seo: {
-      title: "End Cap Gondola Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures end cap gondola display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "End Cap Gondola Display Rack | Arya Insulation",
+      description: "Explore the end cap gondola display rack for promotional displays at supermarket aisle ends. Contact Arya Insulation for product details.",
       slug: "end-cap-gondola-display-rack",
+      primaryKeyword: "end cap gondola display rack",
+      canonical: "/end-cap-gondola-display-rack",
     },
 
     brochure: "",
@@ -419,9 +425,11 @@ These display racks are intended for store corners and connecting aisle sections
 
     // SEO
     seo: {
-      title: "Corner Gondola Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures corner gondola display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Corner Gondola Display Rack | Arya Insulation",
+      description: "Explore the corner gondola display rack for making use of corner space in supermarkets. Contact Arya Insulation for product details.",
       slug: "corner-gondola-display-rack",
+      primaryKeyword: "corner gondola display rack",
+      canonical: "/corner-gondola-display-rack",
     },
 
     brochure: "",
@@ -505,9 +513,11 @@ These display racks are intended for grocery & fmcg stores. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Perforated Back Panel Grocery Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures perforated back panel grocery rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Perforated Back Panel Grocery Rack | Arya Insulation",
+      description: "Explore the perforated back panel grocery rack for organising grocery products on retail shelves. Contact Arya Insulation for product details.",
       slug: "perforated-back-panel-grocery-rack",
+      primaryKeyword: "perforated back panel grocery rack",
+      canonical: "/perforated-back-panel-grocery-rack",
     },
 
     brochure: "",
@@ -591,9 +601,11 @@ These display racks are intended for packaged food & fmcg. Retailers, dealers, s
 
     // SEO
     seo: {
-      title: "Wire Mesh Back Grocery Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wire mesh back grocery display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Wire Mesh Back Grocery Display Rack | Arya Insulation",
+      description: "Explore the wire mesh back grocery display rack for organising groceries and packaged products on shelves. Contact Arya Insulation for product details.",
       slug: "wire-mesh-back-grocery-display-rack",
+      primaryKeyword: "wire mesh back grocery display rack",
+      canonical: "/wire-mesh-back-grocery-display-rack",
     },
 
     brochure: "",
@@ -677,9 +689,11 @@ These display racks are intended for backstore inventory, cartons and bulk stock
 
     // SEO
     seo: {
-      title: "Heavy Duty Supermarket Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures heavy duty supermarket storage rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Heavy Duty Supermarket Storage Rack | Arya Insulation",
+      description: "Explore the heavy duty supermarket storage rack for storing retail stock and supplies in supermarkets. Contact Arya Insulation for product details.",
       slug: "heavy-duty-supermarket-storage-rack",
+      primaryKeyword: "heavy duty supermarket storage rack",
+      canonical: "/heavy-duty-supermarket-storage-rack",
     },
 
     brochure: "",
@@ -764,8 +778,10 @@ These display racks are intended for premium & organic stores. Retailers, dealer
     // SEO
     seo: {
       title: "Wooden Finish Supermarket Rack | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wooden finish supermarket rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      description: "Explore the wooden finish supermarket rack for organising products in supermarkets and grocery stores. Contact Arya Insulation for product details.",
       slug: "wooden-finish-supermarket-rack",
+      primaryKeyword: "wooden finish supermarket rack",
+      canonical: "/wooden-finish-supermarket-rack",
     },
 
     brochure: "",
@@ -849,9 +865,11 @@ These display racks are intended for dry fruits & bulk foods. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Gravity Bin Dry Fruit Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures gravity bin dry fruit display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Gravity Bin Dry Fruit Display Rack | Arya Insulation",
+      description: "Explore the gravity bin dry fruit display rack for displaying dry fruits in grocery and retail stores. Contact Arya Insulation for product details.",
       slug: "gravity-bin-dry-fruit-display-rack",
+      primaryKeyword: "gravity bin dry fruit display rack",
+      canonical: "/gravity-bin-dry-fruit-display-rack",
     },
 
     brochure: "",
@@ -935,9 +953,11 @@ These display racks are intended for loose grains & staples. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Rice & Pulses Bin Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures rice & pulses bin display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Rice & Pulses Bin Display Rack | Arya Insulation",
+      description: "Explore the rice & pulses bin display rack for storing and presenting rice and pulses in grocery shops. Contact Arya Insulation for product details.",
       slug: "rice-and-pulses-bin-display-rack",
+      primaryKeyword: "rice & pulses bin display rack",
+      canonical: "/rice-and-pulses-bin-display-rack",
     },
 
     brochure: "",
@@ -1022,9 +1042,11 @@ These display racks are intended for supermarket fresh section. Retailers, deale
 
     // SEO
     seo: {
-      title: "Fruit & Vegetable Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures fruit & vegetable display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Fruit & Vegetable Display Rack | Arya Insulation",
+      description: "Explore the fruit & vegetable display rack for presenting fresh produce in grocery stores. Contact Arya Insulation for product details.",
       slug: "fruit-and-vegetable-display-rack",
+      primaryKeyword: "fruit & vegetable display rack",
+      canonical: "/fruit-and-vegetable-display-rack",
     },
 
     brochure: "",
@@ -1108,9 +1130,11 @@ These display racks are intended for fruit shops & supermarkets. Retailers, deal
 
     // SEO
     seo: {
-      title: "Stepped Fruit Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures stepped fruit display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Stepped Fruit Display Rack | Arya Insulation",
+      description: "Explore the stepped fruit display rack for displaying fresh fruit in grocery stores. Contact Arya Insulation for product details.",
       slug: "stepped-fruit-display-rack",
+      primaryKeyword: "stepped fruit display rack",
+      canonical: "/stepped-fruit-display-rack",
     },
 
     brochure: "",
@@ -1194,9 +1218,11 @@ These display racks are intended for organic & premium stores. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Vegetable Stand Manufacturer | Arya Insulation",
-      description: "Get vegetable display stand from Arya Insulation Pvt Ltd. MS steel construction for organic & premium stores. Enquire about sizes and custom configurations.",
+      title: "Vegetable Display Stand | Arya Insulation",
+      description: "Explore the vegetable display stand for presenting fresh vegetables in grocery shops. Contact Arya Insulation for product details.",
       slug: "vegetable-display-stand",
+      primaryKeyword: "vegetable display stand",
+      canonical: "/vegetable-display-stand",
     },
 
     brochure: "",
@@ -1280,9 +1306,11 @@ These display racks are intended for wet & fresh produce areas. Retailers, deale
 
     // SEO
     seo: {
-      title: "Stainless Steel Vegetable Rack | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures stainless steel vegetable display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Stainless Steel Vegetable Display Rack | Arya Insulation",
+      description: "Explore the stainless steel vegetable display rack for fresh produce displays in grocery stores. Contact Arya Insulation for product details.",
       slug: "stainless-steel-vegetable-display-rack",
+      primaryKeyword: "stainless steel vegetable display rack",
+      canonical: "/stainless-steel-vegetable-display-rack",
     },
 
     brochure: "",
@@ -1366,9 +1394,11 @@ These display racks are intended for fruit shops & mini marts. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Basket Type Fruit Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures basket type fruit display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Basket Type Fruit Display Rack | Arya Insulation",
+      description: "Explore the basket type fruit display rack for displaying fruit in grocery and produce shops. Contact Arya Insulation for product details.",
       slug: "basket-type-fruit-display-rack",
+      primaryKeyword: "basket type fruit display rack",
+      canonical: "/basket-type-fruit-display-rack",
     },
 
     brochure: "",
@@ -1452,9 +1482,11 @@ These display racks are intended for store centre fresh zone. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Island Fruit & Vegetable Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures island fruit & vegetable display table in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Island Fruit & Vegetable Display Table | Arya Insulation",
+      description: "Explore the island fruit & vegetable display table for presenting fresh produce in grocery stores. Contact Arya Insulation for product details.",
       slug: "island-fruit-and-vegetable-display-table",
+      primaryKeyword: "island fruit & vegetable display table",
+      canonical: "/island-fruit-and-vegetable-display-table",
     },
 
     brochure: "",
@@ -1538,9 +1570,11 @@ These display racks are intended for vegetable shops (wall side). Retailers, dea
 
     // SEO
     seo: {
-      title: "Wall Mounted Vegetable Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wall mounted vegetable display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Wall Mounted Vegetable Display Rack | Arya Insulation",
+      description: "Explore the wall mounted vegetable display rack for displaying produce while saving floor space. Contact Arya Insulation for product details.",
       slug: "wall-mounted-vegetable-display-rack",
+      primaryKeyword: "wall mounted vegetable display rack",
+      canonical: "/wall-mounted-vegetable-display-rack",
     },
 
     brochure: "",
@@ -1624,9 +1658,11 @@ These display racks are intended for vegetable shops & kirana. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Onion & Potato Storage Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures onion & potato storage display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Onion & Potato Storage Display Rack | Arya Insulation",
+      description: "Explore the onion & potato storage display rack for storing and displaying onions and potatoes in produce shops. Contact Arya Insulation for product details.",
       slug: "onion-and-potato-storage-display-rack",
+      primaryKeyword: "onion & potato storage display rack",
+      canonical: "/onion-and-potato-storage-display-rack",
     },
 
     brochure: "",
@@ -1710,9 +1746,11 @@ These display racks are intended for mandi & vegetable vendors. Retailers, deale
 
     // SEO
     seo: {
-      title: "Stackable Vegetable Rack Manufacturer | Arya Insulation",
-      description: "Get stackable vegetable rack from Arya Insulation Pvt Ltd. MS steel construction for mandi & vegetable vendors. Enquire about sizes and custom configurations.",
+      title: "Stackable Vegetable Rack | Arya Insulation",
+      description: "Explore the stackable vegetable rack for displaying vegetables in grocery shops. Contact Arya Insulation for product details.",
       slug: "stackable-vegetable-rack",
+      primaryKeyword: "stackable vegetable rack",
+      canonical: "/stackable-vegetable-rack",
     },
 
     brochure: "",
@@ -1797,9 +1835,11 @@ These display racks are intended for apparel showrooms. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Round Garment Rack Manufacturer | Arya Insulation",
-      description: "Get round garment display rack from Arya Insulation Pvt Ltd. MS steel construction for apparel showrooms. Enquire about sizes and custom configurations.",
+      title: "Round Garment Display Rack | Arya Insulation",
+      description: "Explore the round garment display rack for presenting clothing around a retail floor display. Contact Arya Insulation for product details.",
       slug: "round-garment-display-rack",
+      primaryKeyword: "round garment display rack",
+      canonical: "/round-garment-display-rack",
     },
 
     brochure: "",
@@ -1883,9 +1923,11 @@ These display racks are intended for apparel showrooms. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Two Way Garment Rack Manufacturer | Arya Insulation",
-      description: "Get two way garment display rack from Arya Insulation Pvt Ltd. MS steel construction for apparel showrooms. Enquire about sizes and custom configurations.",
+      title: "Two Way Garment Display Rack | Arya Insulation",
+      description: "Explore the two way garment display rack for presenting garments from multiple sides. Contact Arya Insulation for product details.",
       slug: "two-way-garment-display-rack",
+      primaryKeyword: "two way garment display rack",
+      canonical: "/two-way-garment-display-rack",
     },
 
     brochure: "",
@@ -1969,9 +2011,11 @@ These display racks are intended for apparel showrooms & malls. Retailers, deale
 
     // SEO
     seo: {
-      title: "Four Way Garment Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures four way garment display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Four Way Garment Display Rack | Arya Insulation",
+      description: "Explore the four way garment display rack for presenting clothing in apparel stores. Contact Arya Insulation for product details.",
       slug: "four-way-garment-display-rack",
+      primaryKeyword: "four way garment display rack",
+      canonical: "/four-way-garment-display-rack",
     },
 
     brochure: "",
@@ -2055,9 +2099,11 @@ These display racks are intended for boutiques. Retailers, dealers, store planne
 
     // SEO
     seo: {
-      title: "Single Rail Clothes Rack Manufacturer | Arya Insulation",
-      description: "Get single rail clothes display rack from Arya Insulation Pvt Ltd. MS steel construction for boutiques. Enquire about sizes and custom configurations.",
+      title: "Single Rail Clothes Display Rack | Arya Insulation",
+      description: "Explore the single rail clothes display rack for hanging clothing in apparel stores. Contact Arya Insulation for product details.",
       slug: "single-rail-clothes-display-rack",
+      primaryKeyword: "single rail clothes display rack",
+      canonical: "/single-rail-clothes-display-rack",
     },
 
     brochure: "",
@@ -2141,9 +2187,11 @@ These display racks are intended for boutiques & showrooms. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Double Rail Garment Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures double rail garment display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Double Rail Garment Display Rack | Arya Insulation",
+      description: "Explore the double rail garment display rack for hanging apparel in clothing stores. Contact Arya Insulation for product details.",
       slug: "double-rail-garment-display-rack",
+      primaryKeyword: "double rail garment display rack",
+      canonical: "/double-rail-garment-display-rack",
     },
 
     brochure: "",
@@ -2227,9 +2275,11 @@ These display racks are intended for showroom walls. Retailers, dealers, store p
 
     // SEO
     seo: {
-      title: "Wall Mounted Garment Rack Manufacturer | Arya Insulation",
-      description: "Get wall mounted garment display rack from Arya Insulation Pvt Ltd. MS steel construction for showroom walls. Enquire about sizes and custom configurations.",
+      title: "Wall Mounted Garment Display Rack | Arya Insulation",
+      description: "Explore the wall mounted garment display rack for presenting clothing along store walls. Contact Arya Insulation for product details.",
       slug: "wall-mounted-garment-display-rack",
+      primaryKeyword: "wall mounted garment display rack",
+      canonical: "/wall-mounted-garment-display-rack",
     },
 
     brochure: "",
@@ -2313,9 +2363,11 @@ These display racks are intended for exhibitions & stock movement. Retailers, de
 
     // SEO
     seo: {
-      title: "Rolling Garment Rack Manufacturer | Arya Insulation",
-      description: "Get rolling garment rack from Arya Insulation Pvt Ltd. MS steel construction for exhibitions & stock movement. Enquire about sizes and custom configurations.",
+      title: "Rolling Garment Rack | Arya Insulation",
+      description: "Explore the rolling garment rack for moving and organising garments in clothing stores. Contact Arya Insulation for product details.",
       slug: "rolling-garment-rack",
+      primaryKeyword: "rolling garment rack",
+      canonical: "/rolling-garment-rack",
     },
 
     brochure: "",
@@ -2399,9 +2451,11 @@ These display racks are intended for saree & ethnic wear shops. Retailers, deale
 
     // SEO
     seo: {
-      title: "Saree Rack Manufacturer | Arya Insulation",
-      description: "Get saree display rack from Arya Insulation Pvt Ltd. MS steel construction for saree & ethnic wear shops. Enquire about sizes and custom configurations.",
+      title: "Saree Display Rack in Delhi | Arya Insulation",
+      description: "Explore the saree display rack for organising sarees in clothing stores. Contact Arya Insulation for product details.",
       slug: "saree-display-rack",
+      primaryKeyword: "saree display rack",
+      canonical: "/saree-display-rack",
     },
 
     brochure: "",
@@ -2485,9 +2539,11 @@ These display racks are intended for lingerie & innerwear stores. Retailers, dea
 
     // SEO
     seo: {
-      title: "Innerwear Rack Manufacturer | Arya Insulation",
-      description: "Get innerwear display rack from Arya Insulation Pvt Ltd. MS steel construction for lingerie & innerwear stores. Enquire about sizes and custom configurations.",
+      title: "Innerwear Display Rack | Arya Insulation",
+      description: "Explore the innerwear display rack for organising innerwear in apparel stores. Contact Arya Insulation for product details.",
       slug: "innerwear-display-rack",
+      primaryKeyword: "innerwear display rack",
+      canonical: "/innerwear-display-rack",
     },
 
     brochure: "",
@@ -2571,9 +2627,11 @@ These display racks are intended for premium apparel stores. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Nesting Table Garment Manufacturer | Arya Insulation",
-      description: "Get nesting table garment display from Arya Insulation Pvt Ltd. MS steel construction for premium apparel stores. Enquire about sizes and custom configurations.",
+      title: "Nesting Table Garment Display | Arya Insulation",
+      description: "Explore the nesting table garment display for presenting folded garments in apparel stores. Contact Arya Insulation for product details.",
       slug: "nesting-table-garment-display",
+      primaryKeyword: "nesting table garment display",
+      canonical: "/nesting-table-garment-display",
     },
 
     brochure: "",
@@ -2658,9 +2716,11 @@ These display racks are intended for footwear showrooms. Retailers, dealers, sto
 
     // SEO
     seo: {
-      title: "Wall Mounted Shoe Rack Manufacturer | Arya Insulation",
-      description: "Get wall mounted shoe display rack from Arya Insulation Pvt Ltd. MS steel construction for footwear showrooms. Enquire about sizes and custom configurations.",
+      title: "Wall Mounted Shoe Display Rack | Arya Insulation",
+      description: "Explore the wall mounted shoe display rack for displaying shoes while using wall space. Contact Arya Insulation for product details.",
       slug: "wall-mounted-shoe-display-rack",
+      primaryKeyword: "wall mounted shoe display rack",
+      canonical: "/wall-mounted-shoe-display-rack",
     },
 
     brochure: "",
@@ -2744,9 +2804,11 @@ These display racks are intended for footwear shops. Retailers, dealers, store p
 
     // SEO
     seo: {
-      title: "Floor Standing Shoe Rack Manufacturer | Arya Insulation",
-      description: "Get floor standing shoe display rack from Arya Insulation Pvt Ltd. MS steel construction for footwear shops. Enquire about sizes and custom configurations.",
+      title: "Floor Standing Shoe Display Rack | Arya Insulation",
+      description: "Explore the floor standing shoe display rack for showcasing footwear in shoe shops. Contact Arya Insulation for product details.",
       slug: "floor-standing-shoe-display-rack",
+      primaryKeyword: "floor standing shoe display rack",
+      canonical: "/floor-standing-shoe-display-rack",
     },
 
     brochure: "",
@@ -2831,9 +2893,11 @@ These display racks are intended for boutique footwear stores. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Shoe Rack Manufacturer | Arya Insulation",
-      description: "Get shoe display rack from Arya Insulation Pvt Ltd. MS steel construction for boutique footwear stores. Enquire about sizes and custom configurations.",
+      title: "Shoe Display Rack in Delhi | Arya Insulation",
+      description: "Explore the shoe display rack for showcasing footwear in shoe shops. Contact Arya Insulation for product details.",
       slug: "shoe-display-rack",
+      primaryKeyword: "shoe display rack",
+      canonical: "/shoe-display-rack",
     },
 
     brochure: "",
@@ -2917,9 +2981,11 @@ These display racks are intended for sports stores. Retailers, dealers, store pl
 
     // SEO
     seo: {
-      title: "Sports Shoe Rack Manufacturer | Arya Insulation",
-      description: "Get sports shoe display rack from Arya Insulation Pvt Ltd. MS steel construction for sports stores. Enquire about sizes and custom configurations.",
+      title: "Sports Shoe Display Rack | Arya Insulation",
+      description: "Explore the sports shoe display rack for showcasing sports footwear in shoe stores. Contact Arya Insulation for product details.",
       slug: "sports-shoe-display-rack",
+      primaryKeyword: "sports shoe display rack",
+      canonical: "/sports-shoe-display-rack",
     },
 
     brochure: "",
@@ -3003,9 +3069,11 @@ These display racks are intended for ladies' sandals, heels, children's shoes an
 
     // SEO
     seo: {
-      title: "Ladies & Kids Footwear Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures ladies & kids footwear display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Ladies & Kids Footwear Display Rack | Arya Insulation",
+      description: "Explore the ladies & kids footwear display rack for displaying footwear for women and children. Contact Arya Insulation for product details.",
       slug: "ladies-and-kids-footwear-display-rack",
+      primaryKeyword: "ladies & kids footwear display rack",
+      canonical: "/ladies-and-kids-footwear-display-rack",
     },
 
     brochure: "",
@@ -3089,9 +3157,11 @@ These display racks are intended for footwear & general stores. Retailers, deale
 
     // SEO
     seo: {
-      title: "Slipper & Chappal Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures slipper & chappal display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Slipper & Chappal Display Rack | Arya Insulation",
+      description: "Explore the slipper & chappal display rack for organising slippers and chappals in footwear shops. Contact Arya Insulation for product details.",
       slug: "slipper-and-chappal-display-rack",
+      primaryKeyword: "slipper & chappal display rack",
+      canonical: "/slipper-and-chappal-display-rack",
     },
 
     brochure: "",
@@ -3175,9 +3245,11 @@ These display racks are intended for footwear & apparel stores. Retailers, deale
 
     // SEO
     seo: {
-      title: "Socks Rack Manufacturer | Arya Insulation",
-      description: "Get socks display rack from Arya Insulation Pvt Ltd. MS steel construction for footwear & apparel stores. Enquire about sizes and custom configurations.",
+      title: "Socks Display Rack in New Delhi| Arya Insulation",
+      description: "Explore the socks display rack for displaying socks in clothing and footwear stores. Contact Arya Insulation for product details.",
       slug: "socks-display-rack",
+      primaryKeyword: "socks display rack",
+      canonical: "/socks-display-rack",
     },
 
     brochure: "",
@@ -3262,9 +3334,11 @@ These display racks are intended for chemist & pharmacy shops. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Medical Store Wall Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures medical store wall display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Medical Store Wall Display Rack | Arya Insulation",
+      description: "Explore the medical store wall display rack for organising products in medical stores. Contact Arya Insulation for product details.",
       slug: "medical-store-wall-display-rack",
+      primaryKeyword: "medical store wall display rack",
+      canonical: "/medical-store-wall-display-rack",
     },
 
     brochure: "",
@@ -3348,9 +3422,11 @@ These display racks are intended for chain pharmacies. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Pharmacy Gondola Rack Manufacturer | Arya Insulation",
-      description: "Get pharmacy gondola display rack from Arya Insulation Pvt Ltd. MS steel construction for chain pharmacies. Enquire about sizes and custom configurations.",
+      title: "Pharmacy Gondola Display Rack | Arya Insulation",
+      description: "Explore the pharmacy gondola display rack for displaying medicines and healthcare products in pharmacies. Contact Arya Insulation for product details.",
       slug: "pharmacy-gondola-display-rack",
+      primaryKeyword: "pharmacy gondola display rack",
+      canonical: "/pharmacy-gondola-display-rack",
     },
 
     brochure: "",
@@ -3434,9 +3510,11 @@ These display racks are intended for pharmacy back storage. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Medicine Drawer Storage Rack Manufacturer | Arya Insulation",
-      description: "Get medicine drawer storage rack from Arya Insulation Pvt Ltd. MS steel construction for pharmacy back storage. Enquire about sizes and custom configurations.",
+      title: "Medicine Drawer Storage Rack | Arya Insulation",
+      description: "Explore the medicine drawer storage rack for medicine storage in chemist shops. Contact Arya Insulation for product details.",
       slug: "medicine-drawer-storage-rack",
+      primaryKeyword: "medicine drawer storage rack",
+      canonical: "/medicine-drawer-storage-rack",
     },
 
     brochure: "",
@@ -3521,8 +3599,10 @@ These display racks are intended for chemist shops. Retailers, dealers, store pl
     // SEO
     seo: {
       title: "Medicine Strip Storage Bin Rack | Arya Insulation",
-      description: "Get medicine strip storage bin rack from Arya Insulation Pvt Ltd. MS steel construction for chemist shops. Enquire about sizes and custom configurations.",
+      description: "Explore the medicine strip storage bin rack for sorting medicine strips in pharmacy spaces. Contact Arya Insulation for product details.",
       slug: "medicine-strip-storage-bin-rack",
+      primaryKeyword: "medicine strip storage bin rack",
+      canonical: "/medicine-strip-storage-bin-rack",
     },
 
     brochure: "",
@@ -3606,9 +3686,11 @@ These display racks are intended for pharmacy billing counter. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Pharmacy Counter Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures pharmacy counter display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Pharmacy Counter Display Rack | Arya Insulation",
+      description: "Explore the pharmacy counter display rack for organising pharmacy products at store counters. Contact Arya Insulation for product details.",
       slug: "pharmacy-counter-display-rack",
+      primaryKeyword: "pharmacy counter display rack",
+      canonical: "/pharmacy-counter-display-rack",
     },
 
     brochure: "",
@@ -3692,9 +3774,11 @@ These display racks are intended for chemist shops. Retailers, dealers, store pl
 
     // SEO
     seo: {
-      title: "Medicine Cabinet Manufacturer | Arya Insulation",
-      description: "Get medicine display cabinet from Arya Insulation Pvt Ltd. MS steel construction for chemist shops. Enquire about sizes and custom configurations.",
+      title: "Medicine Display Cabinet | Arya Insulation",
+      description: "Explore the medicine display cabinet for organising medicines in chemist shops. Contact Arya Insulation for product details.",
       slug: "medicine-display-cabinet",
+      primaryKeyword: "medicine display cabinet",
+      canonical: "/medicine-display-cabinet",
     },
 
     brochure: "",
@@ -3778,9 +3862,11 @@ These display racks are intended for pharmacy hanging products. Retailers, deale
 
     // SEO
     seo: {
-      title: "Perforated Pharmacy Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures perforated pharmacy display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Perforated Pharmacy Display Rack | Arya Insulation",
+      description: "Explore the perforated pharmacy display rack for displaying pharmacy products with peg and shelf options. Contact Arya Insulation for product details.",
       slug: "perforated-pharmacy-display-rack",
+      primaryKeyword: "perforated pharmacy display rack",
+      canonical: "/perforated-pharmacy-display-rack",
     },
 
     brochure: "",
@@ -3864,9 +3950,11 @@ These display racks are intended for surgical & medical supply stores. Retailers
 
     // SEO
     seo: {
-      title: "Surgical Items Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures surgical items display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Surgical Items Display Rack | Arya Insulation",
+      description: "Explore the surgical items display rack for organising surgical supplies in medical stores. Contact Arya Insulation for product details.",
       slug: "surgical-items-display-rack",
+      primaryKeyword: "surgical items display rack",
+      canonical: "/surgical-items-display-rack",
     },
 
     brochure: "",
@@ -3950,9 +4038,11 @@ These display racks are intended for pharmacy counters. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Countertop Healthcare Stand Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures countertop healthcare display stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Countertop Healthcare Display Stand | Arya Insulation",
+      description: "Explore the countertop healthcare display stand for displaying healthcare products on retail counters. Contact Arya Insulation for product details.",
       slug: "countertop-healthcare-display-stand",
+      primaryKeyword: "countertop healthcare display stand",
+      canonical: "/countertop-healthcare-display-stand",
     },
 
     brochure: "",
@@ -4037,9 +4127,11 @@ These display racks are intended for mobile shops. Retailers, dealers, store pla
 
     // SEO
     seo: {
-      title: "Mobile Accessories Rack Manufacturer | Arya Insulation",
-      description: "Get mobile accessories display rack from Arya Insulation Pvt Ltd. MS steel construction for mobile shops. Enquire about sizes and custom configurations.",
+      title: "Mobile Accessories Display Rack | Arya Insulation",
+      description: "Explore the mobile accessories display rack for displaying mobile accessories in retail stores. Contact Arya Insulation for product details.",
       slug: "mobile-accessories-display-rack",
+      primaryKeyword: "mobile accessories display rack",
+      canonical: "/mobile-accessories-display-rack",
     },
 
     brochure: "",
@@ -4123,9 +4215,11 @@ These display racks are intended for mobile accessory shops. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Slatwall Mobile Accessories Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures slatwall mobile accessories rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Slatwall Mobile Accessories Rack | Arya Insulation",
+      description: "Explore the slatwall mobile accessories rack for presenting mobile accessories on slatwall panels. Contact Arya Insulation for product details.",
       slug: "slatwall-mobile-accessories-rack",
+      primaryKeyword: "slatwall mobile accessories rack",
+      canonical: "/slatwall-mobile-accessories-rack",
     },
 
     brochure: "",
@@ -4209,9 +4303,11 @@ These display racks are intended for mobile shop counters. Retailers, dealers, s
 
     // SEO
     seo: {
-      title: "Revolving Mobile Accessories Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures revolving mobile accessories stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Revolving Mobile Accessories Stand | Arya Insulation",
+      description: "Explore the revolving mobile accessories stand for displaying mobile accessories in a compact retail footprint. Contact Arya Insulation for product details.",
       slug: "revolving-mobile-accessories-stand",
+      primaryKeyword: "revolving mobile accessories stand",
+      canonical: "/revolving-mobile-accessories-stand",
     },
 
     brochure: "",
@@ -4295,9 +4391,11 @@ These display racks are intended for electronics stores. Retailers, dealers, sto
 
     // SEO
     seo: {
-      title: "Earphone & Headphone Stand Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures earphone & headphone display stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Earphone & Headphone Display Stand | Arya Insulation",
+      description: "Explore the earphone & headphone display stand for showcasing audio accessories in electronics shops. Contact Arya Insulation for product details.",
       slug: "earphone-and-headphone-display-stand",
+      primaryKeyword: "earphone & headphone display stand",
+      canonical: "/earphone-and-headphone-display-stand",
     },
 
     brochure: "",
@@ -4381,9 +4479,11 @@ These display racks are intended for electronics & watch stores. Retailers, deal
 
     // SEO
     seo: {
-      title: "Smartwatch Stand Manufacturer | Arya Insulation",
-      description: "Get smartwatch display stand from Arya Insulation Pvt Ltd. MS steel construction for electronics & watch stores. Enquire about sizes and custom configurations.",
+      title: "Smartwatch Display Stand | Arya Insulation",
+      description: "Explore the smartwatch display stand for showcasing smartwatches in electronics stores. Contact Arya Insulation for product details.",
       slug: "smartwatch-display-stand",
+      primaryKeyword: "smartwatch display stand",
+      canonical: "/smartwatch-display-stand",
     },
 
     brochure: "",
@@ -4467,9 +4567,11 @@ These display racks are intended for mobile showrooms. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Mobile Phone Counter Manufacturer | Arya Insulation",
-      description: "Get mobile phone display counter from Arya Insulation Pvt Ltd. MS steel construction for mobile showrooms. Enquire about sizes and custom configurations.",
+      title: "Mobile Phone Display Counter | Arya Insulation",
+      description: "Explore the mobile phone display counter for presenting mobile phones in retail showrooms. Contact Arya Insulation for product details.",
       slug: "mobile-phone-display-counter",
+      primaryKeyword: "mobile phone display counter",
+      canonical: "/mobile-phone-display-counter",
     },
 
     brochure: "",
@@ -4553,9 +4655,11 @@ These display racks are intended for electronics showrooms. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Tablet & Laptop Table Manufacturer | Arya Insulation",
-      description: "Get tablet & laptop display table from Arya Insulation Pvt Ltd. MS steel construction for electronics showrooms. Enquire about sizes and custom configurations.",
+      title: "Tablet & Laptop Display Table | Arya Insulation",
+      description: "Explore the tablet & laptop display table for presenting tablets and laptops in electronics stores. Contact Arya Insulation for product details.",
       slug: "tablet-and-laptop-display-table",
+      primaryKeyword: "tablet & laptop display table",
+      canonical: "/tablet-and-laptop-display-table",
     },
 
     brochure: "",
@@ -4639,9 +4743,11 @@ These display racks are intended for electronics hypermarkets. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Electronics Gondola Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures electronics gondola display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Electronics Gondola Display Rack | Arya Insulation",
+      description: "Explore the electronics gondola display rack for displaying electronic products in retail showrooms. Contact Arya Insulation for product details.",
       slug: "electronics-gondola-display-rack",
+      primaryKeyword: "electronics gondola display rack",
+      canonical: "/electronics-gondola-display-rack",
     },
 
     brochure: "",
@@ -4725,9 +4831,11 @@ These display racks are intended for electronics showrooms. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "TV Wall Rack Manufacturer | Arya Insulation",
-      description: "Get tv display wall rack from Arya Insulation Pvt Ltd. MS steel construction for electronics showrooms. Enquire about sizes and custom configurations.",
+      title: "TV Display Wall Rack in New Delhi | Arya Insulation",
+      description: "Explore the tv display wall rack for displaying televisions in electronics showrooms. Contact Arya Insulation for product details.",
       slug: "tv-display-wall-rack",
+      primaryKeyword: "tv display wall rack",
+      canonical: "/tv-display-wall-rack",
     },
 
     brochure: "",
@@ -4811,9 +4919,11 @@ These display racks are intended for appliance stores. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Home Appliance Rack Manufacturer | Arya Insulation",
-      description: "Get home appliance display rack from Arya Insulation Pvt Ltd. MS steel construction for appliance stores. Enquire about sizes and custom configurations.",
+      title: "Home Appliance Display Rack | Arya Insulation",
+      description: "Explore the home appliance display rack for presenting home appliances in retail showrooms. Contact Arya Insulation for product details.",
       slug: "home-appliance-display-rack",
+      primaryKeyword: "home appliance display rack",
+      canonical: "/home-appliance-display-rack",
     },
 
     brochure: "",
@@ -4898,9 +5008,11 @@ These display racks are intended for cosmetic shops. Retailers, dealers, store p
 
     // SEO
     seo: {
-      title: "Cosmetic Rack Manufacturer | Arya Insulation",
-      description: "Get cosmetic display rack from Arya Insulation Pvt Ltd. MS steel construction for cosmetic shops. Enquire about sizes and custom configurations.",
+      title: "Cosmetic Display Rack | Arya Insulation",
+      description: "Explore the cosmetic display rack for presenting cosmetics in beauty stores. Contact Arya Insulation for product details.",
       slug: "cosmetic-display-rack",
+      primaryKeyword: "cosmetic display rack",
+      canonical: "/cosmetic-display-rack",
     },
 
     brochure: "",
@@ -4984,9 +5096,11 @@ These display racks are intended for beauty stores & malls. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Wall Mounted Cosmetic Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wall mounted cosmetic display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Wall Mounted Cosmetic Display Rack | Arya Insulation",
+      description: "Explore the wall mounted cosmetic display rack for displaying cosmetics on retail walls. Contact Arya Insulation for product details.",
       slug: "wall-mounted-cosmetic-display-rack",
+      primaryKeyword: "wall mounted cosmetic display rack",
+      canonical: "/wall-mounted-cosmetic-display-rack",
     },
 
     brochure: "",
@@ -5070,9 +5184,11 @@ These display racks are intended for cosmetic shop counters. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Cosmetic Stand Manufacturer | Arya Insulation",
-      description: "Get cosmetic display stand from Arya Insulation Pvt Ltd. MS steel construction for cosmetic shop counters. Enquire about sizes and custom configurations.",
+      title: "Cosmetic Display Stand | Arya Insulation",
+      description: "Explore the cosmetic display stand for displaying beauty products in stores. Contact Arya Insulation for product details.",
       slug: "cosmetic-display-stand",
+      primaryKeyword: "cosmetic display stand",
+      canonical: "/cosmetic-display-stand",
     },
 
     brochure: "",
@@ -5156,9 +5272,11 @@ These display racks are intended for billing counters. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Countertop Cosmetic Stand Manufacturer | Arya Insulation",
-      description: "Get countertop cosmetic display stand from Arya Insulation Pvt Ltd. MS steel construction for billing counters. Enquire about sizes and custom configurations.",
+      title: "Countertop Cosmetic Display Stand | Arya Insulation",
+      description: "Explore the countertop cosmetic display stand for presenting cosmetics on retail counters. Contact Arya Insulation for product details.",
       slug: "countertop-cosmetic-display-stand",
+      primaryKeyword: "countertop cosmetic display stand",
+      canonical: "/countertop-cosmetic-display-stand",
     },
 
     brochure: "",
@@ -5242,9 +5360,11 @@ These display racks are intended for beauty stores & malls. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Makeup Counter Unit Manufacturer | Arya Insulation",
-      description: "Get makeup counter display unit from Arya Insulation Pvt Ltd. MS steel construction for beauty stores & malls. Enquire about sizes and custom configurations.",
+      title: "Makeup Counter Display Unit | Arya Insulation",
+      description: "Explore the makeup counter display unit for presenting makeup products at retail counters. Contact Arya Insulation for product details.",
       slug: "makeup-counter-display-unit",
+      primaryKeyword: "makeup counter display unit",
+      canonical: "/makeup-counter-display-unit",
     },
 
     brochure: "",
@@ -5328,9 +5448,11 @@ These display racks are intended for perfume & gift stores. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Perfume Rack Manufacturer | Arya Insulation",
-      description: "Get perfume display rack from Arya Insulation Pvt Ltd. MS steel construction for perfume & gift stores. Enquire about sizes and custom configurations.",
+      title: "Perfume Display Rack in Delhi | Arya Insulation",
+      description: "Explore the perfume display rack for displaying fragrances in beauty and retail stores. Contact Arya Insulation for product details.",
       slug: "perfume-display-rack",
+      primaryKeyword: "perfume display rack",
+      canonical: "/perfume-display-rack",
     },
 
     brochure: "",
@@ -5414,9 +5536,11 @@ These display racks are intended for beauty & pharmacy stores. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Skin Care Products Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures skin care products display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Skin Care Products Display Rack | Arya Insulation",
+      description: "Explore the skin care products display rack for displaying skincare products in beauty stores. Contact Arya Insulation for product details.",
       slug: "skin-care-products-display-rack",
+      primaryKeyword: "skin care products display rack",
+      canonical: "/skin-care-products-display-rack",
     },
 
     brochure: "",
@@ -5500,9 +5624,11 @@ These display racks are intended for salons & spas. Retailers, dealers, store pl
 
     // SEO
     seo: {
-      title: "Salon & Hair Care Products Rack | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures salon & hair care products display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Salon & Hair Care Products Display Rack | Arya Insulation",
+      description: "Explore the salon & hair care products display rack for presenting salon and hair-care products. Contact Arya Insulation for product details.",
       slug: "salon-and-hair-care-products-display-rack",
+      primaryKeyword: "salon & hair care products display rack",
+      canonical: "/salon-and-hair-care-products-display-rack",
     },
 
     brochure: "",
@@ -5586,9 +5712,11 @@ These display racks are intended for fancy & artificial jewellery stores. Retail
 
     // SEO
     seo: {
-      title: "Imitation Jewellery Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures imitation jewellery display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Imitation Jewellery Display Rack | Arya Insulation",
+      description: "Explore the imitation jewellery display rack for presenting fashion jewellery in retail stores. Contact Arya Insulation for product details.",
       slug: "imitation-jewellery-display-rack",
+      primaryKeyword: "imitation jewellery display rack",
+      canonical: "/imitation-jewellery-display-rack",
     },
 
     brochure: "",
@@ -5672,9 +5800,11 @@ These display racks are intended for optical shops. Retailers, dealers, store pl
 
     // SEO
     seo: {
-      title: "Sunglasses & Optical Stand Manufacturer | Arya Insulation",
-      description: "Get sunglasses & optical display stand from Arya Insulation Pvt Ltd. MS steel construction for optical shops. Enquire about sizes and custom configurations.",
+      title: "Sunglasses & Optical Display Stand | Arya Insulation",
+      description: "Explore the sunglasses & optical display stand for presenting eyewear in optical stores. Contact Arya Insulation for product details.",
       slug: "sunglasses-and-optical-display-stand",
+      primaryKeyword: "sunglasses & optical display stand",
+      canonical: "/sunglasses-and-optical-display-stand",
     },
 
     brochure: "",
@@ -5759,9 +5889,11 @@ These display racks are intended for bakeries. Retailers, dealers, store planner
 
     // SEO
     seo: {
-      title: "Bakery Bread Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures bakery bread display rack with an MS steel structure for bakeries. Ask us about sizes, finishes and custom display layouts.",
+      title: "Bakery Bread Display Rack | Arya Insulation",
+      description: "Explore the bakery bread display rack for displaying bread in bakeries and food stores. Contact Arya Insulation for product details.",
       slug: "bakery-bread-display-rack",
+      primaryKeyword: "bakery bread display rack",
+      canonical: "/bakery-bread-display-rack",
     },
 
     brochure: "",
@@ -5845,9 +5977,11 @@ These display racks are intended for bakeries & cake shops. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Cake Rack Manufacturer | Arya Insulation",
-      description: "Get cake display rack from Arya Insulation Pvt Ltd. MS steel construction for bakeries & cake shops. Enquire about sizes and custom configurations.",
+      title: "Cake Display Rack in New Delhi | Arya Insulation",
+      description: "Explore the cake display rack for presenting cakes in bakeries and cake shops. Contact Arya Insulation for product details.",
       slug: "cake-display-rack",
+      primaryKeyword: "cake display rack",
+      canonical: "/cake-display-rack",
     },
 
     brochure: "",
@@ -5931,9 +6065,11 @@ These display racks are intended for bakeries & cafes. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Cup Cake Stand Manufacturer | Arya Insulation",
-      description: "Get cup cake display stand from Arya Insulation Pvt Ltd. MS steel construction for bakeries & cafes. Enquire about sizes and custom configurations.",
+      title: "Cup Cake Display Stand | Arya Insulation",
+      description: "Explore the cup cake display stand for presenting cupcakes in bakeries and cafes. Contact Arya Insulation for product details.",
       slug: "cup-cake-display-stand",
+      primaryKeyword: "cup cake display stand",
+      canonical: "/cup-cake-display-stand",
     },
 
     brochure: "",
@@ -6017,9 +6153,11 @@ These display racks are intended for bakery counters. Retailers, dealers, store 
 
     // SEO
     seo: {
-      title: "Countertop Bread Basket Stand Manufacturer | Arya Insulation",
-      description: "Get countertop bread basket stand from Arya Insulation Pvt Ltd. MS steel construction for bakery counters. Enquire about sizes and custom configurations.",
+      title: "Countertop Bread Basket Stand | Arya Insulation",
+      description: "Explore the countertop bread basket stand for displaying bread and bakery items on counters. Contact Arya Insulation for product details.",
       slug: "countertop-bread-basket-stand",
+      primaryKeyword: "countertop bread basket stand",
+      canonical: "/countertop-bread-basket-stand",
     },
 
     brochure: "",
@@ -6103,9 +6241,11 @@ These display racks are intended for bakeries & kirana. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Rusk & Toast Rack Manufacturer | Arya Insulation",
-      description: "Get rusk & toast display rack from Arya Insulation Pvt Ltd. MS steel construction for bakeries & kirana. Enquire about sizes and custom configurations.",
+      title: "Rusk & Toast Display Rack in Delhi| Arya Insulation",
+      description: "Explore the rusk & toast display rack for presenting rusk and toast packets in stores. Contact Arya Insulation for product details.",
       slug: "rusk-and-toast-display-rack",
+      primaryKeyword: "rusk & toast display rack",
+      canonical: "/rusk-and-toast-display-rack",
     },
 
     brochure: "",
@@ -6189,9 +6329,11 @@ These display racks are intended for bakeries & general stores. Retailers, deale
 
     // SEO
     seo: {
-      title: "Biscuit & Cookie Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures biscuit & cookie display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Biscuit & Cookie Display Rack | Arya Insulation",
+      description: "Explore the biscuit & cookie display rack for displaying biscuits and cookies in retail stores. Contact Arya Insulation for product details.",
       slug: "biscuit-and-cookie-display-rack",
+      primaryKeyword: "biscuit & cookie display rack",
+      canonical: "/biscuit-and-cookie-display-rack",
     },
 
     brochure: "",
@@ -6275,9 +6417,11 @@ These display racks are intended for sweet & namkeen shops. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Namkeen & Snacks Rack Manufacturer | Arya Insulation",
-      description: "Get namkeen & snacks display rack from Arya Insulation Pvt Ltd. MS steel construction for sweet & namkeen shops. Enquire about sizes and custom configurations.",
+      title: "Namkeen & Snacks Display Rack | Arya Insulation",
+      description: "Explore the namkeen & snacks display rack for presenting namkeen and packaged snacks in shops. Contact Arya Insulation for product details.",
       slug: "namkeen-and-snacks-display-rack",
+      primaryKeyword: "namkeen & snacks display rack",
+      canonical: "/namkeen-and-snacks-display-rack",
     },
 
     brochure: "",
@@ -6361,9 +6505,11 @@ These display racks are intended for general & kirana stores. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Chips Rack Manufacturer | Arya Insulation",
-      description: "Get chips display rack from Arya Insulation Pvt Ltd. MS steel construction for general & kirana stores. Enquire about sizes and custom configurations.",
+      title: "Chips Display Rack in Delhi | Arya Insulation",
+      description: "Explore the chips display rack for displaying packaged chips in shops. Contact Arya Insulation for product details.",
       slug: "chips-display-rack",
+      primaryKeyword: "chips display rack",
+      canonical: "/chips-display-rack",
     },
 
     brochure: "",
@@ -6447,9 +6593,11 @@ These display racks are intended for chocolates, candies, toffees and confection
 
     // SEO
     seo: {
-      title: "Chocolate & Candy Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures chocolate & candy confectionery display stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Chocolate & Candy Confectionery Display Stand",
+      description: "Explore the chocolate & candy confectionery display stand for displaying sweets and confectionery at retail counters. Contact Arya Insulation for product details.",
       slug: "chocolate-and-candy-confectionery-display-stand",
+      primaryKeyword: "chocolate & candy confectionery display stand",
+      canonical: "/chocolate-and-candy-confectionery-display-stand",
     },
 
     brochure: "",
@@ -6534,9 +6682,11 @@ These display racks are intended for hardware shops. Retailers, dealers, store p
 
     // SEO
     seo: {
-      title: "Hardware Store Rack Manufacturer | Arya Insulation",
-      description: "Get hardware store display rack from Arya Insulation Pvt Ltd. MS steel construction for hardware shops. Enquire about sizes and custom configurations.",
+      title: "Hardware Store Display Rack | Arya Insulation",
+      description: "Explore the hardware store display rack for organising hardware products in retail stores. Contact Arya Insulation for product details.",
       slug: "hardware-store-display-rack",
+      primaryKeyword: "hardware store display rack",
+      canonical: "/hardware-store-display-rack",
     },
 
     brochure: "",
@@ -6620,9 +6770,11 @@ These display racks are intended for tool & hardware stores. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Tool Pegboard Rack Manufacturer | Arya Insulation",
-      description: "Get tool display pegboard rack from Arya Insulation Pvt Ltd. MS steel construction for tool & hardware stores. Enquire about sizes and custom configurations.",
+      title: "Tool Display Pegboard Rack | Arya Insulation",
+      description: "Explore the tool display pegboard rack for organising tools on pegboard displays. Contact Arya Insulation for product details.",
       slug: "tool-display-pegboard-rack",
+      primaryKeyword: "tool display pegboard rack",
+      canonical: "/tool-display-pegboard-rack",
     },
 
     brochure: "",
@@ -6706,9 +6858,11 @@ These display racks are intended for nut-bolt & screw stores. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Fastener Bin Rack Manufacturer | Arya Insulation",
-      description: "Get fastener bin display rack from Arya Insulation Pvt Ltd. MS steel construction for nut-bolt & screw stores. Enquire about sizes and custom configurations.",
+      title: "Fastener Bin Display Rack | Arya Insulation",
+      description: "Explore the fastener bin display rack for sorting fasteners and small hardware items. Contact Arya Insulation for product details.",
       slug: "fastener-bin-display-rack",
+      primaryKeyword: "fastener bin display rack",
+      canonical: "/fastener-bin-display-rack",
     },
 
     brochure: "",
@@ -6792,9 +6946,11 @@ These display racks are intended for paint & colour shops. Retailers, dealers, s
 
     // SEO
     seo: {
-      title: "Paint Can Rack Manufacturer | Arya Insulation",
-      description: "Get paint can display rack from Arya Insulation Pvt Ltd. MS steel construction for paint & colour shops. Enquire about sizes and custom configurations.",
+      title: "Paint Can Display Rack | Arya Insulation",
+      description: "Explore the paint can display rack for displaying paint cans in hardware shops. Contact Arya Insulation for product details.",
       slug: "paint-can-display-rack",
+      primaryKeyword: "paint can display rack",
+      canonical: "/paint-can-display-rack",
     },
 
     brochure: "",
@@ -6878,9 +7034,11 @@ These display racks are intended for electrical shops. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Electrical Items Rack Manufacturer | Arya Insulation",
-      description: "Get electrical items display rack from Arya Insulation Pvt Ltd. MS steel construction for electrical shops. Enquire about sizes and custom configurations.",
+      title: "Electrical Items Display Rack | Arya Insulation",
+      description: "Explore the electrical items display rack for organising electrical supplies in retail stores. Contact Arya Insulation for product details.",
       slug: "electrical-items-display-rack",
+      primaryKeyword: "electrical items display rack",
+      canonical: "/electrical-items-display-rack",
     },
 
     brochure: "",
@@ -6964,9 +7122,11 @@ These display racks are intended for plumbing & sanitary stores. Retailers, deal
 
     // SEO
     seo: {
-      title: "Pipe & Fittings Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures pipe & fittings display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Pipe & Fittings Display Rack | Arya Insulation",
+      description: "Explore the pipe & fittings display rack for organising pipes and fittings in hardware stores. Contact Arya Insulation for product details.",
       slug: "pipe-and-fittings-display-rack",
+      primaryKeyword: "pipe & fittings display rack",
+      canonical: "/pipe-and-fittings-display-rack",
     },
 
     brochure: "",
@@ -7050,9 +7210,11 @@ These display racks are intended for sanitaryware showrooms. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Sanitaryware Rack Manufacturer | Arya Insulation",
-      description: "Get sanitaryware display rack from Arya Insulation Pvt Ltd. MS steel construction for sanitaryware showrooms. Enquire about sizes and custom configurations.",
+      title: "Sanitaryware Display Rack | Arya Insulation",
+      description: "Explore the sanitaryware display rack for displaying sanitaryware in bathroom and tile showrooms. Contact Arya Insulation for product details.",
       slug: "sanitaryware-display-rack",
+      primaryKeyword: "sanitaryware display rack",
+      canonical: "/sanitaryware-display-rack",
     },
 
     brochure: "",
@@ -7136,9 +7298,11 @@ These display racks are intended for bath fittings showrooms. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Bathroom Fittings Panel Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures bathroom fittings display panel in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Bathroom Fittings Display Panel | Arya Insulation",
+      description: "Explore the bathroom fittings display panel for displaying bathroom fittings in showrooms. Contact Arya Insulation for product details.",
       slug: "bathroom-fittings-display-panel",
+      primaryKeyword: "bathroom fittings display panel",
+      canonical: "/bathroom-fittings-display-panel",
     },
 
     brochure: "",
@@ -7222,9 +7386,11 @@ These display racks are intended for tiles & ceramic showrooms. Retailers, deale
 
     // SEO
     seo: {
-      title: "Tiles Rack Manufacturer | Arya Insulation",
-      description: "Get tiles display rack from Arya Insulation Pvt Ltd. MS steel construction for tiles & ceramic showrooms. Enquire about sizes and custom configurations.",
+      title: "Tiles Display Rack | Arya Insulation",
+      description: "Explore the tiles display rack for displaying tile samples in showrooms. Contact Arya Insulation for product details.",
       slug: "tiles-display-rack",
+      primaryKeyword: "tiles display rack",
+      canonical: "/tiles-display-rack",
     },
 
     brochure: "",
@@ -7308,9 +7474,11 @@ These display racks are intended for plywood & laminate stores. Retailers, deale
 
     // SEO
     seo: {
-      title: "Plywood & Laminate Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures plywood & laminate display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Plywood & Laminate Display Rack | Arya Insulation",
+      description: "Explore the plywood & laminate display rack for presenting plywood and laminate samples. Contact Arya Insulation for product details.",
       slug: "plywood-and-laminate-display-rack",
+      primaryKeyword: "plywood & laminate display rack",
+      canonical: "/plywood-and-laminate-display-rack",
     },
 
     brochure: "",
@@ -7394,9 +7562,11 @@ These display racks are intended for hardware & architectural stores. Retailers,
 
     // SEO
     seo: {
-      title: "Door Handle & Lock Board Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures door handle & lock display board in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Door Handle & Lock Display Board | Arya Insulation",
+      description: "Explore the door handle & lock display board for presenting door hardware and lock ranges. Contact Arya Insulation for product details.",
       slug: "door-handle-and-lock-display-board",
+      primaryKeyword: "door handle & lock display board",
+      canonical: "/door-handle-and-lock-display-board",
     },
 
     brochure: "",
@@ -7480,9 +7650,11 @@ These display racks are intended for auto parts shops. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Automobile Spare Parts Rack Manufacturer | Arya Insulation",
-      description: "Get automobile spare parts display rack from Arya Insulation Pvt Ltd. MS steel construction for auto parts shops. Enquire about sizes and custom configurations.",
+      title: "Automobile Spare Parts Display Rack | Arya Insulation",
+      description: "Explore the automobile spare parts display rack for organising automotive spare parts. Contact Arya Insulation for product details.",
       slug: "automobile-spare-parts-display-rack",
+      primaryKeyword: "automobile spare parts display rack",
+      canonical: "/automobile-spare-parts-display-rack",
     },
 
     brochure: "",
@@ -7566,9 +7738,11 @@ These display racks are intended for auto & lubricant shops. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Lubricant Oil Rack Manufacturer | Arya Insulation",
-      description: "Get lubricant oil display rack from Arya Insulation Pvt Ltd. MS steel construction for auto & lubricant shops. Enquire about sizes and custom configurations.",
+      title: "Lubricant Oil Display Rack | Arya Insulation",
+      description: "Explore the lubricant oil display rack for presenting lubricant products in automotive stores. Contact Arya Insulation for product details.",
       slug: "lubricant-oil-display-rack",
+      primaryKeyword: "lubricant oil display rack",
+      canonical: "/lubricant-oil-display-rack",
     },
 
     brochure: "",
@@ -7652,9 +7826,11 @@ These display racks are intended for tyre shops & service centres. Retailers, de
 
     // SEO
     seo: {
-      title: "Tyre Rack Manufacturer | Arya Insulation",
-      description: "Get tyre display rack from Arya Insulation Pvt Ltd. MS steel construction for tyre shops & service centres. Enquire about sizes and custom configurations.",
+      title: "Tyre Display Rack in New Delhi | Arya Insulation",
+      description: "Explore the tyre display rack for displaying tyres in automotive shops. Contact Arya Insulation for product details.",
       slug: "tyre-display-rack",
+      primaryKeyword: "tyre display rack",
+      canonical: "/tyre-display-rack",
     },
 
     brochure: "",
@@ -7739,9 +7915,11 @@ These display racks are intended for stationery shops. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Stationery Rack Manufacturer | Arya Insulation",
-      description: "Get stationery display rack from Arya Insulation Pvt Ltd. MS steel construction for stationery shops. Enquire about sizes and custom configurations.",
+      title: "Stationery Display Rack in New Delhi | Arya Insulation",
+      description: "Explore the stationery display rack for organising stationery products in retail shops. Contact Arya Insulation for product details.",
       slug: "stationery-display-rack",
+      primaryKeyword: "stationery display rack",
+      canonical: "/stationery-display-rack",
     },
 
     brochure: "",
@@ -7825,9 +8003,11 @@ These display racks are intended for stationery counters. Retailers, dealers, st
 
     // SEO
     seo: {
-      title: "Pen Stand Manufacturer | Arya Insulation",
-      description: "Get pen display stand from Arya Insulation Pvt Ltd. MS steel construction for stationery counters. Enquire about sizes and custom configurations.",
+      title: "Pen Display Stand in New Delhi | Arya Insulation",
+      description: "Explore the pen display stand for presenting pens in stationery shops. Contact Arya Insulation for product details.",
       slug: "pen-display-stand",
+      primaryKeyword: "pen display stand",
+      canonical: "/pen-display-stand",
     },
 
     brochure: "",
@@ -7911,9 +8091,11 @@ These display racks are intended for stationery & book shops. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Notebook Rack Manufacturer | Arya Insulation",
-      description: "Get notebook display rack from Arya Insulation Pvt Ltd. MS steel construction for stationery & book shops. Enquire about sizes and custom configurations.",
+      title: "Notebook Display Rack | Arya Insulation",
+      description: "Explore the notebook display rack for displaying notebooks in stationery shops. Contact Arya Insulation for product details.",
       slug: "notebook-display-rack",
+      primaryKeyword: "notebook display rack",
+      canonical: "/notebook-display-rack",
     },
 
     brochure: "",
@@ -7997,9 +8179,11 @@ These display racks are intended for stationery & hobby stores. Retailers, deale
 
     // SEO
     seo: {
-      title: "Art & Craft Supplies Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures art & craft supplies display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Art & Craft Supplies Display Rack | Arya Insulation",
+      description: "Explore the art & craft supplies display rack for organising art and craft materials in retail stores. Contact Arya Insulation for product details.",
       slug: "art-and-craft-supplies-display-rack",
+      primaryKeyword: "art & craft supplies display rack",
+      canonical: "/art-and-craft-supplies-display-rack",
     },
 
     brochure: "",
@@ -8083,9 +8267,11 @@ These display racks are intended for bag & stationery shops. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "School Bag Rack Manufacturer | Arya Insulation",
-      description: "Get school bag display rack from Arya Insulation Pvt Ltd. MS steel construction for bag & stationery shops. Enquire about sizes and custom configurations.",
+      title: "School Bag Display Rack | Arya Insulation",
+      description: "Explore the school bag display rack for displaying school bags in retail shops. Contact Arya Insulation for product details.",
       slug: "school-bag-display-rack",
+      primaryKeyword: "school bag display rack",
+      canonical: "/school-bag-display-rack",
     },
 
     brochure: "",
@@ -8169,9 +8355,11 @@ These display racks are intended for bookstores. Retailers, dealers, store plann
 
     // SEO
     seo: {
-      title: "Book Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures book display rack with an MS steel structure for bookstores. Ask us about sizes, finishes and custom display layouts.",
+      title: "Book Display Rack in Delhi | Arya Insulation",
+      description: "Explore the book display rack for displaying books in bookstores and retail spaces. Contact Arya Insulation for product details.",
       slug: "book-display-rack",
+      primaryKeyword: "book display rack",
+      canonical: "/book-display-rack",
     },
 
     brochure: "",
@@ -8256,9 +8444,11 @@ These display racks are intended for libraries & schools. Retailers, dealers, st
 
     // SEO
     seo: {
-      title: "Library Book Rack Manufacturer | Arya Insulation",
-      description: "Get library book rack from Arya Insulation Pvt Ltd. MS steel construction for libraries & schools. Enquire about sizes and custom configurations.",
+      title: "Library Book Rack in New Delhi | Arya Insulation",
+      description: "Explore the library book rack for organising books in libraries and reading spaces. Contact Arya Insulation for product details.",
       slug: "library-book-rack",
+      primaryKeyword: "library book rack",
+      canonical: "/library-book-rack",
     },
 
     brochure: "",
@@ -8342,9 +8532,11 @@ These display racks are intended for newsstands & waiting areas. Retailers, deal
 
     // SEO
     seo: {
-      title: "Magazine & Newspaper Stand Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures magazine & newspaper display stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Magazine & Newspaper Display Stand | Arya Insulation",
+      description: "Explore the magazine & newspaper display stand for magazine and newspaper presentation. Contact Arya Insulation for product details.",
       slug: "magazine-and-newspaper-display-stand",
+      primaryKeyword: "magazine & newspaper display stand",
+      canonical: "/magazine-and-newspaper-display-stand",
     },
 
     brochure: "",
@@ -8428,9 +8620,11 @@ These display racks are intended for gift shops. Retailers, dealers, store plann
 
     // SEO
     seo: {
-      title: "Gift Items Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures gift items display rack with an MS steel structure for gift shops. Ask us about sizes, finishes and custom display layouts.",
+      title: "Gift Items Display Rack | Arya Insulation",
+      description: "Explore the gift items display rack for displaying gift products in retail stores. Contact Arya Insulation for product details.",
       slug: "gift-items-display-rack",
+      primaryKeyword: "gift items display rack",
+      canonical: "/gift-items-display-rack",
     },
 
     brochure: "",
@@ -8514,9 +8708,11 @@ These display racks are intended for toy stores. Retailers, dealers, store plann
 
     // SEO
     seo: {
-      title: "Toy Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures toy display rack with an MS steel structure for toy stores. Ask us about sizes, finishes and custom display layouts.",
+      title: "Toy Display Rack | Arya Insulation",
+      description: "Explore the toy display rack for displaying toys in retail stores. Contact Arya Insulation for product details.",
       slug: "toy-display-rack",
+      primaryKeyword: "toy display rack",
+      canonical: "/toy-display-rack",
     },
 
     brochure: "",
@@ -8601,9 +8797,11 @@ These display racks are intended for any retail store wall. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Slatwall Panel Manufacturer | Arya Insulation",
-      description: "Get slatwall display panel from Arya Insulation Pvt Ltd. MS steel construction for any retail store wall. Enquire about sizes and custom configurations.",
+      title: "Slatwall Display Panel | Arya Insulation",
+      description: "Explore the slatwall display panel for flexible wall merchandising in retail stores. Contact Arya Insulation for product details.",
       slug: "slatwall-display-panel",
+      primaryKeyword: "slatwall display panel",
+      canonical: "/slatwall-display-panel",
     },
 
     brochure: "",
@@ -8687,9 +8885,11 @@ These display racks are intended for slatwall panel add-ons. Retailers, dealers,
 
     // SEO
     seo: {
-      title: "Slatwall Hooks & Accessories Manufacturer | Arya Insulation",
-      description: "Get slatwall hooks & accessories from Arya Insulation Pvt Ltd. MS steel construction for slatwall panel add-ons. Enquire about sizes and custom configurations.",
+      title: "Slatwall Hooks & Accessories | Arya Insulation",
+      description: "Explore the slatwall hooks & accessories for hanging merchandise on slatwall systems. Contact Arya Insulation for product details.",
       slug: "slatwall-hooks-and-accessories",
+      primaryKeyword: "slatwall hooks & accessories",
+      canonical: "/slatwall-hooks-and-accessories",
     },
 
     brochure: "",
@@ -8773,9 +8973,11 @@ These display racks are intended for hardware & accessory stores. Retailers, dea
 
     // SEO
     seo: {
-      title: "Perforated Pegboard Wall Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures perforated pegboard wall panel in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Perforated Pegboard Wall Panel | Arya Insulation",
+      description: "Explore the perforated pegboard wall panel for hanging tools and merchandise on pegboard panels. Contact Arya Insulation for product details.",
       slug: "perforated-pegboard-wall-panel",
+      primaryKeyword: "perforated pegboard wall panel",
+      canonical: "/perforated-pegboard-wall-panel",
     },
 
     brochure: "",
@@ -8859,9 +9061,11 @@ These display racks are intended for accessory & gift stores. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Grid Wall Panel Manufacturer | Arya Insulation",
-      description: "Get grid wall display panel from Arya Insulation Pvt Ltd. MS steel construction for accessory & gift stores. Enquire about sizes and custom configurations.",
+      title: "Grid Wall Display Panel | Arya Insulation",
+      description: "Explore the grid wall display panel for displaying merchandise on grid wall systems. Contact Arya Insulation for product details.",
       slug: "grid-wall-display-panel",
+      primaryKeyword: "grid wall display panel",
+      canonical: "/grid-wall-display-panel",
     },
 
     brochure: "",
@@ -8945,9 +9149,11 @@ These display racks are intended for showrooms & retail walls. Retailers, dealer
 
     // SEO
     seo: {
-      title: "Wall Channel Shelving System Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wall channel shelving system in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Wall Channel Shelving System | Arya Insulation",
+      description: "Explore the wall channel shelving system for organising merchandise on retail walls. Contact Arya Insulation for product details.",
       slug: "wall-channel-shelving-system",
+      primaryKeyword: "wall channel shelving system",
+      canonical: "/wall-channel-shelving-system",
     },
 
     brochure: "",
@@ -9031,9 +9237,11 @@ These display racks are intended for supermarket & retail walls. Retailers, deal
 
     // SEO
     seo: {
-      title: "Gondola Wall Shelving Unit Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures gondola wall shelving unit in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Gondola Wall Shelving Unit | Arya Insulation",
+      description: "Explore the gondola wall shelving unit for organising products along supermarket walls. Contact Arya Insulation for product details.",
       slug: "gondola-wall-shelving-unit",
+      primaryKeyword: "gondola wall shelving unit",
+      canonical: "/gondola-wall-shelving-unit",
     },
 
     brochure: "",
@@ -9118,8 +9326,10 @@ These display racks are intended for shops & offices. Retailers, dealers, store 
     // SEO
     seo: {
       title: "Wall Mounted Bracket Shelf Rack | Arya Insulation",
-      description: "Get wall mounted bracket shelf rack from Arya Insulation Pvt Ltd. MS steel construction for shops & offices. Enquire about sizes and custom configurations.",
+      description: "Explore the wall mounted bracket shelf rack for adding wall-side shelving to retail spaces. Contact Arya Insulation for product details.",
       slug: "wall-mounted-bracket-shelf-rack",
+      primaryKeyword: "wall mounted bracket shelf rack",
+      canonical: "/wall-mounted-bracket-shelf-rack",
     },
 
     brochure: "",
@@ -9203,9 +9413,11 @@ These display racks are intended for premium showrooms. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Shelf Wall Rack Manufacturer | Arya Insulation",
-      description: "Get shelf wall display rack from Arya Insulation Pvt Ltd. MS steel construction for premium showrooms. Enquire about sizes and custom configurations.",
+      title: "Shelf Wall Display Rack | Arya Insulation",
+      description: "Explore the shelf wall display rack for organising retail merchandise along store walls. Contact Arya Insulation for product details.",
       slug: "shelf-wall-display-rack",
+      primaryKeyword: "shelf wall display rack",
+      canonical: "/shelf-wall-display-rack",
     },
 
     brochure: "",
@@ -9289,9 +9501,11 @@ These display racks are intended for boutiques & gift stores. Retailers, dealers
 
     // SEO
     seo: {
-      title: "Wall Mounted Wooden Rack Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures wall mounted wooden display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Wall Mounted Wooden Display Rack | Arya Insulation",
+      description: "Explore the wall mounted wooden display rack for displaying products on wooden wall shelving. Contact Arya Insulation for product details.",
       slug: "wall-mounted-wooden-display-rack",
+      primaryKeyword: "wall mounted wooden display rack",
+      canonical: "/wall-mounted-wooden-display-rack",
     },
 
     brochure: "",
@@ -9375,9 +9589,11 @@ These display racks are intended for modern showrooms. Retailers, dealers, store
 
     // SEO
     seo: {
-      title: "Aluminium Profile Wall System Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures aluminium profile wall display system in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Aluminium Profile Wall Display System | Arya Insulation",
+      description: "Explore the aluminium profile wall display system for organising merchandise on wall display systems. Contact Arya Insulation for product details.",
       slug: "aluminium-profile-wall-display-system",
+      primaryKeyword: "aluminium profile wall display system",
+      canonical: "/aluminium-profile-wall-display-system",
     },
 
     brochure: "",
@@ -9461,9 +9677,11 @@ These display racks are intended for branded showrooms. Retailers, dealers, stor
 
     // SEO
     seo: {
-      title: "Wall Rack Manufacturer | Arya Insulation",
-      description: "Get wall display rack from Arya Insulation Pvt Ltd. MS steel construction for branded showrooms. Enquire about sizes and custom configurations.",
+      title: "Wall Display Rack in Delhi | Arya Insulation",
+      description: "Explore the wall display rack for making use of wall space in retail stores. Contact Arya Insulation for product details.",
       slug: "wall-display-rack",
+      primaryKeyword: "wall display rack",
+      canonical: "/wall-display-rack",
     },
 
     brochure: "",
@@ -9547,9 +9765,11 @@ These display racks are intended for shop corners. Retailers, dealers, store pla
 
     // SEO
     seo: {
-      title: "Corner Wall Rack Manufacturer | Arya Insulation",
-      description: "Get corner wall display rack from Arya Insulation Pvt Ltd. MS steel construction for shop corners. Enquire about sizes and custom configurations.",
+      title: "Corner Wall Display Rack | Arya Insulation",
+      description: "Explore the corner wall display rack for using corner wall space for retail products. Contact Arya Insulation for product details.",
       slug: "corner-wall-display-rack",
+      primaryKeyword: "corner wall display rack",
+      canonical: "/corner-wall-display-rack",
     },
 
     brochure: "",
@@ -9720,9 +9940,11 @@ These display racks are intended for fmcg brand promotions. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Branded Floor Standing Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures branded floor standing promotional display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Branded Floor Standing Promotional Display Rack",
+      description: "Explore the branded floor standing promotional display rack for highlighting featured products and promotional offers. Contact Arya Insulation for product details.",
       slug: "branded-floor-standing-promotional-display-rack",
+      primaryKeyword: "branded floor standing promotional display rack",
+      canonical: "/branded-floor-standing-promotional-display-rack",
     },
 
     brochure: "",
@@ -9806,9 +10028,11 @@ These display racks are intended for small items & impulse buys. Retailers, deal
 
     // SEO
     seo: {
-      title: "Spinner Rack Manufacturer | Arya Insulation",
-      description: "Get spinner display rack from Arya Insulation Pvt Ltd. MS steel construction for small items & impulse buys. Enquire about sizes and custom configurations.",
+      title: "Spinner Display Rack | Arya Insulation",
+      description: "Explore the spinner display rack for displaying small products in rotating retail fixtures. Contact Arya Insulation for product details.",
       slug: "spinner-display-rack",
+      primaryKeyword: "spinner display rack",
+      canonical: "/spinner-display-rack",
     },
 
     brochure: "",
@@ -9892,9 +10116,11 @@ These display racks are intended for discount & clearance offers. Retailers, dea
 
     // SEO
     seo: {
-      title: "Dump Bin rack Manufacturer | Arya Insulation",
-      description: "Get dump bin display rack from Arya Insulation Pvt Ltd. MS steel construction for discount & clearance offers. Enquire about sizes and custom configurations.",
+      title: "Dump Bin Display Rack | Arya Insulation",
+      description: "Explore the dump bin display rack for presenting promotional and impulse-buy products. Contact Arya Insulation for product details.",
       slug: "dump-bin-display-rack",
+      primaryKeyword: "dump bin display rack",
+      canonical: "/dump-bin-display-rack",
     },
 
     brochure: "",
@@ -9978,9 +10204,11 @@ These display racks are intended for hanging sachets & small packs. Retailers, d
 
     // SEO
     seo: {
-      title: "Clip Strip & Sachet Hanging Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures clip strip & sachet hanging display rack in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Clip Strip & Sachet Hanging Display Rack | Arya Insulation",
+      description: "Explore the clip strip & sachet hanging display rack for hanging sachets and small packaged products. Contact Arya Insulation for product details.",
       slug: "clip-strip-and-sachet-hanging-display-rack",
+      primaryKeyword: "clip strip & sachet hanging display rack",
+      canonical: "/clip-strip-and-sachet-hanging-display-rack",
     },
 
     brochure: "",
@@ -10064,9 +10292,11 @@ These display racks are intended for offices & exhibitions. Retailers, dealers, 
 
     // SEO
     seo: {
-      title: "Brochure Stand Manufacturer | Arya Insulation",
-      description: "Get brochure display stand from Arya Insulation Pvt Ltd. MS steel construction for offices & exhibitions. Enquire about sizes and custom configurations.",
+      title: "Brochure Display Stand | Arya Insulation",
+      description: "Explore the brochure display stand for organising brochures and printed materials. Contact Arya Insulation for product details.",
       slug: "brochure-display-stand",
+      primaryKeyword: "brochure display stand",
+      canonical: "/brochure-display-stand",
     },
 
     brochure: "",
@@ -10150,9 +10380,11 @@ These display racks are intended for trade fairs & expos. Retailers, dealers, st
 
     // SEO
     seo: {
-      title: "Portable Exhibition Stand Manufacturer | Arya Insulation",
-      description: "Arya Insulation Pvt Ltd manufactures portable exhibition display stand in MS steel. Contact us for sizes, finishes and customized display options.",
+      title: "Portable Exhibition Display Stand | Arya Insulation",
+      description: "Explore the portable exhibition display stand for presenting products at exhibitions and trade events. Contact Arya Insulation for product details.",
       slug: "portable-exhibition-display-stand",
+      primaryKeyword: "portable exhibition display stand",
+      canonical: "/portable-exhibition-display-stand",
     },
 
     brochure: "",
