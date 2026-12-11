@@ -2,22 +2,18 @@ import Contact from "./Contact";
 
 
 export const metadata = {
-  title: "About Arya Insulation | Supermarket Rack Manufacturer in India",
-
+  title: "Contact Arya Insulation | Display Rack Enquiries",
   description:
-    "Learn about Arya Insulation, a supplier of supermarket display racks, departmental racks, fruits and vegetable racks, heavy-duty racks and retail shelving solutions across India.",
-
+    "Contact Arya Insulation for supermarket display racks, retail shelving and store fixture enquiries. Call, WhatsApp or share your requirements with our team.",
   keywords: [
-    "About Arya Insulation",
-    "Supermarket Rack Manufacturer in India",
-    "Display Rack Supplier",
-    "Departmental Racks",
-    "Heavy Duty Racks",
-    "Retail Display Rack Manufacturer",
+    "display rack quotation in Delhi",
+    "display rack supplier contact",
+    "supermarket rack quotation",
+    "retail rack enquiry",
+    "custom display rack enquiry",
   ],
-
   alternates: {
-    canonical: "https://www.yourdomain.com/about-us/",
+    canonical: "https://displayrackmanufacturer.co.in/contact-us",
   },
 
   openGraph: {

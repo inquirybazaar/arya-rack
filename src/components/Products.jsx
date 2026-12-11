@@ -21,6 +21,7 @@ const products = raw.map((product, index) => ({
   name: product.title,
   category: product.category,
   image: product.image,
+  imageAlt: product.imageAlt,
   slug: slugify(product.title),
   description: product.desc,
 }));
@@ -155,7 +156,7 @@ useEffect(() => {
             <div className="relative aspect-square w-full">
               <img
                 src={product.image}
-                alt={product.name}
+                alt={product.imageAlt || product.name}
                 className="h-full w-full object-contain p-3 transition-transform duration-700 group-hover:scale-105"
               />
 

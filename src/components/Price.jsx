@@ -32,7 +32,7 @@ const bproducts = [
     size: "Custom Size",
     price: "₹ 2,500/piece",
     type: "gondola",
-    image: "/product/Bright White Gondola Shelf Studio Shot.webp",
+    image: "/product/Bright White Gondola Shelf Studio Shot.webp", imageAlt: "Bright white gondola shelf shown as a retail display fixture.",
   },
   {
     slug: "single-sided-wall-gondola-rack",
@@ -40,7 +40,7 @@ const bproducts = [
     size: "Custom Size",
     price: "₹ 2,000/piece",
     type: "wall",
-    image: "/product/Single Sided Wall Gondola Rack.webp",
+    image: "/product/Single Sided Wall Gondola Rack.webp", imageAlt: "Single sided wall gondola rack for displaying merchandise against a store wall.",
   },
   {
     slug: "end-cap-gondola-display-rack",
@@ -48,7 +48,7 @@ const bproducts = [
     size: "Custom Size",
     price: "₹ 3,500/piece",
     type: "gondola",
-    image: "/product/End Cap Gondola Display Rack.webp",
+    image: "/product/End Cap Gondola Display Rack.webp", imageAlt: "End cap gondola display rack for featured products at the end of a retail aisle.",
   },
   {
     slug: "corner-gondola-display-rack",
@@ -56,7 +56,7 @@ const bproducts = [
     size: "Custom Size",
     price: "₹ 2,166/piece",
     type: "gondola",
-    image: "/product/Modern Green-Trimmed Supermarket Display - Copy.webp",
+    image: "/product/Modern Green-Trimmed Supermarket Display - Copy.webp", imageAlt: "Modern Green Trimmed Supermarket Display for organized product display in retail stores.",
   },
   {
     slug: "perforated-back-panel-grocery-rack",
@@ -64,7 +64,7 @@ const bproducts = [
     size: "Custom Size",
     price: "₹ 2,333/piece",
     type: "wall",
-    image: "/product/Perforated Pegboard Wall Panel.webp",
+    image: "/product/Perforated Pegboard Wall Panel.webp", imageAlt: "Perforated pegboard wall panel for attaching retail hooks and display accessories.",
   },
 ];
 
@@ -366,7 +366,7 @@ export default function Price() {
                         href={`/${product.slug}`}
                         aria-label={`View ${product.name}`}
                       >
-                        <StoreImage src={product.image} alt={product.name} />
+                        <StoreImage src={product.image} alt={product.imageAlt || product.name} />
                       </Link>
                       <h3 className="!mt-3 text-base font-extrabold text-center 
                       leading-tight text-[#10294b]">

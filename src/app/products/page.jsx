@@ -4,9 +4,20 @@ import MobileCategorySelect from "@/components/MobileCategorySelect";
 import { catalogue, categoryList } from "@/Data/products";
 
 export const metadata = {
-  title: "Display Racks for Shops & Supermarkets | Arya Insulation",
+  title: "Display Racks for Retail Stores | Arya Insulation",
   description:
-"Buy display racks for supermarket, kirana, garment, shoe, pharmacy, mobile and bakery shops. 116 rack designs made in Delhi. Get a free quote today.",};
+    "Explore display racks and shelving for supermarkets, grocery stores, pharmacies, garment shops and other retail spaces. Browse products from Arya Insulation.",
+  keywords: [
+    "display racks for shops and supermarkets",
+    "retail display racks",
+    "shop display racks",
+    "display rack products",
+    "supermarket shelving systems",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/products",
+  },
+};
 
 function Arrow({ className = "" }) {
   return (

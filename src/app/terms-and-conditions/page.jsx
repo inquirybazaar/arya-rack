@@ -2,7 +2,15 @@ import Link from "next/link";
 
 export const metadata = {
   title: "Terms & Conditions | Arya Insulation",
-  description: "Read the terms that apply when using the Arya Insulation website.",
+  description:
+    "Review the terms and conditions for using the Arya Insulation website, including information about website content, enquiries and use of online services.",
+  keywords: [
+    "No primary SEO target",
+    "Not recommended for keyword targeting",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/terms-and-conditions",
+  },
 };
 
 const sections = [

@@ -9,7 +9,7 @@ export default function ProductCard({ p }) {
         <div className="relative aspect-[4/3] p-4">
           <img
             src={p.image}
-            alt={p.title}
+            alt={p.imageAlt || p.title}
             className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
           />
           <span className="absolute bottom-3 right-3 flex h-9 w-9 items-center justify-center rounded-full bg-white text-[#183B67] shadow-md">

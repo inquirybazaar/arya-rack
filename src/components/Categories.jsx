@@ -9,52 +9,52 @@ import MobileCategorySelect from "@/components/MobileCategorySelect";
 const CATEGORIES = [
   {
     title: "Supermarket & Grocery Display Racks",
-    image: "/Cosmetic-Display-Racks.webp",
+    image: "/Cosmetic-Display-Racks.webp", imageAlt: "Cosmetic display racks for organizing and showcasing beauty and makeup products in a retail store.",
     href: "/supermarket-grocery-display-racks",
   },
   {
     title: "Fruit & Vegetable Display Racks",
-    image: "/supermarket.webp",
+    image: "/supermarket.webp", imageAlt: "Display racks and shelving used to organize products in a supermarket.",
     href: "/fruit-vegetable-display-racks",
   },
   {
     title: "Garment & Clothing Display Racks",
-    image: "/clothes.webp",
+    image: "/clothes.webp", imageAlt: "Garment display racks used to organize and present clothing in a retail store.",
     href: "/garment-clothing-display-racks",
   },
   {
     title: "Footwear & Shoe Display Racks",
-    image: "/shoe rack.webp",
+    image: "/shoe rack.webp", imageAlt: "Shoe rack for organizing and displaying footwear in a retail store.",
     href: "/footwear-shoe-display-racks",
   },
   {
     title: "Pharmacy & Medical Store Racks",
-    image: "/medical.webp",
+    image: "/medical.webp", imageAlt: "Display racks and storage fixtures for organizing products in a medical store.",
     href: "/pharmacy-medical-store-racks",
   },
   {
     title: "Mobile & Electronics Display Racks",
-    image: "/electronics.webp",
+    image: "/electronics.webp", imageAlt: "Retail display fixtures for showcasing electronics and accessories in a store.",
     href: "/mobile-electronics-display-racks",
   },
   {
     title: "Cosmetic & Beauty Display Racks",
-    image: "/Cosmetic-Display-Racks.webp",
+    image: "/Cosmetic-Display-Racks.webp", imageAlt: "Cosmetic display racks for organizing and showcasing beauty and makeup products in a retail store.",
     href: "/cosmetic-beauty-accessories-display-racks",
   },
   {
     title: "Books & Stationery Display Racks",
-    image: "/Books-Stationery-Display.jpg",
+    image: "/Books-Stationery-Display.jpg", imageAlt: "Display racks for organizing books, stationery and school supplies in a store.",
     href: "/stationery-book-toy-display-racks",
   },
   {
     title: "Bakery & Confectionery Display Racks",
-    image: "/Bakery-Display-Racks.jpg",
+    image: "/Bakery-Display-Racks.jpg", imageAlt: "Bakery display racks for presenting bread, pastries and other baked goods.",
     href: "/bakery-snacks-confectionery-display-racks",
   },
   {
     title: "Home & Kitchen Display Racks",
-    image: "/Home-Kitchen-Display-Racks.jpg",
+    image: "/Home-Kitchen-Display-Racks.jpg", imageAlt: "Home and kitchen display racks for presenting household and kitchen products.",
     href: "/products",
   },
 ];
@@ -92,7 +92,7 @@ function CategoryCard({ item, index, reduce }) {
   sm:h-[190px] xl:h-[175px]">
        <motion.img
   src={item.image}
-  alt={item.title}
+  alt={item.imageAlt || item.title}
   loading="lazy"
   className="h-full w-full object-contain drop-shadow-[0_7px_10px_rgba(0,0,0,0.08)]"
   whileHover={reduce ? undefined : { scale: 1.055 }}

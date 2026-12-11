@@ -1,7 +1,18 @@
+
 export const metadata = {
-  title: "Supermarket Rack Designs & Photos | Arya Insulation",
+  title: "Supermarket Rack Designs & Gallery | Arya Insulation",
   description:
-    "See supermarket, kirana and retail display rack designs made by Arya Insulation in Delhi. Real rack photos to help you plan your store layout",
+    "View supermarket rack designs, retail shelving and display rack visuals from Arya Insulation. Explore ideas for organising products and planning retail spaces.",
+  keywords: [
+    "supermarket rack designs",
+    "display rack designs",
+    "supermarket rack photos",
+    "retail shelving designs",
+    "shop display rack images",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/gallery",
+  },
 };
 
 export default function GalleryLayout({ children }) {

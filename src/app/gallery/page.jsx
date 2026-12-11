@@ -11,6 +11,11 @@ import {
   Maximize2,
 } from "lucide-react";
 
+// Alt text from the SEO sheet for gallery images (others keep the numbered fallback).
+const galleryAlt = {
+  "/racks/sloted-angle-rack-6.webp": "Slotted angle storage rack with adjustable shelving for storage and display.",
+};
+
 const rackImages = [
   "/gallery1.webp",
   "/gallery2.webp",
@@ -153,7 +158,7 @@ export default function GalleryPage() {
 
                 <Image
                   src={image}
-                  alt={`Gallery image ${index + 1}`}
+                  alt={galleryAlt[image] || `Gallery image ${index + 1}`}
                   width={800}
                   height={1000}
                   unoptimized={image.startsWith("http")}
@@ -218,7 +223,7 @@ export default function GalleryPage() {
 
             <Image
               src={selectedImage.image}
-              alt="Gallery preview"
+              alt={galleryAlt[selectedImage.image] || "Gallery preview"}
               fill
               priority
               unoptimized={selectedImage.image.startsWith("http")}

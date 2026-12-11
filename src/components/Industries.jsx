@@ -19,56 +19,56 @@ const INDUSTRIES = [
   {
     title: "Supermarkets & Hypermarkets",
     description: "Complete retail shelving and display solutions for supermarkets and hypermarkets.",
-    image: "/images/industries/Supermarkets.webp",
+    image: "/images/industries/Supermarkets.webp", imageAlt: "Retail shelving and display racks used to organize products in supermarkets.",
     icon: Store,
     href: "/industries/supermarkets-hypermarkets",
   },
   {
     title: "Kirana & Grocery Stores",
     description: "Smart and durable shelving solutions to organize everyday grocery products.",
-    image: "/images/industries/Grocery-Stores.webp",
+    image: "/images/industries/Grocery-Stores.webp", imageAlt: "Retail display racks and shelving used in grocery stores to organize merchandise.",
     icon: ShoppingBasket,
     href: "/industries/kirana-grocery-stores",
   },
   {
     title: "Convenience Stores & Petrol Pump Marts",
     description: "Space-efficient display racks for convenience stores and petrol pump marts.",
-    image: "/Convenience Stores.webp",
+    image: "/Convenience Stores.webp", imageAlt: "Retail racks and shelving used to organize packaged goods in a convenience store.",
     icon: ShoppingCart,
     href: "/industries/convenience-stores",
   },
   {
     title: "Pharmacies & Medical Stores",
     description: "Organized shelving and product display systems for pharmacies and medical stores.",
-    image: "/images/industries/Bakeries.webp",
+    image: "/images/industries/Bakeries.webp", imageAlt: "Display fixtures used to present bread and baked goods in a bakery.",
     icon: BriefcaseMedical,
     href: "/industries/pharmacies-medical-stores",
   },
   {
     title: "Fruit & Vegetable Shops",
     description: "Attractive and practical produce display racks for fresh fruits and vegetables.",
-    image: "/images/industries/fruits-vegetable-rack.jpg",
+    image: "/images/industries/fruits-vegetable-rack.jpg", imageAlt: "Display rack for arranging fresh fruits and vegetables in a grocery store.",
     icon: Apple,
     href: "/industries/fruit-vegetable-shops",
   },
   {
     title: "Bakeries & Sweet Shops",
     description: "Elegant display solutions for bakery products, sweets and confectionery.",
-    image: "/images/industries/Bakeries.webp",
+    image: "/images/industries/Bakeries.webp", imageAlt: "Display fixtures used to present bread and baked goods in a bakery.",
     icon: CakeSlice,
     href: "/industries/bakeries-sweet-shops",
   },
   {
     title: "Mobile & Electronics Stores",
     description: "Modern product display racks for mobile phones and electronic accessories.",
-    image: "/electronics.webp",
+    image: "/electronics.webp", imageAlt: "Retail display fixtures for showcasing electronics and accessories in a store.",
     icon: Smartphone,
     href: "/industries/mobile-electronics-stores",
   },
   {
     title: "Cosmetic & Beauty Stores",
     description: "Stylish display shelving for cosmetics, skincare and beauty products.",
-    image: "/Cosmetic-Display-Racks.webp",
+    image: "/Cosmetic-Display-Racks.webp", imageAlt: "Cosmetic display racks for organizing and showcasing beauty and makeup products in a retail store.",
     icon: Sparkles,
     href: "/industries/cosmetic-beauty-stores",
   },
@@ -143,7 +143,7 @@ export default function Industries() {
                 {/* IMAGE */}
 <div className="relative h-[150px] overflow-hidden bg-[#F1F3F6] sm:h-[220px] lg:h-[230px]">                  <motion.img
                     src={item.image}
-                    alt={item.title}
+                    alt={item.imageAlt || item.title}
                     loading="lazy"
                     className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />

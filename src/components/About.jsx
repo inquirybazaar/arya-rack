@@ -395,7 +395,7 @@ export default function About() {
           <Tile
             clipId="about-clip-top"
             src={IMG.factory}
-            alt="Laser cutting machine in our manufacturing facility"
+            alt={"Supermarket display rack for organizing products on retail shelves."}
             className="left-[17.4%] top-[11.2%] h-[57.9%] w-[76.7%]"
             entrance={{ opacity: 0, x: 90, y: -40, scale: 0.94 }}
             delay={0.3}
@@ -407,7 +407,7 @@ export default function About() {
           <Tile
             clipId="about-clip-bottom"
             src={IMG.retail}
-            alt="Supermarket aisle with modular display shelving"
+            alt={"Retail display rack shown in a product or showroom setting."}
             className="left-[1.2%] top-[49.8%] h-[42.2%] w-[64.5%]"
             entrance={{ opacity: 0, x: -80, y: 50, scale: 0.94 }}
             delay={0.5}

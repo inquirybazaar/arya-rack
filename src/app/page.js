@@ -15,10 +15,19 @@ import { Heading2 } from "lucide-react";
 import Image from "next/image";
 
 export const metadata = {
-  title: "Supermarket Rack Manufacturer in Delhi | Arya Insulation",
+  title: "Display Rack Manufacturer in Delhi | Arya Insulation",
   description:
-    "Supermarket rack manufacturer in Delhi for kirana, grocery and departmental stores. Gondola and wall display racks, custom layouts and on-site installation.",
-
+    "Arya Insulation manufactures supermarket display racks, retail shelving and store fixtures in Delhi. Explore the product range and discuss your store requirements.",
+  keywords: [
+    "display rack manufacturer",
+    "supermarket display rack manufacturer in Delhi",
+    "retail display rack supplier",
+    "supermarket rack manufacturer",
+    "display rack supplier in Delhi",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/",
+  },
 };
 
 export default function Home() {

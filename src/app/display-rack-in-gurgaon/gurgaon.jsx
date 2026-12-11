@@ -22,7 +22,7 @@ import { handleCallClick, handleWhatsappClick } from "@/libs/track";
 export const siteData = {
   brand: "ARYA INSULATION",
   brandTagline: "Display Racks & Shop Fixtures",
-  heroImage: "/product/Bright White Gondola Shelf Studio Shot.webp",
+  heroImage: "/product/Bright White Gondola Shelf Studio Shot.webp", heroImageAlt: "Bright white gondola shelf shown as a retail display fixture.",
   company: "Arya Insulation Pvt. Ltd.",
 
   phone: "+91 8587901795",
@@ -451,7 +451,7 @@ export function QuoteForm({ data = siteData, onSubmit }) {
    HERO RACK VISUAL
 ------------------------------------------------------------------- */
 
-function HeroRackVisual({ image }) {
+function HeroRackVisual({ image, alt }) {
   return (
     <div className="relative mx-auto flex w-full max-w-[360px] items-center justify-center">
       <div className="absolute inset-x-4 bottom-5 h-10 rounded-full bg-gray-400/20 blur-xl" />
@@ -459,7 +459,7 @@ function HeroRackVisual({ image }) {
       {image ? (
         <img
           src={image}
-          alt="Display rack supplied by Arya Insulation"
+          alt={alt || "Display rack supplied by Arya Insulation"}
           className="relative z-10 max-h-[300px] w-full object-contain drop-shadow-[0_22px_18px_rgba(0,0,0,0.14)] sm:max-h-[350px]"
         />
       ) : (
@@ -1131,10 +1131,10 @@ export function QualityChecks({ data = siteData }) {
 
 export function DisplayRackLayouts() {
   const layouts = [
-    ["Single-Sided Display Rack", "Suitable for placing racks along store walls and creating organized product sections.", "/product/Single Sided Wall Gondola Rack.webp", "single-sided-wall-gondola-rack"],
-    ["Double-Sided Display Rack", "A practical option for supermarkets and retail outlets that need product display on both sides.", "/product/Bright White Gondola Shelf Studio Shot.webp", "double-sided-gondola-supermarket-rack"],
-    ["Wall-Mounted Display Rack", "Make use of vertical wall space while keeping the main floor area open.", "/product/Slatwall Display Panel.webp", "slatwall-display-panel"],
-    ["Gondola Display Rack", "Create product aisles and clearly arranged shopping sections in retail stores.", "/product/Modern Green-Trimmed Supermarket Display - Copy.webp", "corner-gondola-display-rack"],
+    ["Single-Sided Display Rack", "Suitable for placing racks along store walls and creating organized product sections.", "/product/Single Sided Wall Gondola Rack.webp", "single-sided-wall-gondola-rack", "Single sided wall gondola rack for displaying merchandise against a store wall."],
+    ["Double-Sided Display Rack", "A practical option for supermarkets and retail outlets that need product display on both sides.", "/product/Bright White Gondola Shelf Studio Shot.webp", "double-sided-gondola-supermarket-rack", "Bright white gondola shelf shown as a retail display fixture."],
+    ["Wall-Mounted Display Rack", "Make use of vertical wall space while keeping the main floor area open.", "/product/Slatwall Display Panel.webp", "slatwall-display-panel", "Slatwall display panel for mounting retail hooks, shelves and product accessories."],
+    ["Gondola Display Rack", "Create product aisles and clearly arranged shopping sections in retail stores.", "/product/Modern Green-Trimmed Supermarket Display - Copy.webp", "corner-gondola-display-rack", "Modern Green Trimmed Supermarket Display for organized product display in retail stores."],
   ];
 
   return (
@@ -1147,7 +1147,7 @@ export function DisplayRackLayouts() {
         />
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          {layouts.map(([title, description, image, slug]) => (
+          {layouts.map(([title, description, image, slug, alt]) => (
             <Link
               key={title}
               href={`/${slug}`}
@@ -1158,7 +1158,7 @@ export function DisplayRackLayouts() {
 
                 <img
                   src={image}
-                  alt={title}
+                  alt={alt || title}
                   loading="lazy"
                   className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                 />
@@ -1295,7 +1295,7 @@ const projects = [
     title: "Gondola Supermarket Racks",
     detail:
       "Double-sided gondola shelving for organised aisle displays",
-    image: "/product/Bright White Gondola Shelf Studio Shot.webp",
+    image: "/product/Bright White Gondola Shelf Studio Shot.webp", imageAlt: "Bright white gondola shelf shown as a retail display fixture.",
     slug: "double-sided-gondola-supermarket-rack",
   },
   {
@@ -1303,7 +1303,7 @@ const projects = [
     title: "Wall & Perforated-Panel Racks",
     detail:
       "Single-sided wall racks with perforated back panels",
-    image: "/product/Perforated Pegboard Wall Panel.webp",
+    image: "/product/Perforated Pegboard Wall Panel.webp", imageAlt: "Perforated pegboard wall panel for attaching retail hooks and display accessories.",
     slug: "perforated-back-panel-grocery-rack",
   },
   {
@@ -1311,28 +1311,28 @@ const projects = [
     title: "Heavy-Duty Display Racks",
     detail:
       "Custom rack sizes and bulk pricing for retail and dealer requirements",
-    image: "/product/Heavy Duty Supermarket Storage Rack.webp",
+    image: "/product/Heavy Duty Supermarket Storage Rack.webp", imageAlt: "Heavy duty supermarket storage rack for storing stock and bulk retail products.",
     slug: "heavy-duty-supermarket-storage-rack",
   },
   {
     type: "Produce",
     title: "Fruit & Vegetable Display Racks",
     detail: "Tiered displays that keep fresh produce visible and easy to reach",
-    image: "/product/Fruit-Vegetable-Display-Rack.webp",
+    image: "/product/Fruit-Vegetable-Display-Rack.webp", imageAlt: "Fruit and vegetable display rack for presenting fresh produce in a grocery store.",
     slug: "fruit-and-vegetable-display-rack",
   },
   {
     type: "Garment",
     title: "Garment & Clothing Racks",
     detail: "Flexible apparel displays for organized browsing",
-    image: "/product/Four Way Garment Display Rack.webp",
+    image: "/product/Four Way Garment Display Rack.webp", imageAlt: "Four way garment display rack for displaying clothing from multiple sides.",
     slug: "four-way-garment-display-rack",
   },
   {
     type: "Pharmacy",
     title: "Pharmacy Display Racks",
     detail: "Shelving layouts for clear product grouping and visibility",
-    image: "/product/Pharmacy Gondola Display Rack.webp",
+    image: "/product/Pharmacy Gondola Display Rack.webp", imageAlt: "Pharmacy gondola display rack for arranging healthcare and pharmacy products.",
     slug: "pharmacy-gondola-display-rack",
   },
 ];
@@ -1358,7 +1358,7 @@ export function Projects({ items = projects }) {
                 {p.image ? (
                   <img
                     src={p.image}
-                    alt={p.title}
+                    alt={p.imageAlt || p.title}
                     loading="lazy"
                     className="block h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />

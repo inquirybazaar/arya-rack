@@ -100,7 +100,7 @@ export default function About() {
             <div className="relative z-10 h-[340px] overflow-hidden rounded-[30px] border-[5px] border-white shadow-2xl sm:h-[440px] lg:h-[490px]">
               <img
                 src="/imgi_148_supermarket-rack-1.webp"
-                alt="Modern supermarket display racks"
+                alt={"Supermarket display rack for organizing products on retail shelves."}
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#06183E]/35 to-transparent" />
@@ -111,7 +111,7 @@ export default function About() {
             rounded-[25px] border-[5px] border-white shadow-xl sm:-right-8 sm:h-[205px]">
               <img
                 src="/hand-shake.webp"
-                alt="Supermarket shelving and display racks"
+                alt={"Business handshake representing a customer or business partnership."}
                 className="h-full w-full object-cover"
               />
             </div>
@@ -331,7 +331,7 @@ export default function About() {
             <div className="relative h-[350px] overflow-hidden rounded-[30px] sm:h-[480px]">
               <img
                 src="/green rack.webp"
-                alt="Quality supermarket display shelving"
+                alt={"Green retail display rack for showcasing merchandise in a shop."}
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#06183E]/65 via-transparent to-transparent" />
@@ -365,7 +365,7 @@ export default function About() {
             <div className="relative h-[350px] overflow-hidden rounded-[30px] shadow-2xl sm:h-[480px]">
               <img
                 src="/medical.webp"
-                alt="Arya Insulation professional team"
+                alt={"Display racks and storage fixtures for organizing products in a medical store."}
                 className="h-full w-full object-cover"
               />
             </div>

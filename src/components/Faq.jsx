@@ -77,6 +77,7 @@ const ease = [0.22, 1, 0.36, 1];
 
 export default function FAQ({
   image = "/imgi_148_supermarket-rack-1.webp",
+  imageAlt = "Supermarket display rack for organizing products on retail shelves.",
   defaultOpen = 0,
 }) {
   const [open, setOpen] = useState(defaultOpen);
@@ -159,7 +160,7 @@ export default function FAQ({
             {image && (
               <img
                 src={image}
-                alt="Arya Insulation retail supermarket display racks"
+                alt={imageAlt}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
             )}

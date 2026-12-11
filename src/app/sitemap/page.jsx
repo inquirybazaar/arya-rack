@@ -3,6 +3,12 @@ import SitemapPage from "@/components/Sitemap";
 import Link from "next/link";
 import { catalogue, categoryList } from "@/Data/products";
 
+export const metadata = {
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/sitemap",
+  },
+};
+
 function Page() {
   return (
     <>

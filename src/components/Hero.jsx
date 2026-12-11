@@ -26,7 +26,7 @@ const SLIDES = [
   },
   {
     src: "/green%20rack.webp",
-    alt: "Supermarket aisle with fresh produce shelving",
+    alt: "Green retail display rack for showcasing merchandise in a shop.",
     tone: "hue-rotate(28deg) saturate(1.1)",
   },
 ];

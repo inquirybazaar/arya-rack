@@ -1,9 +1,16 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Privacy Policy | Arya Insulation Pvt. Ltd.",
+  title: "Privacy Policy | Arya Insulation",
   description:
-    "How Arya Insulation Pvt. Ltd. collects, uses and protects the details you share when you contact us or request a quote for display racks.",
+    "Read the Arya Insulation Privacy Policy to understand how information submitted through this website is collected, used and handled.",
+  keywords: [
+    "No primary SEO target",
+    "Not recommended for keyword targeting",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/privacy-policy",
+  },
 };
 
 const sections = [

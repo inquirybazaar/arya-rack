@@ -6,8 +6,28 @@ import Blog from "@/models/Blog";
 
 export const dynamic = "force-dynamic";
 
+const SITE_URL = "https://displayrackmanufacturer.co.in";
+
+// Meta title, description and keywords for the articles listed in the SEO sheet.
+// Other articles keep using the title/description saved in the database.
+const seoBySlug = {
+  "latest-trends-in-supermarket-display-racks-for-modern-retail-stores": {
+    title: "Supermarket Rack Trends for Modern Stores | Arya",
+    description:
+      "Explore supermarket display rack trends for modern retail stores, with practical ideas for product visibility, organised aisles and efficient use of store space.",
+    keywords: ["latest trends in supermarket display racks", "modern supermarket display racks", "retail display rack trends", "modular display rack systems", "modern retail shelving"],
+  },
+  "best-supermarket-display-rack-designs-for-grocery-stores": {
+    title: "Grocery Store Display Rack Designs | Arya Insulation",
+    description:
+      "Discover supermarket display rack designs for grocery stores, with ideas for organised product presentation, practical shelving and better aisle planning.",
+    keywords: ["best supermarket display rack designs", "grocery store display rack designs", "supermarket rack design ideas", "gondola display rack designs", "grocery shelving ideas"],
+  },
+};
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
+  const seo = seoBySlug[slug];
   await connectDB();
   const article = await Blog.findOne({
     slug,
@@ -16,8 +36,11 @@ export async function generateMetadata({ params }) {
 
   if (!article) return {};
   return {
-    title: article.metaTitle || `${article.title} | Arya Insulation`,
-    description: article.metaDescription || `${article.title} by Arya Insulation.`,
+    title: seo?.title || article.metaTitle || `${article.title} | Arya Insulation`,
+    description:
+      seo?.description || article.metaDescription || `${article.title} by Arya Insulation.`,
+    ...(seo && { keywords: seo.keywords }),
+    alternates: { canonical: `${SITE_URL}/articles/${slug}` },
   };
 }
 

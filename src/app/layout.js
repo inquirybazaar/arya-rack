@@ -58,7 +58,6 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${urbanist.variable} h-full antialiased`}>
       <head>
-        <link rel="canonical" href="https://displayrackmanufacturer.co.in/" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

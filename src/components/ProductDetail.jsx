@@ -230,7 +230,7 @@ const quickSpecs = [
                 {currentImage ? (
                   <img
                     src={currentImage}
-                    alt={product.title}
+                    alt={(currentImage === getPublicImageSrc(product.image) && product.imageAlt) || product.title}
                     className="relative z-10 mx-auto max-h-[390px] w-full object-contain"
                   />
                 ) : (
@@ -712,7 +712,7 @@ const quickSpecs = [
                     {item.image && (
                       <img
                         src={item.image}
-                        alt={item.title}
+                        alt={item.imageAlt || item.title}
                         className="h-full w-full object-contain transition duration-500 group-hover:scale-105"
                       />
                     )}

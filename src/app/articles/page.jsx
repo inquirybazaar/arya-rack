@@ -4,9 +4,18 @@ import { connectDB } from "@/libs/db";
 import Blog from "@/models/Blog";
 
 export const metadata = {
-  title: "Supermarket Rack Buying Guide & Tips | Arya Insulation",
+  title: "Display Rack Buying Guides & Tips | Arya Insulation",
   description:
-    "How to choose supermarket racks, plan a kirana or grocery store layout and pick the right shelving. Practical guides from a Delhi display rack manufacturer.",
+    "Read display rack buying guides, supermarket shelving ideas and retail merchandising tips from Arya Insulation to help plan organised store displays.",
+  keywords: [
+    "supermarket rack buying guide",
+    "supermarket display rack ideas",
+    "retail shelving tips",
+    "display rack buying tips",
+  ],
+  alternates: {
+    canonical: "https://displayrackmanufacturer.co.in/articles",
+  },
 };
 
 export const dynamic = "force-dynamic";
