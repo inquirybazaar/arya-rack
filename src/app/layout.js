@@ -1,4 +1,3 @@
-
 import { Urbanist } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
@@ -66,7 +65,7 @@ export default function RootLayout({ children }) {
         />
       </head>
 
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <Header />
         {children}
         <Footer />
