@@ -6960,7 +6960,7 @@ These display racks are intended for paint & colour shops. Retailers, dealers, s
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp", imageAlt: "Electrical items display rack for organizing electrical supplies in a hardware store." },
       { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
-      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
+      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom_Fittings_Display_Panel.webp", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
     ],
   },
   {
@@ -7134,7 +7134,7 @@ These display racks are intended for plumbing & sanitary stores. Retailers, deal
     // Related products (same category)
     relatedProducts: [
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
-      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
+      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom_Fittings_Display_Panel.webp", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp", imageAlt: "Tiles display rack for showcasing tile samples in a showroom." },
       { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp", imageAlt: "Rice and pulses bin display rack for presenting bulk grocery items." },
     ],
@@ -7221,7 +7221,7 @@ These display racks are intended for sanitaryware showrooms. Retailers, dealers,
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
+      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom_Fittings_Display_Panel.webp", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
       { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp", imageAlt: "Tiles display rack for showcasing tile samples in a showroom." },
       { title: "Plywood & Laminate Display Rack", slug: "plywood-and-laminate-display-rack", image: "/product/Rice-Pulses-Bin-Display-Rack.webp", imageAlt: "Rice and pulses bin display rack for presenting bulk grocery items." },
       { title: "Door Handle & Lock Display Board", slug: "door-handle-and-lock-display-board", image: "/product/door-handle-and-lock-display-board.webp", imageAlt: "Door handle and lock display board for showcasing door hardware samples." },
@@ -7236,8 +7236,8 @@ These display racks are intended for sanitaryware showrooms. Retailers, dealers,
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures.",
-    gallery: ["/product/Bathroom Fittings Display Panel.png"],
+    image: "/product/Bathroom_Fittings_Display_Panel.webp", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures.",
+    gallery: ["/product/Bathroom_Fittings_Display_Panel.webp"],
 
     // Hero short description
     desc: "MS steel wall-mounted / panel display system by Arya Insulation Pvt Ltd, designed for bath fittings showrooms. Custom configurations are available as per product and store requirements.",
