@@ -20,12 +20,20 @@ const C = {
 
 const SLIDES = [
   {
-    src: "/r2zc3tfbbmdoezexsefm.webp",
+    src: "/hero-1-1024.webp",
+    srcSet:
+      "/hero-1-640.webp 640w, /hero-1-1024.webp 1024w, /hero-1-1596.webp 1596w",
+    width: 1596,
+    height: 986,
     alt: "Supermarket aisle with modern white shelving",
     tone: "none",
   },
   {
-    src: "/green%20rack.webp",
+    src: "/hero-2-1024.webp",
+    srcSet:
+      "/hero-2-640.webp 640w, /hero-2-1024.webp 1024w, /hero-2-1600.webp 1600w",
+    width: 1600,
+    height: 900,
     alt: "Green retail display rack for showcasing merchandise in a shop.",
     tone: "hue-rotate(28deg) saturate(1.1)",
   },
@@ -491,15 +499,19 @@ export default function Banner() {
             }}
           >
             {slide.src ? (
-              <img
-                src={slide.src}
-                alt={slide.alt}
-                draggable={false}
-                className="
-                  h-full w-full select-none object-cover
-                  object-center
-                "
-              />
+             <img
+  src={slide.src}
+  srcSet={slide.srcSet}
+  sizes="100vw"
+  width={slide.width}
+  height={slide.height}
+  alt={slide.alt}
+  draggable={false}
+  fetchPriority={current === 0 ? "high" : "auto"}
+  loading={current === 0 ? "eager" : "lazy"}
+  decoding={current === 0 ? "sync" : "async"}
+  className="h-full w-full select-none object-cover object-center"
+/>
             ) : (
               <StoreScene />
             )}
@@ -884,36 +896,19 @@ export default function Banner() {
               )}
             </motion.span>
 
-            <motion.span
-              initial={
-                reduce
-                  ? false
-                  : {
-                      opacity: 0,
-                      x: -24,
-                    }
-              }
-              animate={{
-                opacity: 1,
-                x: 0,
-              }}
-              transition={{
-                delay: 1.35,
-                duration: 0.7,
-                ease: EASE,
-              }}
-              className="
-                relative px-5 py-1
-                text-[clamp(22px,6vw,34px)]
-                italic text-white
-                sm:px-10 sm:py-1
-                sm:text-[clamp(32px,4.8vw,48px)]
-                lg:px-[4.4vw] lg:py-[0.4vw]
-                lg:text-[clamp(40px,4.4vw,75px)]
-              "
-            >
-              Manufacturer in Delhi
-            </motion.span>
+<span
+  className="
+    relative px-5 py-1
+    text-[clamp(22px,6vw,34px)]
+    italic text-white
+    sm:px-10 sm:py-1
+    sm:text-[clamp(32px,4.8vw,48px)]
+    lg:px-[4.4vw] lg:py-[0.4vw]
+    lg:text-[clamp(40px,4.4vw,75px)]
+  "
+>
+  Manufacturer in Delhi
+</span>
           </span>
         </h1>
       </div>
