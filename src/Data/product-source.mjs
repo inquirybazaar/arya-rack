@@ -6620,8 +6620,8 @@ These display racks are intended for chocolates, candies, toffees and confection
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/Hardware Store Display Rack.png", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products.",
-    gallery: ["/product/Hardware Store Display Rack.png"],
+    image: "/product/Hardware_Store Display_Rack.webp", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products.",
+    gallery: ["/product/Hardware_Store Display_Rack.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for hardware shops. Custom configurations are available as per product and store requirements.",
@@ -7576,7 +7576,7 @@ These display racks are intended for hardware & architectural stores. Retailers,
       { title: "Automobile Spare Parts Display Rack", slug: "automobile-spare-parts-display-rack", image: "/product/Automobile Spare Parts Display Rack.webp", imageAlt: "Automobile spare parts display rack for organizing vehicle components in a parts store." },
       { title: "Lubricant Oil Display Rack", slug: "lubricant-oil-display-rack", image: "/product/Lubricant Oil Display Rack.webp", imageAlt: "Lubricant oil display rack for presenting engine oils and automotive lubricants." },
       { title: "Tyre Display Rack", slug: "tyre-display-rack", image: "/product/Tyre Display Rack.webp", imageAlt: "Tyre display rack for showcasing vehicle tyres in an automobile showroom." },
-      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware Store Display Rack.png", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
+      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware_Store Display_Rack.webp", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
     ],
   },
   {
@@ -7663,7 +7663,7 @@ These display racks are intended for auto parts shops. Retailers, dealers, store
     relatedProducts: [
       { title: "Lubricant Oil Display Rack", slug: "lubricant-oil-display-rack", image: "/product/Lubricant Oil Display Rack.webp", imageAlt: "Lubricant oil display rack for presenting engine oils and automotive lubricants." },
       { title: "Tyre Display Rack", slug: "tyre-display-rack", image: "/product/Tyre Display Rack.webp", imageAlt: "Tyre display rack for showcasing vehicle tyres in an automobile showroom." },
-      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware Store Display Rack.png", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
+      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware_Store Display_Rack.webp", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
       { title: "Tool Display Pegboard Rack", slug: "tool-display-pegboard-rack", image: "/product/Wooden Finish Supermarket Rack.webp", imageAlt: "Wooden finish supermarket rack for displaying grocery and retail products." },
     ],
   },
@@ -7750,7 +7750,7 @@ These display racks are intended for auto & lubricant shops. Retailers, dealers,
     // Related products (same category)
     relatedProducts: [
       { title: "Tyre Display Rack", slug: "tyre-display-rack", image: "/product/Tyre Display Rack.webp", imageAlt: "Tyre display rack for showcasing vehicle tyres in an automobile showroom." },
-      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware Store Display Rack.png", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
+      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware_Store Display_Rack.webp", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
       { title: "Tool Display Pegboard Rack", slug: "tool-display-pegboard-rack", image: "/product/Wooden Finish Supermarket Rack.webp", imageAlt: "Wooden finish supermarket rack for displaying grocery and retail products." },
       { title: "Fastener Bin Display Rack", slug: "fastener-bin-display-rack", image: "/product/Fastener Bin Display Rack.webp", imageAlt: "Fastener bin display rack for organizing screws, bolts and small hardware items." },
     ],
@@ -7837,7 +7837,7 @@ These display racks are intended for tyre shops & service centres. Retailers, de
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware Store Display Rack.png", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
+      { title: "Hardware Store Display Rack", slug: "hardware-store-display-rack", image: "/product/Hardware_Store Display_Rack.webp", imageAlt: "Hardware store display rack for organizing tools, fittings and hardware products." },
       { title: "Tool Display Pegboard Rack", slug: "tool-display-pegboard-rack", image: "/product/Wooden Finish Supermarket Rack.webp", imageAlt: "Wooden finish supermarket rack for displaying grocery and retail products." },
       { title: "Fastener Bin Display Rack", slug: "fastener-bin-display-rack", image: "/product/Fastener Bin Display Rack.webp", imageAlt: "Fastener bin display rack for organizing screws, bolts and small hardware items." },
       { title: "Paint Can Display Rack", slug: "paint-can-display-rack", image: "/product/Paint Can Display Rack.webp", imageAlt: "Paint can display rack for organizing paint tins in a hardware store." },
