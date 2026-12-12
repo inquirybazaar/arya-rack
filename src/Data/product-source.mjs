@@ -6784,7 +6784,7 @@ These display racks are intended for tool & hardware stores. Retailers, dealers,
       { title: "Fastener Bin Display Rack", slug: "fastener-bin-display-rack", image: "/product/Fastener Bin Display Rack.webp", imageAlt: "Fastener bin display rack for organizing screws, bolts and small hardware items." },
       { title: "Paint Can Display Rack", slug: "paint-can-display-rack", image: "/product/Paint Can Display Rack.webp", imageAlt: "Paint can display rack for organizing paint tins in a hardware store." },
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp", imageAlt: "Electrical items display rack for organizing electrical supplies in a hardware store." },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
     ],
   },
   {
@@ -6871,7 +6871,7 @@ These display racks are intended for nut-bolt & screw stores. Retailers, dealers
     relatedProducts: [
       { title: "Paint Can Display Rack", slug: "paint-can-display-rack", image: "/product/Paint Can Display Rack.webp", imageAlt: "Paint can display rack for organizing paint tins in a hardware store." },
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp", imageAlt: "Electrical items display rack for organizing electrical supplies in a hardware store." },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
     ],
   },
@@ -6958,7 +6958,7 @@ These display racks are intended for paint & colour shops. Retailers, dealers, s
     // Related products (same category)
     relatedProducts: [
       { title: "Electrical Items Display Rack", slug: "electrical-items-display-rack", image: "/product/Electrical Items Display Rack.webp", imageAlt: "Electrical items display rack for organizing electrical supplies in a hardware store." },
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
       { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
       { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
     ],
@@ -7045,10 +7045,10 @@ These display racks are intended for electrical shops. Retailers, dealers, store
 
     // Related products (same category)
     relatedProducts: [
-      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack.png", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
-      { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
-      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel.png", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
-      { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack.webp", imageAlt: "Tiles display rack for showcasing tile samples in a showroom." },
+      { title: "Pipe & Fittings Display Rack", slug: "pipe-and-fittings-display-rack", image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store." },
+      { title: "Sanitaryware Display Rack", slug: "sanitaryware-display-rack", image: "/product/Sanitaryware Display Rack_.webp", imageAlt: "Sanitaryware display rack for showcasing bathroom fixtures and sanitary products." },
+      { title: "Bathroom Fittings Display Panel", slug: "bathroom-fittings-display-panel", image: "/product/Bathroom Fittings Display Panel_.webp", imageAlt: "Bathroom fittings display panel for showcasing taps, handles and other bathroom fixtures." },
+      { title: "Tiles Display Rack", slug: "tiles-display-rack", image: "/product/Tiles Display Rack_.webp", imageAlt: "Tiles display rack for showcasing tile samples in a showroom." },
     ],
   },
   {
@@ -7060,8 +7060,8 @@ These display racks are intended for electrical shops. Retailers, dealers, store
     brand: "Arya Insulation Pvt Ltd",
 
     // Product images
-    image: "/product/pipe-and-fittings-display-rack.png", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store.",
-    gallery: ["/product/pipe-and-fittings-display-rack.png"],
+    image: "/product/pipe-and-fittings-display-rack_.webp", imageAlt: "Pipe and fittings display rack for organizing plumbing supplies in a hardware store.",
+    gallery: ["/product/pipe-and-fittings-display-rack_.webp"],
 
     // Hero short description
     desc: "MS steel freestanding / wall-side display rack (as per design) by Arya Insulation Pvt Ltd, designed for plumbing & sanitary stores. Custom configurations are available as per product and store requirements.",

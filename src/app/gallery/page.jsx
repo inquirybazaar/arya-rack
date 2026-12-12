@@ -17,7 +17,7 @@ const galleryAlt = {
 };
 
 const rackImages = [
-  "/gallery1.webp",
+  "/gallery1_o.webp",
   "/gallery2.webp",
   "/gallery3.webp",
   "/gallery4.webp",
