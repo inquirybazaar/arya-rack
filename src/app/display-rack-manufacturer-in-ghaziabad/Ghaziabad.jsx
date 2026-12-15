@@ -51,7 +51,6 @@ const RACK_TYPES = [
     paras: [
       "Supermarkets sell a range of goods such as food, drinks and items for both home and personal use. An organised system can be used to help manage these goods.",
       "Display shelving can be fixed to walls and/or stand alone – again dependent on both the amount of space available within a supermarket and the type of goods being sold.",
-      "Within larger supermarkets, a combination of shelving can be used to form dedicated areas for selling different types of goods such as groceries, and further FMCG and home items.",
     ],
     cta: "Explore Supermarket Display Racks",
   },
@@ -62,7 +61,6 @@ const RACK_TYPES = [
     paras: [
       "Retailers use gondola display racks in both supermarkets and department stores. Their freestanding design allows retailers to display products on one or both sides of a unit.",
       "Double sided gondolas are frequently used in the centre of store aisles.",
-      "When choosing gondola shelving, you should take into account the height of the unit, depth of shelves and how much space is needed for shoppers to walk around. This is especially important when designing a new supermarket.",
     ],
     cta: "Explore Gondola Display Racks",
   },
@@ -73,7 +71,6 @@ const RACK_TYPES = [
     paras: [
       "Many grocery stores need to organise a wide range of goods within their premises. Examples of goods include; snacks, food, toiletries and drinks – to name but a few.",
       "Display units can be used to help to categorise goods. They also ensure that popular items remain easily available for customers.",
-      "For smaller stores, wall displays are often a good solution. Larger stores may wish to use both wall and stand-alone displays.",
     ],
     cta: "Explore Grocery Store Display Racks",
   },
@@ -84,7 +81,6 @@ const RACK_TYPES = [
     paras: [
       "When space is restricted, making good use of the walls can be very useful.",
       "Wall mounted units can be used to provide extra storage for stores – without having to put too many displays in the centre of a shop.",
-      "They can be considered for grocery outlets, pharmacies, stationery shops, mobile stores and other retail businesses. Check the wall dimensions, mounting requirements and intended shelf load before finalising the design.",
     ],
     cta: "Explore Wall-Mounted Racks",
   },
@@ -95,7 +91,6 @@ const RACK_TYPES = [
     paras: [
       "Fresh produce should be easy for customers to see, select and access. An organised arrangement also helps separate different varieties.",
       "Fruit and vegetable display racks are used in supermarkets and grocery outlets for displaying fresh produce.",
-      "The rack configuration should suit the type of products, their sizes, the available display area and cleaning requirements.",
     ],
     cta: "Explore Fruit and Vegetable Racks",
   },
@@ -106,7 +101,6 @@ const RACK_TYPES = [
     paras: [
       "Stores require a method to display clothing so that customers can easily view a range of items.",
       "Garment displays can be used to display a variety of clothing including shirts, pants, dresses and saris (amongst other items). Appropriate displays could include clothes rails, circular displays and multi-directional clothes displays.",
-      "Suitable quantities and positions of displays should allow customers to walk around within a store.",
     ],
     cta: "Explore Garment Display Racks",
   },
@@ -117,7 +111,6 @@ const RACK_TYPES = [
     paras: [
       "Footwear shops need shelving that makes different shoe styles and sizes easy to view.",
       "Footwear display racks help arrange shoes, sandals and slippers while making better use of the available wall or floor space.",
-      "Before choosing a configuration, consider the number of pairs you want to display, shelf spacing and the size of the showroom.",
     ],
     cta: "Explore Footwear Display Racks",
   },
@@ -128,7 +121,6 @@ const RACK_TYPES = [
     paras: [
       "Medical stores carry a range of items such as drugs, health related goods and beauty items.",
       "Appropriately designed shelves assist in maintaining order and allow for easy access to products.",
-      "Pharmacies should choose display units which fit the size of products and match the space available – either on walls and/or on the floor.",
     ],
     cta: "Explore Pharmacy Display Racks",
   },
@@ -139,7 +131,6 @@ const RACK_TYPES = [
     paras: [
       "Mobile shops and electronics showrooms need suitable arrangements for phones, chargers, accessories and other electronic products.",
       "The right display configuration should make products easy to view without taking up unnecessary showroom space.",
-      "Consider the product dimensions, display height and number of items you intend to showcase.",
     ],
     cta: "Explore Mobile and Electronics Racks",
   },
@@ -150,7 +141,6 @@ const RACK_TYPES = [
     paras: [
       "Cosmetics shops stock different types of products, including makeup, skincare and personal care essentials.",
       "Cosmetics display racks help arrange these products by category and make it easier for customers to explore the available collections.",
-      "Select the shelf dimensions and arrangement according to the size of the products and the space available in your store.",
     ],
     cta: "Explore Cosmetics Display Racks",
   },
@@ -184,7 +174,6 @@ const CHECKLIST = [
     title: "Consider the Products You Sell",
     paras: [
       "Different products need different shelf arrangements. Packaged grocery items, large household products, footwear and garments should not all be displayed using the same configuration.",
-      "Think about the product dimensions and the number of items you want to keep on each shelf.",
     ],
   },
   {
@@ -200,7 +189,6 @@ const CHECKLIST = [
     title: "Confirm the Load Capacity",
     paras: [
       "Every rack has a specified load capacity. Check the permitted load for individual shelves as well as the complete unit before placing heavier products.",
-      "Do not rely on appearance alone when comparing the strength of two racks.",
     ],
   },
   {
@@ -208,7 +196,6 @@ const CHECKLIST = [
     title: "Decide the Shelf Arrangement",
     paras: [
       "Consider how many shelves you need, the distance between them and whether adjustable shelf positions are available.",
-      "This is particularly useful for businesses that stock products of different sizes.",
     ],
   },
   {
@@ -274,11 +261,11 @@ const PRICE_FACTORS = [
     title: "Order Quantity",
     text: "The number of units required for your shop or commercial project can influence the commercial terms.",
   },
-  {
-    icon: Truck,
-    title: "Transportation",
-    text: "Delivery costs depend on the destination, order size and transportation arrangements.",
-  },
+  // {
+  //   icon: Truck,
+  //   title: "Transportation",
+  //   text: "Delivery costs depend on the destination, order size and transportation arrangements.",
+  // },
 ];
 
 /* =====================================================
@@ -597,7 +584,7 @@ export default function Ghaziabad() {
 
             <div className="mt-6 h-1.5 w-20 rounded-full bg-[#F7931E]" />
 
-            <p className="mt-7 max-w-2xl text-base leading-8 !text-white  sm:text-lg">
+            <p className="mt-7 max-w-2xl text-base leading-8 text-white  sm:text-lg">
               Do you wish to open a supermarket and/or improve an existing
               retail outlet in Ghaziabad? Consider how you would like to
               present and organise your stock for sale.
@@ -611,23 +598,7 @@ export default function Ghaziabad() {
               and check-out displays.
             </p>
 
-            <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#0b1f3a] sm:text-base">
-              Arya Insulation Pvt. Ltd provide a wide variety of display racks
-              to meet diverse retail and business needs. We supply
-              supermarket, gondola, grocery, clothing and shoe display amongst
-              other retail display solutions.
-            </p>
-
-            <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#0b1f3a] sm:text-base">
-              When researching potential Display Rack Manufacturers in
-              Ghaziabad, consider factors such as size, type of material and
-              purpose of displays – to ensure that you select display racks
-              which are appropriate for your business (rather than purchasing
-              unsuitable displays). Please provide details of the items you
-              wish to display along with the number of displays required and
-              location for delivery. We can then advise you on the options
-              available and assist you to obtain a price quotation.
-            </p>
+      
 
             <div className="mt-8">
               <ContactButtons onRequestQuote={openQuotePopup} />
@@ -1390,18 +1361,9 @@ export default function Ghaziabad() {
                 to finalise the rack requirements before you place an order.
               </p>
 
-              <p className="mx-auto mt-4 max-w-3xl text-sm leading-8 text-slate-600 sm:text-base">
-                Arya Insulation Pvt. Ltd. welcomes enquiries for supermarket
-                display racks, gondola shelving, grocery racks, garment
-                displays and other retail display categories.
-              </p>
+            
 
-              <p className="mx-auto mt-4 max-w-3xl text-sm leading-8 text-slate-600 sm:text-base">
-                Tell us about your store, the products you want to display, the
-                number of racks required and your delivery location. Our team
-                can discuss the available options and help you request a
-                quotation.
-              </p>
+            
 
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <button
@@ -1418,7 +1380,7 @@ export default function Ghaziabad() {
 
                 <a
                   href={`tel:${PHONE}`}
-                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:text-white"
+                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:!text-white"
                 >
                   <Phone size={17} />
                   Call Our Team
@@ -1428,7 +1390,7 @@ export default function Ghaziabad() {
                   href={`https://wa.me/${WHATSAPP}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:text-white"
+                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:!text-white"
                 >
                   <MessageCircle size={17} />
                   WhatsApp Enquiry

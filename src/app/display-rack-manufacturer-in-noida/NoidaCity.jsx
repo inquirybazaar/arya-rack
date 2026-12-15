@@ -107,12 +107,7 @@ const RACK_TYPES = [
     short: "Display arrangements for electronic retail products.",
     text: "Mobile and electronics display units help retailers present mobile phones, electronic accessories and related products. Rack dimensions and design should be selected according to the size and presentation requirements of the products.",
   },
-  {
-    icon: Sparkles,
-    title: "Cosmetics & Beauty Display Racks",
-    short: "Organised presentation for beauty and personal care.",
-    text: "Cosmetics racks help separate makeup, skincare and personal care products into convenient categories. Shelf space, product dimensions and the overall store layout should guide the selection of suitable display racks.",
-  },
+  
 ];
 
 /* =====================================================
@@ -348,7 +343,7 @@ function SectionHeading({
       {description && (
         <p
           className={`mt-5 text-base leading-8 sm:text-lg ${
-            light ? "text-white" : "text-slate-600"
+            light ? "!text-white" : "text-slate-600"
           }`}
         >
           {description}
@@ -518,7 +513,7 @@ export default function Noida() {
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.15em] text-[#12469C] shadow-sm">
               <MapPin className="h-4 w-4 text-[#F7931E]" />
-              Noida, Uttar Pradesh
+              Noida
             </span>
 
             <h1 className="mt-7 max-w-2xl text-4xl font-extrabold leading-[1.12] tracking-tight text-[#10243F] sm:text-5xl lg:text-[3.55rem]">
@@ -888,14 +883,14 @@ export default function Noida() {
           </div>
 
           <div className="mt-10 border-t border-white/10 pt-8">
-            <p className="text-sm leading-8 text-blue-100 sm:text-base">
+            <p className="text-sm leading-8 !text-white sm:text-base">
               Whether you are establishing new retail space, such as a
               grocery store, or upgrading display racks at your existing
               retail business, provide your location and requirements
               so we can discuss suitable display rack options.
             </p>
 
-            <p className="mt-4 text-sm leading-8 text-blue-100 sm:text-base">
+            <p className="mt-4 text-sm leading-8 !text-white sm:text-base">
               Customers from other cities across India can also enquire.
               Delivery arrangements and costs will depend on the
               destination and order size.
@@ -1052,11 +1047,11 @@ export default function Noida() {
                   How We Can Help
                 </span>
 
-                <h3 className="mt-5 text-2xl font-extrabold text-white sm:text-3xl">
+                <h3 className="mt-5 text-2xl font-extrabold !text-white sm:text-3xl">
                   We Can Assist You With:
                 </h3>
 
-                <p className="mt-3 text-sm leading-7 text-blue-100">
+                <p className="mt-3 text-sm leading-7 !text-blue-100">
                   Get guidance in exploring display rack options that
                   suit your retail space, products and business
                   requirements.
@@ -1076,7 +1071,7 @@ export default function Noida() {
                         <Check size={17} />
                       </span>
 
-                      <p className="text-sm leading-7 text-blue-50">
+                      <p className="text-sm leading-7 !text-blue-50">
                         {item}
                       </p>
                     </motion.div>
@@ -1154,11 +1149,11 @@ export default function Noida() {
                 Retail Space Planning
               </span>
 
-              <h2 className="mt-4 text-3xl font-extrabold leading-tight text-white sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-extrabold leading-tight !text-white sm:text-4xl">
                 Planning a New Retail Store in Noida?
               </h2>
 
-              <p className="mt-4 max-w-3xl text-sm leading-8 text-blue-100 sm:text-base">
+              <p className="mt-4 max-w-3xl text-sm leading-8 !text-blue-100 sm:text-base">
                 Obtain accurate measurements and clearly define your
                 product requirements before selecting display racks.
                 Whether you need supermarket gondola, grocery, clothing
@@ -1181,7 +1176,8 @@ export default function Noida() {
                 href={`https://wa.me/${WHATSAPP}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 rounded-xl border border-white/25 px-6 py-4 text-sm font-bold text-white transition hover:bg-white/10"
+                className="inline-flex items-center justify-center gap-3 rounded-xl 
+                border border-white/25 px-6 bg-white py-4 text-sm font-bold text-white transition hover:bg-white"
               >
                 <MessageCircle size={18} />
                 WhatsApp Enquiry
@@ -1314,9 +1310,7 @@ export default function Noida() {
                 obtain a quotation.
               </p>
 
-              <p className="mt-4 text-sm font-semibold text-[#10243F] sm:text-base">
-                Request a Quotation | Call Our Team | WhatsApp Enquiry
-              </p>
+            
 
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <button

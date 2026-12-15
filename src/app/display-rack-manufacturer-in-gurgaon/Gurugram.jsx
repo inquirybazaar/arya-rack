@@ -47,119 +47,95 @@ const RACK_TYPES = [
   {
     icon: ShoppingCart,
     title: "Supermarket Display Racks",
-    short: "Practical shelving for packaged food, beverages and household items.",
     paras: [
       "A supermarket needs a practical shelving arrangement for packaged food, beverages, household essentials, personal care products and everyday merchandise.",
       "Supermarket display racks help divide products into separate categories and make better use of the available floor area.",
-      "Depending on your store size, you can consider wall-mounted shelving, centre-aisle displays and specialised product stands. The number of shelves, their spacing and the rack dimensions should be planned according to the merchandise.",
-      "These racks are suitable for supermarkets, departmental stores, mini-marts and organised grocery outlets.",
     ],
     cta: "Explore Supermarket Display Racks",
   },
   {
     icon: Layers,
     title: "Gondola Display Racks",
-    short: "Single-sided and double-sided shelving for supermarket aisles.",
     paras: [
       "Gondola shelves are commonly used to display goods on one (single) and/or two (double) sides of a unit.",
       "Single sided gondolas are usually positioned against walls. Double sided gondolas are positioned in the centre of shopping passageways.",
-      "Supermarkets can use gondola shelving to organise stock – helping customers to easily find items for purchase.",
-      "When choosing gondola shelving consider the required height, depth of shelves and space available for shopping aisles – as well as the amount of stock to be stored.",
     ],
     cta: "Explore Gondola Display Racks",
   },
   {
     icon: Store,
     title: "Grocery Store and Kirana Shop Racks",
-    short: "Space-efficient shelving for grocery businesses.",
     paras: [
       "Grocery shops often stock a large variety of products in a relatively small space. Packaged foods, snacks, beverages, household items and everyday essentials all need to be arranged properly.",
-      "Grocery store display racks provide separate shelving sections for different product categories.",
-      "For smaller shops, wall-mounted shelving can help free up floor space. Larger outlets may benefit from a combination of wall racks and freestanding units.",
     ],
     cta: "Explore Grocery Store Display Racks",
   },
   {
     icon: Building2,
     title: "Wall-Mounted Display Racks",
-    short: "Make effective use of available wall space.",
     paras: [
       "Not every store has enough room for multiple freestanding display units. In such cases, wall-mounted racks can be a practical option.",
       "They use available wall space for product display and can be considered for grocery shops, mobile stores, pharmacies, stationery outlets and other retail businesses.",
-      "When choosing wall display racks, check the wall dimensions, mounting requirements, shelf depth and intended product load.",
     ],
     cta: "Explore Wall Display Racks",
   },
   {
     icon: Apple,
     title: "Fruit and Vegetable Display Racks",
-    short: "Practical arrangements for fresh produce.",
     paras: [
       "Fresh produce needs an arrangement that allows customers to see different varieties clearly and select products comfortably.",
       "Fruit and vegetable display racks are used in supermarkets, grocery stores and fresh produce outlets to keep different items organised.",
-      "The rack configuration should be selected according to the type of produce, quantity, display area and cleaning requirements.",
     ],
     cta: "Explore Fruit and Vegetable Racks",
   },
   {
     icon: Shirt,
     title: "Garment and Clothing Display Racks",
-    short: "Display solutions for garments and apparel showrooms.",
     paras: [
       "Clothing showrooms need display arrangements for Garment and Clothing that allow customers to browse different collections without overcrowding the store.",
       "Clothes can be displayed using various types of Garment Racks – for example, clothes hangers, circular and 4 way stands. The choice will depend on the area that is available for display.",
-      "The rack layout should leave enough room for customers to browse while keeping the clothing collection organised.",
     ],
     cta: "Explore Garment Display Racks",
   },
   {
     icon: Footprints,
     title: "Footwear Display Racks",
-    short: "Organised display systems for footwear retailers.",
     paras: [
       "Footwear retailers need a convenient way to display different shoe styles, sizes and collections.",
       "Footwear display racks help arrange shoes, sandals and slippers so customers can compare products more easily.",
-      "The choice of rack depends on the number of products, display levels, available wall space and showroom layout.",
     ],
     cta: "Explore Footwear Display Racks",
   },
   {
     icon: Pill,
     title: "Pharmacy and Medical Store Racks",
-    short: "Organised shelving for medicines and health products.",
     paras: [
       "Pharmacies sell a range of goods – for example drugs, health related and beauty products.",
       "Appropriate pharmacy shelving can be used to organise and assist in finding products.",
-      "Display shelving for pharmacies needs to be chosen to match the size of products, and the amount of space both on walls and on the floor.",
     ],
     cta: "Explore Pharmacy Display Racks",
   },
   {
     icon: Smartphone,
     title: "Mobile and Electronics Display Racks",
-    short: "Compact displays for phones, chargers and accessories.",
     paras: [
       "Mobile shops and electronics showrooms often need compact displays for phones, chargers, accessories and other electronic products.",
       "Ensure that products can be easily viewed and utilise space efficiently within your retail area.",
-      "Think about the size of products together with how high up they should be displayed – and how many products you wish to display – when choosing which shelving system to use.",
     ],
     cta: "Explore Mobile and Electronics Display Racks",
   },
   {
     icon: Sparkles,
     title: "Cosmetics and Beauty Display Racks",
-    short: "Organised presentation for makeup, skincare and personal care.",
     paras: [
       "Cosmetics stores carry a wide variety of products, from makeup and skincare to personal care essentials.",
       "Display units can be used to organise a range of beauty items – allowing shoppers to easily access various sections.",
-      "Ensure that the unit (and product placement) is appropriate for the range of products you are selling.",
     ],
     cta: "Explore Cosmetics Display Racks",
   },
   {
     icon: Cake,
     title: "Bakery and Confectionery Display Racks",
-    short: "Clear product visibility for bakeries and sweet shops.",
     paras: [
       "Bakeries and confectionery shops need display arrangements that allow customers to see the available products clearly.",
       "Bakery display racks can be considered for packaged bakery items, sweets and related merchandise. The selection should take account of product dimensions, hygiene requirements and suitable storage conditions.",
@@ -387,7 +363,7 @@ function SectionHeading({
         <span
           className={`mb-4 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-bold uppercase tracking-[0.16em] ${
             light
-              ? "bg-white/10 text-orange-300 ring-1 ring-white/15"
+              ? "bg-white/10 !text-white ring-1 ring-white/15"
               : "bg-orange-50 text-orange-600 ring-1 ring-orange-100"
           }`}
         >
@@ -596,21 +572,8 @@ export default function Gurugram() {
               appropriate for both your goods and business.
             </p>
 
-            <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#64748B] sm:text-base">
-              Arya Insulation Pvt. Ltd provide a variety of display rack
-              solutions to meet diverse retail and business needs. Our products
-              include supermarket display, gondola and grocery display racks
-              together with clothing and shoe display solutions along with
-              other specific retail display products.
-            </p>
 
-            <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#64748B] sm:text-base">
-              If you are seeking a Display Rack Manufacturer in Gurgaon then
-              browse through our product range. Provide details of your
-              business to allow us to advise you on appropriate display
-              solutions – and obtain an estimate for products that suit your
-              needs.
-            </p>
+      
 
             <div className="mt-8">
               <ContactButtons onRequestQuote={openQuotePopup} />
@@ -1104,17 +1067,17 @@ export default function Gurugram() {
                   Our Range
                 </span>
 
-                <h3 className="mt-5 text-2xl font-extrabold text-white sm:text-3xl">
+                <h3 className="mt-5 text-2xl font-extrabold !text-white sm:text-3xl">
                   Racks for Food Stores, Clothing and More
                 </h3>
 
-                <p className="mt-3 text-sm leading-7 text-blue-100">
+                <p className="mt-3 text-sm leading-7 !text-white">
                   Arya Insulation Pvt. Ltd provide a wide range of display
                   racks – including for food stores, clothing and other
                   specific items.
                 </p>
 
-                <p className="mt-6 text-sm font-bold leading-7 text-white">
+                <p className="mt-6 text-sm font-bold leading-7 !text-white">
                   Prior to placing an order, please consider:
                 </p>
 
@@ -1132,7 +1095,7 @@ export default function Gurugram() {
                         <Check size={17} />
                       </span>
 
-                      <p className="text-sm leading-7 text-blue-50">{item}</p>
+                      <p className="text-sm leading-7 !text-white">{item}</p>
                     </motion.div>
                   ))}
                 </div>
@@ -1189,7 +1152,7 @@ export default function Gurugram() {
             center
           />
 
-          <div className="mx-auto max-w-5xl space-y-3">
+          <div className="mx-auto max-w-7xl space-y-3">
             {FAQS.map((faq, index) => {
               const isOpen = openFaq === index;
 
@@ -1285,29 +1248,18 @@ export default function Gurugram() {
                 </span>
               </div>
 
-              <h2 className="mx-auto max-w-4xl text-3xl font-extrabold leading-tight tracking-tight text-[#10243F] sm:text-4xl lg:text-5xl">
+              <h2 className="mx-auto max-w-7xl text-3xl font-extrabold leading-tight tracking-tight text-[#10243F] sm:text-4xl lg:text-5xl">
                 Looking for Display Racks for Your{" "}
                 <span className="text-[#12469C]">Gurgaon Business?</span>
               </h2>
 
-              <p className="mx-auto mt-5 max-w-3xl text-sm leading-8 text-slate-600 sm:text-base">
+              <p className="mx-auto mt-5 max-w-7xl text-sm leading-8 text-slate-600 sm:text-base">
                 Whether you are setting up a supermarket, expanding a grocery
                 shop or upgrading your retail showroom, start with the products
                 you want to display and the space available in your store.
               </p>
 
-              <p className="mx-auto mt-4 max-w-3xl text-sm leading-8 text-slate-600 sm:text-base">
-                Arya Insulation Pvt. Ltd. welcomes enquiries for different
-                display rack categories, including supermarket racks, gondola
-                shelving, grocery racks, garment displays and other retail
-                fixtures.
-              </p>
-
-              <p className="mx-auto mt-4 max-w-3xl text-sm leading-8 text-slate-600 sm:text-base">
-                Share your requirements, approximate quantity, preferred
-                specifications and delivery location to discuss the available
-                options and request a quotation.
-              </p>
+           
 
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <button
