@@ -13,6 +13,7 @@ const staticPages = [
   "display-rack-in-delhi",
   "display-rack-in-gurgaon",
   "display-rack-in-noida",
+  "display-rack-manufacturer-in-ghaziabad",
   "gallery",
   "products",
   "privacy-policy",

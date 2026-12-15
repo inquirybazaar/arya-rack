@@ -1,11 +1,13 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
     ArrowRight,
     Check,
     ChevronDown,
+    ChevronLeft,
+    ChevronRight,
     MapPin,
     MessageCircle,
     CheckCircle2,
@@ -51,107 +53,166 @@ const C = {
     line: "#DCE4EE",
 };
 
-const categories = [
-    {
-        title: "Supermarket Display Racks",
-        href: `${BASE}/supermarket-grocery-display-racks`,
-        cta: "Explore Supermarket Display Racks",
-        text: [
-            "Well organised supermarkets assist both shoppers and supermarket owners.",
-            "Various types of shelving can be used to present food, toiletries and general merchandise. Depending on your supermarket design, options include wall mounted and middle-of-aisle shelving.",
-        ],
-    },
-    {
-        title: "Gondola Display Racks",
-        href: `${BASE}/corner-gondola-display-rack`,
-        cta: "Explore Gondola Racks",
-        text: [
-            "Gondola racks line the shopping aisles of most organised retail stores, offering display space on one or both sides.",
-            "The choice between single-sided and double-sided units depends on where they will be installed and how your store is planned.",
-        ],
-    },
-    {
-        title: "Grocery Store Display Racks",
-        href: `${BASE}/supermarket-grocery-display-racks`,
-        cta: "Explore Grocery Store Racks",
-        text: [
-            "Food and non-food items need storage that allows easy access and categorisation.",
-            "Displays can be designed around the products you stock, the size of your store and customer flow, for kirana, supermarket and large store environments.",
-        ],
-    },
-    {
-        title: "Fruit and Vegetable Display Racks",
-        href: `${BASE}/fruit-and-vegetable-display-rack`,
-        cta: "Explore Fruit and Vegetable Racks",
-        text: [
-            "Produce should be displayed so that it can easily be viewed, picked and purchased.",
-            "Consider item dimensions, how much you need to show and the space available when choosing shelving units.",
-        ],
-    },
-    {
-        title: "Garment and Clothing Display Racks",
-        href: `${BASE}/garment-clothing-display-racks`,
-        cta: "Explore Garment Display Racks",
-        text: [
-            "Suitable for shirts, trousers, dresses, sarees and other clothing. Hanging racks, round racks and four-way display stands can all be considered for your showroom layout.",
-            "The objective is simple: make merchandise easier to browse without overcrowding the showroom.",
-        ],
-    },
-    {
-        title: "Footwear Display Racks",
-        href: `${BASE}/footwear-shoe-display-racks`,
-        cta: "Explore Footwear Racks",
-        text: [
-            "Helps retailers organise shoes, sandals and slippers while making each product easier to view.",
-            "The right design depends on the number of products, available wall or floor space and your display preferences.",
-        ],
-    },
-    {
-        title: "Pharmacy and Medical Store Racks",
-        href: `${BASE}/pharmacy-medical-store-racks`,
-        cta: "Explore Pharmacy Display Racks",
-        text: [
-            "Pharmacies handle medicines, healthcare essentials and personal care products. Organised shelving helps categorise merchandise and access it conveniently.",
-            "Choose according to product dimensions, storage requirements and available counter or wall space.",
-        ],
-    },
-    {
-        title: "Mobile and Electronics Display Racks",
-        href: `${BASE}/mobile-electronics-display-racks`,
-        cta: "Explore Mobile and Electronics Display Racks",
-        text: [
-            "Mobile shops and electronics showrooms need compact, organised arrangements for phones, accessories and other products.",
-            "Rack design should follow product dimensions, display requirements and the overall showroom layout.",
-        ],
-    },
-    {
-        title: "Cosmetics and Beauty Display Racks",
-        href: `${BASE}/cosmetic-beauty-accessories-display-racks`,
-        cta: "Explore Cosmetics Display Racks",
-        text: [
-            "From skincare and makeup to personal care essentials, products can be arranged by category, brand or product type.",
-            "A well-planned display makes it easier for customers to browse different collections.",
-        ],
-    },
-    {
-        title: "Bakery and Confectionery Display Racks",
-        href: `${BASE}/bakery-snacks-confectionery-display-racks`,
-        cta: "Explore Bakery Display Racks",
-        text: [
-            "A bakery display should make products easy to view and select, for packaged bakery items, confectionery and related products.",
-            "Consider the type of products, available space and applicable storage requirements.",
-        ],
-    },
-    {
-        title: "Racks for Other Retail Businesses",
-        href: `${BASE}/`,
-        cta: "View All Display Racks",
-        text: [
-            "Retail display solutions may also be required for books, stationery, hardware, kitchen products and other merchandise.",
-            "The right configuration depends on what you sell and how you want customers to browse.",
-        ],
-    },
+
+const CATEGORY_CONTENT = [
+  {
+    title: "Supermarket Display Racks",
+    image: "/supermarket.webp",
+    imageAlt: "Supermarket display racks for organizing groceries, food products and daily essentials in retail stores.",
+    description: [
+      "Well-organised supermarkets make shopping easier for customers while helping store owners manage their merchandise efficiently.",
+      "Supermarket display racks are suitable for arranging food products, toiletries, household essentials and general merchandise. Depending on the store layout, retailers can choose wall-mounted shelving and middle-aisle display units.",
+      "Whether you are setting up a new supermarket or renovating an existing store, suitable shelving solutions can help maximise available space and improve product visibility."
+    ],
+    href: "/supermarket-grocery-display-racks",
+    buttonText: "Explore Supermarket Display Racks"
+  },
+  {
+    title: "Gondola Display Racks",
+    image: "/supermarket.webp",
+    imageAlt: "Gondola display racks for organised product presentation in supermarket and grocery store aisles.",
+    description: [
+      "Gondola display racks are widely used in supermarkets, grocery stores and departmental stores to organise products across shopping aisles.",
+      "Available in single-sided and double-sided configurations, these racks provide practical display space while keeping merchandise visible and accessible.",
+      "The right gondola rack configuration depends on your store layout, product range and available floor space."
+    ],
+    href: "/corner-gondola-display-rack",
+    buttonText: "Explore Gondola Racks"
+  },
+  {
+    title: "Grocery Store Display Racks",
+    image: "/supermarket.webp",
+    imageAlt: "Grocery store display racks for arranging packaged food, household products and daily essentials.",
+    description: [
+      "Grocery stores require organised shelving to display different food and non-food products in an accessible manner.",
+      "Grocery display racks can be planned according to product categories, packaging sizes, store dimensions and customer movement.",
+      "Suitable shelving solutions help kirana stores, supermarkets and departmental stores maintain an organised shopping environment."
+    ],
+    href: "/supermarket-grocery-display-racks",
+    buttonText: "Explore Grocery Store Racks"
+  },
+  {
+    title: "Fruit and Vegetable Display Racks",
+    image: "/fruit-vegetable.webp",
+    imageAlt: "Fruit and vegetable display racks for organised fresh produce presentation in supermarkets and retail stores.",
+    description: [
+      "Fresh produce should be displayed in a way that allows customers to view and select fruits and vegetables conveniently.",
+      "Fruit and vegetable display racks help retailers organise different produce categories while making efficient use of available floor space.",
+      "When selecting suitable racks, consider product dimensions, display capacity, accessibility and the overall store layout."
+    ],
+    href: "/fruit-vegetable-display-racks",
+    buttonText: "Explore Fruit and Vegetable Racks"
+  },
+  {
+    title: "Garment and Clothing Display Racks",
+    image: "/clothes.webp",
+    imageAlt: "Garment and clothing display racks for organising shirts, trousers, dresses and other apparel in showrooms.",
+    description: [
+      "An organised clothing showroom makes it easier for customers to browse different garments and collections.",
+      "Garment display racks are suitable for shirts, trousers, dresses, sarees and other apparel. Depending on showroom requirements, businesses can consider hanging racks, round racks and four-way display stands.",
+      "The right display arrangement helps present clothing collections neatly without overcrowding the available space."
+    ],
+    href: "/garment-clothing-display-racks",
+    buttonText: "Explore Garment Display Racks"
+  },
+  {
+    title: "Footwear Display Racks",
+    image: "/shoe rack.webp",
+    imageAlt: "Footwear display racks for organising shoes, sandals and slippers in retail shoe stores.",
+    description: [
+      "Footwear stores need practical display arrangements to showcase different shoe styles, sizes and collections.",
+      "Shoe display racks help retailers organise shoes, sandals and slippers while making individual products easier to view.",
+      "The appropriate rack design depends on the number of products, available wall or floor space and showroom display preferences."
+    ],
+    href: "/footwear-shoe-display-racks",
+    buttonText: "Explore Footwear Racks"
+  },
+  {
+    title: "Pharmacy and Medical Store Racks",
+    image: "/medical.webp",
+    imageAlt: "Pharmacy display racks and medical store shelving for organising healthcare and personal care products.",
+    description: [
+      "Pharmacies handle multiple product categories, including medicines, healthcare essentials and personal care products.",
+      "Pharmacy display racks help organise merchandise according to product categories, dimensions and storage requirements.",
+      "Suitable shelving arrangements can improve product accessibility while making better use of available wall and floor space."
+    ],
+    href: "/pharmacy-medical-store-racks",
+    buttonText: "Explore Pharmacy Display Racks"
+  },
+  {
+    title: "Mobile and Electronics Display Racks",
+    image: "/electronics.webp",
+    imageAlt: "Mobile and electronics display racks for showcasing smartphones, electronic devices and accessories.",
+    description: [
+      "Mobile shops and electronics showrooms require organised display arrangements for smartphones, accessories and electronic products.",
+      "Electronics display racks help present merchandise clearly while making efficient use of limited showroom space.",
+      "Rack configurations can be selected according to product dimensions, display requirements and the overall showroom design."
+    ],
+    href: "/mobile-electronics-display-racks",
+    buttonText: "Explore Mobile and Electronics Racks"
+  },
+  {
+    title: "Cosmetics and Beauty Display Racks",
+    image: "/Cosmetic-Display-Racks.webp",
+    imageAlt: "Cosmetic display racks for organising makeup, skincare and beauty products in retail stores.",
+    description: [
+      "Cosmetics and beauty stores stock a wide variety of products, including skincare, makeup and personal care essentials.",
+      "Cosmetic display racks help retailers arrange products by brand, category or product type, making different collections easier to browse.",
+      "A well-planned display arrangement improves product visibility and helps maintain an organised retail environment."
+    ],
+    href: "/cosmetic-beauty-accessories-display-racks",
+    buttonText: "Explore Cosmetics Display Racks"
+  },
+  {
+    title: "Books and Stationery Display Racks",
+    image: "/Books-Stationery-Display.jpg",
+    imageAlt: "Books and stationery display racks for organising books, notebooks and school supplies in retail stores.",
+    description: [
+      "Bookshops and stationery stores need organised shelving to display books, notebooks, educational materials and everyday stationery products.",
+      "Books and stationery display racks help arrange merchandise by category while keeping products accessible to customers.",
+      "The suitable configuration depends on product sizes, storage capacity and the available retail space."
+    ],
+    href: "/stationery-book-toy-display-racks",
+    buttonText: "Explore Books and Stationery Racks"
+  },
+  {
+    title: "Bakery and Confectionery Display Racks",
+    image: "/Bakery-Display-Racks.jpg",
+    imageAlt: "Bakery display racks for presenting packaged bakery products, bread, pastries and confectionery.",
+    description: [
+      "A well-planned bakery display makes products easier for customers to view and select.",
+      "Bakery and confectionery display racks can be used for packaged bakery products, snacks, sweets and other related merchandise.",
+      "When choosing a display arrangement, consider the product type, available space and applicable food storage and hygiene requirements."
+    ],
+    href: "/bakery-snacks-confectionery-display-racks",
+    buttonText: "Explore Bakery Display Racks"
+  },
+  {
+    title: "Home and Kitchen Display Racks",
+    image: "/Home-Kitchen-Display-Racks.jpg",
+    imageAlt: "Home and kitchen display racks for organising household products and kitchen accessories.",
+    description: [
+      "Home and kitchen retail stores require practical shelving arrangements for displaying household products, kitchen accessories and everyday essentials.",
+      "Display racks help organise merchandise by category, size and product type while keeping items accessible.",
+      "The right shelving configuration depends on the product range, available floor space and store layout."
+    ],
+    href: "/products",
+    buttonText: "Explore Home and Kitchen Racks"
+  },
+  {
+    title: "Display Racks for Other Retail Businesses",
+    image: "/Books-Stationery-Display.jpg",
+    imageAlt: "Retail display shelving for organising books, stationery, hardware and other merchandise.",
+    description: [
+      "Different retail businesses have different shelving and product presentation requirements.",
+      "Apart from the categories mentioned above, display racks can also be planned for hardware stores, toy shops, gift stores and other retail environments.",
+      "The ideal configuration depends on the products being displayed, storage requirements and the available store space."
+    ],
+    href: "/",
+    buttonText: "Explore Retail Display Solutions"
+  }
 ];
+
 
 const factors = [
     ["Store dimensions", "Measure the available area and identify where the racks will be installed. This avoids overcrowded aisles and poorly planned display sections."],
@@ -330,6 +391,20 @@ function FaqItem({ q, a, open, onToggle, id }) {
 /* -------------------------------- page --------------------------------- */
 
 export default function Page() {
+      const reduce = useReducedMotion();
+
+    const sliderRef = useRef(null);
+
+const scrollCategories = (direction) => {
+  if (!sliderRef.current) return;
+
+  const amount = sliderRef.current.clientWidth * 0.8;
+
+  sliderRef.current.scrollBy({
+    left: direction === "next" ? amount : -amount,
+    behavior: "smooth",
+  });
+};
     const [openFaq, setOpenFaq] = useState(0);
     const [inquiryOpen, setInquiryOpen] = useState(false);
     const openInquiry = () => setInquiryOpen(true);
@@ -611,7 +686,157 @@ export default function Page() {
 
 
             {/* --------------------------- CATEGORIES --------------------------- */}
-            <Categories />
+        <section className="relative isolate overflow-hidden bg-[#F7F9FC] py-14 sm:py-16 lg:py-20">
+
+    {/* Background Decoration */}
+    <div className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full border border-[#EAF0F7]" />
+    <div className="pointer-events-none absolute -right-16 top-28 h-56 w-56 rounded-full border border-[#EAF0F7]" />
+
+    <div className="relative z-10 mx-auto w-full max-w-[1500px] px-3 sm:px-7 lg:px-10">
+
+      {/* Section Heading */}
+      <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 md:flex-row md:items-end">
+
+        <div>
+          <div className="mb-3 flex items-center gap-3">
+            <span className="h-[3px] w-10 bg-[#F67516]" />
+
+            <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F67516] sm:text-sm">
+              Explore Our Collection
+            </span>
+          </div>
+
+          <motion.h2
+            initial={reduce ? false : { opacity: 0, y: 15 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="text-[clamp(30px,4vw,58px)] font-extrabold leading-tight tracking-tight text-[#193653]"
+          >
+            Our Product{" "}
+            <span className="text-[#2252A3]">Categories.</span>
+          </motion.h2>
+
+          <p className="mt-3 max-w-2xl text-sm font-medium leading-relaxed text-[#5B6B84] sm:text-base">
+            Explore our complete range of supermarket display racks and
+            retail fixtures designed for modern retail spaces.
+          </p>
+        </div>
+
+        {/* View All */}
+        <a
+          href="/products"
+          className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full border border-[#DCE5F1] bg-white py-2 pl-5 pr-2 text-sm font-bold text-[#193653] shadow-sm transition-all duration-300 hover:border-[#F67516] hover:text-[#F67516]"
+        >
+          View All Products
+
+          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F67516] text-white transition-transform duration-300 group-hover:translate-x-1">
+            <ArrowRight size={19} />
+          </span>
+        </a>
+
+      </div>
+
+      {/* Slider Header */}
+      <div className="mb-5 flex items-center justify-between">
+
+        <p className="text-xs font-semibold text-[#718096] sm:text-sm">
+          Explore {CATEGORY_CONTENT.length} Product Categories
+        </p>
+
+        {/* Slider Arrows */}
+        <div className="flex items-center gap-2">
+
+          <button
+            type="button"
+            onClick={() => scrollCategories("prev")}
+            aria-label="Previous categories"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
+          >
+            <ChevronLeft size={20} />
+          </button>
+
+          <button
+            type="button"
+            onClick={() => scrollCategories("next")}
+            aria-label="Next categories"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
+          >
+            <ChevronRight size={20} />
+          </button>
+
+        </div>
+      </div>
+
+      {/* Category Slider */}
+      <div
+        ref={sliderRef}
+        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-5 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+
+        {CATEGORY_CONTENT.map((item, index) => (
+
+          <motion.article
+            key={item.href + index}
+            initial={reduce ? false : { opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.1 }}
+            transition={{ duration: 0.4, delay: reduce ? 0 : index * 0.04 }}
+            className="category-slide group flex w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E5EBF3] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#D4DFED] hover:shadow-xl sm:w-[calc((100%-2.5rem)/3)] xl:w-[calc((100%-3.75rem)/4)]"
+          >
+
+            {/* Image */}
+            <a
+              href={item.href}
+              className="relative block aspect-[4/3] overflow-hidden bg-[#F1F5F9]"
+            >
+              <img
+                src={item.image}
+                alt={item.imageAlt}
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              />
+
+              <div className="absolute inset-0 bg-gradient-to-t from-[#10243F]/30 to-transparent opacity-60" />
+            </a>
+
+            {/* Content */}
+            <div className="flex flex-1 flex-col p-4 sm:p-5">
+
+              <h3 className="mb-3 text-lg font-extrabold leading-snug text-[#193653] transition-colors group-hover:text-[#2252A3] sm:text-xl">
+                {item.title}
+              </h3>
+
+              <div className="flex flex-1 flex-col gap-3 text-sm leading-relaxed text-[#64748B]">
+
+                {item.description.map((paragraph, pIndex) => (
+                  <p key={pIndex}>
+                    {paragraph}
+                  </p>
+                ))}
+
+              </div>
+
+              {/* Explore Button */}
+              <a
+                href={item.href}
+                className="mt-5 inline-flex w-fit items-center gap-2 border-b-2 border-[#F67516] pb-1 text-sm font-bold text-[#193653] transition-all hover:gap-3 hover:text-[#F67516]"
+              >
+                {item.buttonText}
+
+                <ArrowRight size={17} />
+              </a>
+
+            </div>
+
+          </motion.article>
+
+        ))}
+
+      </div>
+
+    </div>
+  </section>
 
 
             {/* ------------------------ CUSTOM SOLUTIONS ------------------------ */}
