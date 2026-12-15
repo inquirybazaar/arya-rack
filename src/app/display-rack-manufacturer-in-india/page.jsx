@@ -686,15 +686,15 @@ const scrollCategories = (direction) => {
 
 
             {/* --------------------------- CATEGORIES --------------------------- */}
-        <section className="relative isolate overflow-hidden bg-[#F7F9FC] py-14 sm:py-16 lg:py-20">
+        {/* <section className="relative isolate overflow-hidden bg-[#F7F9FC] py-14 sm:py-16 lg:py-20">
 
-    {/* Background Decoration */}
+   
     <div className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full border border-[#EAF0F7]" />
     <div className="pointer-events-none absolute -right-16 top-28 h-56 w-56 rounded-full border border-[#EAF0F7]" />
 
     <div className="relative z-10 mx-auto w-full max-w-[1500px] px-3 sm:px-7 lg:px-10">
 
-      {/* Section Heading */}
+     
       <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 md:flex-row md:items-end">
 
         <div>
@@ -723,7 +723,7 @@ const scrollCategories = (direction) => {
           </p>
         </div>
 
-        {/* View All */}
+     
         <a
           href="/products"
           className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full border border-[#DCE5F1] bg-white py-2 pl-5 pr-2 text-sm font-bold text-[#193653] shadow-sm transition-all duration-300 hover:border-[#F67516] hover:text-[#F67516]"
@@ -737,14 +737,14 @@ const scrollCategories = (direction) => {
 
       </div>
 
-      {/* Slider Header */}
+
       <div className="mb-5 flex items-center justify-between">
 
         <p className="text-xs font-semibold text-[#718096] sm:text-sm">
           Explore {CATEGORY_CONTENT.length} Product Categories
         </p>
 
-        {/* Slider Arrows */}
+    
         <div className="flex items-center gap-2">
 
           <button
@@ -768,7 +768,7 @@ const scrollCategories = (direction) => {
         </div>
       </div>
 
-      {/* Category Slider */}
+      
       <div
         ref={sliderRef}
         className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-5 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -785,7 +785,7 @@ const scrollCategories = (direction) => {
             className="category-slide group flex w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E5EBF3] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#D4DFED] hover:shadow-xl sm:w-[calc((100%-2.5rem)/3)] xl:w-[calc((100%-3.75rem)/4)]"
           >
 
-            {/* Image */}
+
             <a
               href={item.href}
               className="relative block aspect-[4/3] overflow-hidden bg-[#F1F5F9]"
@@ -800,7 +800,7 @@ const scrollCategories = (direction) => {
               <div className="absolute inset-0 bg-gradient-to-t from-[#10243F]/30 to-transparent opacity-60" />
             </a>
 
-            {/* Content */}
+
             <div className="flex flex-1 flex-col p-4 sm:p-5">
 
               <h3 className="mb-3 text-lg font-extrabold leading-snug text-[#193653] transition-colors group-hover:text-[#2252A3] sm:text-xl">
@@ -817,7 +817,7 @@ const scrollCategories = (direction) => {
 
               </div>
 
-              {/* Explore Button */}
+       
               <a
                 href={item.href}
                 className="mt-5 inline-flex w-fit items-center gap-2 border-b-2 border-[#F67516] pb-1 text-sm font-bold text-[#193653] transition-all hover:gap-3 hover:text-[#F67516]"
@@ -836,7 +836,7 @@ const scrollCategories = (direction) => {
       </div>
 
     </div>
-  </section>
+  </section> */}
 
 
             {/* ------------------------ CUSTOM SOLUTIONS ------------------------ */}
