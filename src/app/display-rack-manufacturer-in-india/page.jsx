@@ -746,8 +746,9 @@ const scrollCategories = (direction) => {
                                         <dt
                                             className="font-heading text-[15px] font-bold"
                                             style={{ color: C.navy }}
-                                        >
+                                        ><h3>
                                             {t}
+                                            </h3>
                                         </dt>
                                         <dd className="mt-1.5 text-[14px] leading-relaxed text-[#44586F]">
                                             {d}
