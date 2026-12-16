@@ -613,16 +613,17 @@ export default function Noida() {
             initial={shouldReduceMotion ? false : "hidden"}
             whileInView="show"
             viewport={{ once: true, amount: 0.08 }}
-            className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
+            className="flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-3"
           >
             {RACK_TYPES.map((item, index) => (
+              <div key={item.title} className="w-[85%] shrink-0 snap-start sm:w-auto sm:shrink">
               <RackCard
-                key={item.title}
                 item={item}
                 index={index}
                 shouldReduceMotion={shouldReduceMotion}
                 onRequestQuote={openQuotePopup}
               />
+              </div>
             ))}
           </motion.div>
 

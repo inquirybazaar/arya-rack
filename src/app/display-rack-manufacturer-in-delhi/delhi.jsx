@@ -808,7 +808,7 @@ export default function Delhi() {
                         description="Before ordering display racks, analyse your store requirements to determine which options may work best for your business."
                     />
 
-                    <div className="relative mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <div className="relative mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-3">
                         {CHECKLIST.map(({ icon: Icon, title, text }, index) => (
                             <motion.div
                                 key={title}
@@ -816,7 +816,7 @@ export default function Delhi() {
                                 whileInView={shouldReduceMotion ? {} : { opacity: 1, y: 0 }}
                                 viewport={{ once: true, amount: 0.15 }}
                                 transition={{ duration: 0.45, delay: index * 0.06 }}
-                                className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_5px_25px_rgba(16,36,63,0.035)] transition-all duration-300 hover:-translate-y-1 hover:border-[#12469C]/30 hover:shadow-[0_16px_35px_rgba(16,36,63,0.09)] sm:p-6"
+                                className="group relative flex h-full w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_5px_25px_rgba(16,36,63,0.035)] transition-all duration-300 hover:-translate-y-1 hover:border-[#12469C]/30 hover:shadow-[0_16px_35px_rgba(16,36,63,0.09)] sm:w-auto sm:shrink sm:p-6"
                             >
                                 {/* Top Accent */}
                                 <div className="absolute left-0 top-0 h-1 w-0 bg-[#F7931E] transition-all duration-300 group-hover:w-full" />
