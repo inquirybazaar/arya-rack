@@ -5,7 +5,7 @@ export const metadata = {
   keywords: ["Display Rack Manufacturer in India"],
   alternates: {
     canonical:
-      "https://displayrackmanufacturer.co.in/display-rack-manufacturer-in-india/",
+      "https://displayrackmanufacturer.co.in/display-rack-manufacturer-in-india",
   },
 };
 

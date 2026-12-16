@@ -56,136 +56,136 @@ const C = {
 
 
 const CATEGORY_CONTENT = [
-  {
-    title: "Supermarket Display Racks",
-    image: "/supermarket.webp",
-    imageAlt: "Supermarket display racks for organizing groceries, food products and daily essentials in retail stores.",
-    description: [
-      "Well-organised supermarkets make shopping easier for customers while helping store owners manage their merchandise efficiently.",
-    ],
-    href: "/supermarket-grocery-display-racks",
-    buttonText: "Explore Supermarket Display Racks"
-  },
-  {
-    title: "Gondola Display Racks",
-    image: "product/Grey-Green-Gondola-Display-Rack.webp",
-    imageAlt: "Gondola display racks for organised product presentation in supermarket and grocery store aisles.",
-    description: [
-      "Gondola display racks are widely used in supermarkets, grocery stores and departmental stores to organise products across shopping aisles.",
-    ],
-    href: "/corner-gondola-display-rack",
-    buttonText: "Explore Gondola Racks"
-  },
-  {
-    title: "Grocery Store Display Racks",
-    image: "/product/Fruit-Vegetable-Display-Rack.webp",
-    imageAlt: "Grocery store display racks for arranging packaged food, household products and daily essentials.",
-    description: [
-      "Grocery stores require organised shelving to display different food and non-food products in an accessible manner.",
-    ],
-    href: "/supermarket-grocery-display-racks",
-    buttonText: "Explore Grocery Store Racks"
-  },
-  {
-    title: "Fruit and Vegetable Display Racks",
-    image: "/supermarket.webp",
-    imageAlt: "Fruit and vegetable display racks for organised fresh produce presentation in supermarkets and retail stores.",
-    description: [
-      "Fresh produce should be displayed in a way that allows customers to view and select fruits and vegetables conveniently.",
-    ],
-    href: "/fruit-vegetable-display-racks",
-    buttonText: "Explore Fruit and Vegetable Racks"
-  },
-  {
-    title: "Garment and Clothing Display Racks",
-    image: "/clothes.webp",
-    imageAlt: "Garment and clothing display racks for organising shirts, trousers, dresses and other apparel in showrooms.",
-    description: [
-      "An organised clothing showroom makes it easier for customers to browse different garments and collections.",
-    ],
-    href: "/garment-clothing-display-racks",
-    buttonText: "Explore Garment Display Racks"
-  },
-  {
-    title: "Footwear Display Racks",
-    image: "/shoe rack.webp",
-    imageAlt: "Footwear display racks for organising shoes, sandals and slippers in retail shoe stores.",
-    description: [
-      "Footwear stores need practical display arrangements to showcase different shoe styles, sizes and collections.",
-    ],
-    href: "/footwear-shoe-display-racks",
-    buttonText: "Explore Footwear Racks"
-  },
-  {
-    title: "Pharmacy and Medical Store Racks",
-    image: "/medical.webp",
-    imageAlt: "Pharmacy display racks and medical store shelving for organising healthcare and personal care products.",
-    description: [
-      "Pharmacies handle multiple product categories, including medicines, healthcare essentials and personal care products.",
-    ],
-    href: "/pharmacy-medical-store-racks",
-    buttonText: "Explore Pharmacy Display Racks"
-  },
-  {
-    title: "Mobile and Electronics Display Racks",
-    image: "/electronics.webp",
-    imageAlt: "Mobile and electronics display racks for showcasing smartphones, electronic devices and accessories.",
-    description: [
-      "Mobile shops and electronics showrooms require organised display arrangements for smartphones, accessories and electronic products.",
-    ],
-    href: "/mobile-electronics-display-racks",
-    buttonText: "Explore Mobile and Electronics Racks"
-  },
-  {
-    title: "Cosmetics and Beauty Display Racks",
-    image: "/Cosmetic-Display-Racks.webp",
-    imageAlt: "Cosmetic display racks for organising makeup, skincare and beauty products in retail stores.",
-    description: [
-      "Cosmetics and beauty stores stock a wide variety of products, including skincare, makeup and personal care essentials.",
-    ],
-    href: "/cosmetic-beauty-accessories-display-racks",
-    buttonText: "Explore Cosmetics Display Racks"
-  },
-  {
-    title: "Books and Stationery Display Racks",
-    image: "/Books-Stationery-Display.jpg",
-    imageAlt: "Books and stationery display racks for organising books, notebooks and school supplies in retail stores.",
-    description: [
-      "Bookshops and stationery stores need organised shelving to display books, notebooks, educational materials and everyday stationery products.",
-    ],
-    href: "/stationery-book-toy-display-racks",
-    buttonText: "Explore Books and Stationery Racks"
-  },
-  {
-    title: "Bakery and Confectionery Display Racks",
-    image: "/Bakery-Display-Racks.jpg",
-    imageAlt: "Bakery display racks for presenting packaged bakery products, bread, pastries and confectionery.",
-    description: [
-      "A well-planned bakery display makes products easier for customers to view and select.",
-    ],
-    href: "/bakery-snacks-confectionery-display-racks",
-    buttonText: "Explore Bakery Display Racks"
-  },
-  {
-    title: "Home and Kitchen Display Racks",
-    image: "/Home-Kitchen-Display-Racks.jpg",
-    imageAlt: "Home and kitchen display racks for organising household products and kitchen accessories.",
-    description: [
-      "Home and kitchen retail stores require practical shelving arrangements for displaying household products, kitchen accessories and everyday essentials.",
-    ],
-    href: "/products",
-    buttonText: "Explore Home and Kitchen Racks"
-  },
-  {
-    title: "Display Racks for Other Retail Businesses",
-    image: "/Books-Stationery-Display.jpg",
-    imageAlt: "Retail display shelving for organising books, stationery, hardware and other merchandise.",
-    description: [
-      "Different retail businesses have different shelving and product presentation requirements.",
-    ],
-    href: "/",
-    buttonText: "Explore Retail Display Solutions"
-  }
+    {
+        title: "Supermarket Display Racks",
+        image: "/supermarket.webp",
+        imageAlt: "Supermarket display racks for organizing groceries, food products and daily essentials in retail stores.",
+        description: [
+            "Well-organised supermarkets make shopping easier for customers while helping store owners manage their merchandise efficiently.",
+        ],
+        href: "/supermarket-grocery-display-racks",
+        buttonText: "Explore Supermarket Display Racks"
+    },
+    {
+        title: "Gondola Display Racks",
+        image: "product/Grey-Green-Gondola-Display-Rack.webp",
+        imageAlt: "Gondola display racks for organised product presentation in supermarket and grocery store aisles.",
+        description: [
+            "Gondola display racks are widely used in supermarkets, grocery stores and departmental stores to organise products across shopping aisles.",
+        ],
+        href: "/corner-gondola-display-rack",
+        buttonText: "Explore Gondola Racks"
+    },
+    {
+        title: "Grocery Store Display Racks",
+        image: "/product/Fruit-Vegetable-Display-Rack.webp",
+        imageAlt: "Grocery store display racks for arranging packaged food, household products and daily essentials.",
+        description: [
+            "Grocery stores require organised shelving to display different food and non-food products in an accessible manner.",
+        ],
+        href: "/supermarket-grocery-display-racks",
+        buttonText: "Explore Grocery Store Racks"
+    },
+    {
+        title: "Fruit and Vegetable Display Racks",
+        image: "/supermarket.webp",
+        imageAlt: "Fruit and vegetable display racks for organised fresh produce presentation in supermarkets and retail stores.",
+        description: [
+            "Fresh produce should be displayed in a way that allows customers to view and select fruits and vegetables conveniently.",
+        ],
+        href: "/fruit-vegetable-display-racks",
+        buttonText: "Explore Fruit and Vegetable Racks"
+    },
+    {
+        title: "Garment and Clothing Display Racks",
+        image: "/clothes.webp",
+        imageAlt: "Garment and clothing display racks for organising shirts, trousers, dresses and other apparel in showrooms.",
+        description: [
+            "An organised clothing showroom makes it easier for customers to browse different garments and collections.",
+        ],
+        href: "/garment-clothing-display-racks",
+        buttonText: "Explore Garment Display Racks"
+    },
+    {
+        title: "Footwear Display Racks",
+        image: "/shoe rack.webp",
+        imageAlt: "Footwear display racks for organising shoes, sandals and slippers in retail shoe stores.",
+        description: [
+            "Footwear stores need practical display arrangements to showcase different shoe styles, sizes and collections.",
+        ],
+        href: "/footwear-shoe-display-racks",
+        buttonText: "Explore Footwear Racks"
+    },
+    {
+        title: "Pharmacy and Medical Store Racks",
+        image: "/medical.webp",
+        imageAlt: "Pharmacy display racks and medical store shelving for organising healthcare and personal care products.",
+        description: [
+            "Pharmacies handle multiple product categories, including medicines, healthcare essentials and personal care products.",
+        ],
+        href: "/pharmacy-medical-store-racks",
+        buttonText: "Explore Pharmacy Display Racks"
+    },
+    {
+        title: "Mobile and Electronics Display Racks",
+        image: "/electronics.webp",
+        imageAlt: "Mobile and electronics display racks for showcasing smartphones, electronic devices and accessories.",
+        description: [
+            "Mobile shops and electronics showrooms require organised display arrangements for smartphones, accessories and electronic products.",
+        ],
+        href: "/mobile-electronics-display-racks",
+        buttonText: "Explore Mobile and Electronics Racks"
+    },
+    {
+        title: "Cosmetics and Beauty Display Racks",
+        image: "/Cosmetic-Display-Racks.webp",
+        imageAlt: "Cosmetic display racks for organising makeup, skincare and beauty products in retail stores.",
+        description: [
+            "Cosmetics and beauty stores stock a wide variety of products, including skincare, makeup and personal care essentials.",
+        ],
+        href: "/cosmetic-beauty-accessories-display-racks",
+        buttonText: "Explore Cosmetics Display Racks"
+    },
+    {
+        title: "Books and Stationery Display Racks",
+        image: "/Books-Stationery-Display.jpg",
+        imageAlt: "Books and stationery display racks for organising books, notebooks and school supplies in retail stores.",
+        description: [
+            "Bookshops and stationery stores need organised shelving to display books, notebooks, educational materials and everyday stationery products.",
+        ],
+        href: "/stationery-book-toy-display-racks",
+        buttonText: "Explore Books and Stationery Racks"
+    },
+    {
+        title: "Bakery and Confectionery Display Racks",
+        image: "/Bakery-Display-Racks.jpg",
+        imageAlt: "Bakery display racks for presenting packaged bakery products, bread, pastries and confectionery.",
+        description: [
+            "A well-planned bakery display makes products easier for customers to view and select.",
+        ],
+        href: "/bakery-snacks-confectionery-display-racks",
+        buttonText: "Explore Bakery Display Racks"
+    },
+    {
+        title: "Home and Kitchen Display Racks",
+        image: "/Home-Kitchen-Display-Racks.jpg",
+        imageAlt: "Home and kitchen display racks for organising household products and kitchen accessories.",
+        description: [
+            "Home and kitchen retail stores require practical shelving arrangements for displaying household products, kitchen accessories and everyday essentials.",
+        ],
+        href: "/products",
+        buttonText: "Explore Home and Kitchen Racks"
+    },
+    {
+        title: "Display Racks for Other Retail Businesses",
+        image: "/Books-Stationery-Display.jpg",
+        imageAlt: "Retail display shelving for organising books, stationery, hardware and other merchandise.",
+        description: [
+            "Different retail businesses have different shelving and product presentation requirements.",
+        ],
+        href: "/",
+        buttonText: "Explore Retail Display Solutions"
+    }
 ];
 
 
@@ -366,20 +366,20 @@ function FaqItem({ q, a, open, onToggle, id }) {
 /* -------------------------------- page --------------------------------- */
 
 export default function Page() {
-      const reduce = useReducedMotion();
+    const reduce = useReducedMotion();
 
     const sliderRef = useRef(null);
 
-const scrollCategories = (direction) => {
-  if (!sliderRef.current) return;
+    const scrollCategories = (direction) => {
+        if (!sliderRef.current) return;
 
-  const amount = sliderRef.current.clientWidth * 0.8;
+        const amount = sliderRef.current.clientWidth * 0.8;
 
-  sliderRef.current.scrollBy({
-    left: direction === "next" ? amount : -amount,
-    behavior: "smooth",
-  });
-};
+        sliderRef.current.scrollBy({
+            left: direction === "next" ? amount : -amount,
+            behavior: "smooth",
+        });
+    };
     const [openFaq, setOpenFaq] = useState(0);
     const [inquiryOpen, setInquiryOpen] = useState(false);
     const openInquiry = () => setInquiryOpen(true);
@@ -483,66 +483,66 @@ const scrollCategories = (direction) => {
                                 <ArrowRight size={17} />
                             </PrimaryButton>
 
-                          
+
                         </motion.div>
                     </motion.div>
 
-               {/* RIGHT ENQUIRY FORM */}
-                   <motion.aside
-                       className="relative"
-                       variants={{
-                           hidden: { opacity: 0, y: 45 },
-                           show: {
-                               opacity: 1,
-                               y: 0,
-                               transition: {
-                                   duration: 0.8,
-                                   delay: 0.15,
-                                   ease: [0.22, 1, 0.36, 1],
-                               },
-                           },
-                       }}
-                   >
-                       <div className="relative overflow-hidden rounded-2xl border border-[#12469C]/10 bg-white p-5 shadow-[0_25px_65px_-25px_rgba(18,52,122,0.25)] sm:rounded-3xl sm:p-7 lg:p-8">
-           
-                           {/* FORM TOP ACCENT */}
-                           <div
-                               className="absolute left-0 top-0 h-1.5 w-full"
-                               style={{ background: C.orange }}
-                           />
-           
-                           {/* FORM HEADING */}
-                           <div className="mb-6">
-                               <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F7931E]">
-                                   Let's Discuss Your Project
-                               </span>
-           
-                               <h2
-                                   className="font-heading mt-3 !text-2xl font-extrabold leading-tight sm:text-3xl"
-                                   style={{ color: C.navy }}
-                               >
-                                   Get a Quick{" "}
-                                   <span style={{ color: C.orange }}>
-                                       Quotation
-                                   </span>
-                               </h2>
-           
-                               <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
-                                   Tell us about your store and display rack
-                                   requirements. Our team will help you find
-                                   the right solution.
-                               </p>
-                               </div>
-           
-                              {/* ENQUIRY FORM */}
-                               <ContactInquiryForm
-                               idPrefix="delhi-manufacturer"
-                               place="Delhi"
-                               variant="embedded"
-                               showHeader={false}
-                               />
-                               </div>
-                                </motion.aside>
+                    {/* RIGHT ENQUIRY FORM */}
+                    <motion.aside
+                        className="relative"
+                        variants={{
+                            hidden: { opacity: 0, y: 45 },
+                            show: {
+                                opacity: 1,
+                                y: 0,
+                                transition: {
+                                    duration: 0.8,
+                                    delay: 0.15,
+                                    ease: [0.22, 1, 0.36, 1],
+                                },
+                            },
+                        }}
+                    >
+                        <div className="relative overflow-hidden rounded-2xl border border-[#12469C]/10 bg-white p-5 shadow-[0_25px_65px_-25px_rgba(18,52,122,0.25)] sm:rounded-3xl sm:p-7 lg:p-8">
+
+                            {/* FORM TOP ACCENT */}
+                            <div
+                                className="absolute left-0 top-0 h-1.5 w-full"
+                                style={{ background: C.orange }}
+                            />
+
+                            {/* FORM HEADING */}
+                            <div className="mb-6">
+                                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F7931E]">
+                                    Let's Discuss Your Project
+                                </span>
+
+                                <h2
+                                    className="font-heading mt-3 !text-2xl font-extrabold leading-tight sm:text-3xl"
+                                    style={{ color: C.navy }}
+                                >
+                                    Get a Quick{" "}
+                                    <span style={{ color: C.orange }}>
+                                        Quotation
+                                    </span>
+                                </h2>
+
+                                <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                                    Tell us about your store and display rack
+                                    requirements. Our team will help you find
+                                    the right solution.
+                                </p>
+                            </div>
+
+                            {/* ENQUIRY FORM */}
+                            <ContactInquiryForm
+                                idPrefix="delhi-manufacturer"
+                                place="Delhi"
+                                variant="embedded"
+                                showHeader={false}
+                            />
+                        </div>
+                    </motion.aside>
 
                 </Container>
 
@@ -555,157 +555,157 @@ const scrollCategories = (direction) => {
 
 
             {/* --------------------------- CATEGORIES --------------------------- */}
-         <section className="relative isolate overflow-hidden bg-[#F7F9FC] py-14 sm:py-16 lg:py-20">
-
-   
-    <div className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full border border-[#EAF0F7]" />
-    <div className="pointer-events-none absolute -right-16 top-28 h-56 w-56 rounded-full border border-[#EAF0F7]" />
-
-    <div className="relative z-10 mx-auto w-full max-w-[1500px] px-3 sm:px-7 lg:px-10">
-
-     
-      <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 md:flex-row md:items-end">
-
-        <div>
-          <div className="mb-3 flex items-center gap-3">
-            <span className="h-[3px] w-10 bg-[#F67516]" />
-
-            <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F67516] sm:text-sm">
-              Explore Our Collection
-            </span>
-          </div>
-
-          <motion.h2
-            initial={reduce ? false : { opacity: 0, y: 15 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5 }}
-            className="text-[clamp(30px,4vw,58px)] font-extrabold leading-tight tracking-tight text-[#193653]"
-          >
-            Our Product{" "}
-            <span className="text-[#2252A3]">Categories.</span>
-          </motion.h2>
-
-          <p className="mt-3 max-w-2xl text-sm font-medium leading-relaxed text-[#5B6B84] sm:text-base">
-            Explore our complete range of supermarket display racks and
-            retail fixtures designed for modern retail spaces.
-          </p>
-        </div>
-
-     
-        <a
-          href="/products"
-          className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full border border-[#DCE5F1] bg-white py-2 pl-5 pr-2 text-sm font-bold text-[#193653] shadow-sm transition-all duration-300 hover:border-[#F67516] hover:text-[#F67516]"
-        >
-          View All Products
-
-          <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F67516] text-white transition-transform duration-300 group-hover:translate-x-1">
-            <ArrowRight size={19} />
-          </span>
-        </a>
-
-      </div>
+            <section className="relative isolate overflow-hidden bg-[#F7F9FC] py-14 sm:py-16 lg:py-20">
 
 
-      <div className="mb-5 flex items-center justify-between">
+                <div className="pointer-events-none absolute -right-28 top-16 h-80 w-80 rounded-full border border-[#EAF0F7]" />
+                <div className="pointer-events-none absolute -right-16 top-28 h-56 w-56 rounded-full border border-[#EAF0F7]" />
 
-        <p className="text-xs font-semibold text-[#718096] sm:text-sm">
-          Explore {CATEGORY_CONTENT.length} Product Categories
-        </p>
-
-    
-        <div className="flex items-center gap-2">
-
-          <button
-            type="button"
-            onClick={() => scrollCategories("prev")}
-            aria-label="Previous categories"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
-          >
-            <ChevronLeft size={20} />
-          </button>
-
-          <button
-            type="button"
-            onClick={() => scrollCategories("next")}
-            aria-label="Next categories"
-            className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
-          >
-            <ChevronRight size={20} />
-          </button>
-
-        </div>
-      </div>
-
-      
-      <div
-        ref={sliderRef}
-        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-5 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-      >
-
-        {CATEGORY_CONTENT.map((item, index) => (
-
-          <motion.article
-            key={item.href + index}
-            initial={reduce ? false : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.1 }}
-            transition={{ duration: 0.4, delay: reduce ? 0 : index * 0.04 }}
-            className="category-slide group flex w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E5EBF3] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#D4DFED] hover:shadow-xl sm:w-[calc((100%-2.5rem)/3)] xl:w-[calc((100%-3.75rem)/4)]"
-          >
+                <div className="relative z-10 mx-auto w-full max-w-[1500px] px-3 sm:px-7 lg:px-10">
 
 
-            <a
-              href={item.href}
-              className="relative block aspect-[4/3] overflow-hidden bg-[#F1F5F9]"
-            >
-              <img
-                src={item.image}
-                alt={item.imageAlt}
-                loading="lazy"
-                className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-              />
+                    <div className="mb-8 flex flex-col justify-between gap-5 sm:mb-10 md:flex-row md:items-end">
 
-              <div className="absolute inset-0 bg-gradient-to-t from-[#10243F]/30 to-transparent opacity-60" />
-            </a>
+                        <div>
+                            <div className="mb-3 flex items-center gap-3">
+                                <span className="h-[3px] w-10 bg-[#F67516]" />
+
+                                <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F67516] sm:text-sm">
+                                    Explore Our Collection
+                                </span>
+                            </div>
+
+                            <motion.h2
+                                initial={reduce ? false : { opacity: 0, y: 15 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true }}
+                                transition={{ duration: 0.5 }}
+                                className="text-[clamp(30px,4vw,58px)] font-extrabold leading-tight tracking-tight text-[#193653]"
+                            >
+                                Our Product{" "}
+                                <span className="text-[#2252A3]">Categories.</span>
+                            </motion.h2>
+
+                            <p className="mt-3 max-w-2xl text-sm font-medium leading-relaxed text-[#5B6B84] sm:text-base">
+                                Explore our complete range of supermarket display racks and
+                                retail fixtures designed for modern retail spaces.
+                            </p>
+                        </div>
 
 
-            <div className="flex flex-1 flex-col p-4 sm:p-5">
+                        <a
+                            href="/products"
+                            className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full border border-[#DCE5F1] bg-white py-2 pl-5 pr-2 text-sm font-bold text-[#193653] shadow-sm transition-all duration-300 hover:border-[#F67516] hover:text-[#F67516]"
+                        >
+                            View All Products
 
-              <h3 className="mb-3 text-lg font-extrabold leading-snug text-[#193653] transition-colors group-hover:text-[#2252A3] sm:text-xl">
-                {item.title}
-              </h3>
+                            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[#F67516] text-white transition-transform duration-300 group-hover:translate-x-1">
+                                <ArrowRight size={19} />
+                            </span>
+                        </a>
 
-              <div className="flex flex-1 flex-col gap-3 text-sm leading-relaxed text-[#64748B]">
+                    </div>
 
-                {item.description.map((paragraph, pIndex) => (
-                  <p key={pIndex}>
-                    {paragraph}
-                  </p>
-                ))}
 
-              </div>
+                    <div className="mb-5 flex items-center justify-between">
 
-       
-              <a
-                href={item.href}
-                className="mt-5 inline-flex w-fit items-center gap-2 border-b-2 border-[#F67516] pb-1 text-sm font-bold text-[#193653] transition-all hover:gap-3 hover:text-[#F67516]"
-              >
-                {item.buttonText}
+                        <p className="text-xs font-semibold text-[#718096] sm:text-sm">
+                            Explore {CATEGORY_CONTENT.length} Product Categories
+                        </p>
 
-                <ArrowRight size={17} />
-              </a>
 
-            </div>
+                        <div className="flex items-center gap-2">
 
-          </motion.article>
+                            <button
+                                type="button"
+                                onClick={() => scrollCategories("prev")}
+                                aria-label="Previous categories"
+                                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
+                            >
+                                <ChevronLeft size={20} />
+                            </button>
 
-        ))}
+                            <button
+                                type="button"
+                                onClick={() => scrollCategories("next")}
+                                aria-label="Next categories"
+                                className="flex h-10 w-10 items-center justify-center rounded-full border border-[#DCE5F1] bg-white text-[#193653] shadow-sm transition-all hover:border-[#F67516] hover:bg-[#F67516] hover:text-white"
+                            >
+                                <ChevronRight size={20} />
+                            </button>
 
-      </div>
+                        </div>
+                    </div>
 
-    </div>
-  </section> 
+
+                    <div
+                        ref={sliderRef}
+                        className="flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-smooth pb-5 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+                    >
+
+                        {CATEGORY_CONTENT.map((item, index) => (
+
+                            <motion.article
+                                key={item.href + index}
+                                initial={reduce ? false : { opacity: 0, y: 20 }}
+                                whileInView={{ opacity: 1, y: 0 }}
+                                viewport={{ once: true, amount: 0.1 }}
+                                transition={{ duration: 0.4, delay: reduce ? 0 : index * 0.04 }}
+                                className="category-slide group flex w-[85%] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-[#E5EBF3] bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#D4DFED] hover:shadow-xl sm:w-[calc((100%-2.5rem)/3)] xl:w-[calc((100%-3.75rem)/4)]"
+                            >
+
+
+                                <a
+                                    href={item.href}
+                                    className="relative block aspect-[4/3] overflow-hidden bg-[#F1F5F9]"
+                                >
+                                    <img
+                                        src={item.image}
+                                        alt={item.imageAlt}
+                                        loading="lazy"
+                                        className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                                    />
+
+                                    <div className="absolute inset-0 bg-gradient-to-t from-[#10243F]/30 to-transparent opacity-60" />
+                                </a>
+
+
+                                <div className="flex flex-1 flex-col p-4 sm:p-5">
+
+                                    <h3 className="mb-3 text-lg font-extrabold leading-snug text-[#193653] transition-colors group-hover:text-[#2252A3] sm:text-xl">
+                                        {item.title}
+                                    </h3>
+
+                                    <div className="flex flex-1 flex-col gap-3 text-sm leading-relaxed text-[#64748B]">
+
+                                        {item.description.map((paragraph, pIndex) => (
+                                            <p key={pIndex}>
+                                                {paragraph}
+                                            </p>
+                                        ))}
+
+                                    </div>
+
+
+                                    <a
+                                        href={item.href}
+                                        className="mt-5 inline-flex w-fit items-center gap-2 border-b-2 border-[#F67516] pb-1 text-sm font-bold text-[#193653] transition-all hover:gap-3 hover:text-[#F67516]"
+                                    >
+                                        {item.buttonText}
+
+                                        <ArrowRight size={17} />
+                                    </a>
+
+                                </div>
+
+                            </motion.article>
+
+                        ))}
+
+                    </div>
+
+                </div>
+            </section>
 
 
             {/* ------------------------ CUSTOM SOLUTIONS ------------------------ */}
@@ -747,7 +747,7 @@ const scrollCategories = (direction) => {
                                             className="font-heading text-[15px] font-bold"
                                             style={{ color: C.navy }}
                                         ><h3>
-                                            {t}
+                                                {t}
                                             </h3>
                                         </dt>
                                         <dd className="mt-1.5 text-[14px] leading-relaxed text-[#44586F]">
@@ -764,116 +764,116 @@ const scrollCategories = (direction) => {
             {/* ---------------------------- INDUSTRIES --------------------------- */}
             <Industries />
 
-                        {/* ----------------------------- LOCATIONS --------------------------- */}
+            {/* ----------------------------- LOCATIONS --------------------------- */}
 
-            
-<section
-    
-    className="relative overflow-hidden py-17 sm:py-15 bg-[#0B2960] !text-white"
->
-    {/* Background Decorations */}
-    <div className="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-[#12469C]/5 blur-3xl" />
-    <div className="pointer-events-none absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-[#f7931e]/10 blur-3xl" />
 
-    <Container>
-        <div className="relative">
-          
+            <section
 
-            {/* Location Heading */}
-            <div className=" mb-6 flex flex-wrap items-center justify-between gap-4">
-                <div>
-                    <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#F7931E]">
-                        Explore by location
-                    </span>
+                className="relative overflow-hidden py-17 sm:py-15 bg-[#0B2960] !text-white"
+            >
+                {/* Background Decorations */}
+                <div className="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-[#12469C]/5 blur-3xl" />
+                <div className="pointer-events-none absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-[#f7931e]/10 blur-3xl" />
 
-                    <h3
-                        className="font-heading mt-2 text-[30px] font-extrabold sm:text-2xl !text-white"
-                       
-                    >
-                        Display Rack Locations in 
-                    </h3>
-                </div>
+                <Container>
+                    <div className="relative">
 
-                <div className="flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2">
-                    <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
-                    <span className="text-xs font-semibold text-[#44586F] sm:text-sm">
-                        Serving Across Delhi
-                    </span>
-                </div>
-            </div>
 
-            {/* Delhi Location Cards */}
-            <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-                {locations.map(([city, d, href], i) => (
-                    <a
-                        key={city}
-                        href={href}
-                        className="group relative flex min-h-full flex-col overflow-hidden rounded-2xl border bg-white p-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_-20px_rgba(18,70,156,0.25)] sm:rounded-3xl sm:p-6"
-                        style={{ borderColor: C.line }}
-                    >
-                        {/* Top Accent */}
-                        <div
-                            className="absolute left-0 top-0 h-1 w-0 transition-all duration-500 group-hover:w-full"
-                            style={{ background: C.orange }}
-                        />
+                        {/* Location Heading */}
+                        <div className=" mb-6 flex flex-wrap items-center justify-between gap-4">
+                            <div>
+                                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#F7931E]">
+                                    Explore by location
+                                </span>
 
-                        {/* Number + Icon */}
-                        <div className="flex items-center justify-between">
-                            <span className="font-heading text-xs font-extrabold tracking-widest text-[#12469C]/30">
-                                {String(i + 1).padStart(2, "0")}
-                            </span>
+                                <h3
+                                    className="font-heading mt-2 text-[30px] font-extrabold sm:text-2xl !text-white"
 
-                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF3E5] transition-all duration-300 group-hover:rotate-6 group-hover:bg-[#f7931e] sm:h-12 sm:w-12">
-                                <MapPin
-                                    size={21}
-                                    className="text-[#F7931E] transition-colors group-hover:text-white"
-                                />
+                                >
+                                    Display Rack Locations in
+                                </h3>
+                            </div>
+
+                            <div className="flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2">
+                                <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
+                                <span className="text-xs font-semibold text-[#44586F] sm:text-sm">
+                                    Serving Across Delhi
+                                </span>
                             </div>
                         </div>
 
-                        {/* Location Name */}
-                        <h3
-                            className="font-heading mt-5 text-[14px] font-extrabold leading-snug transition-colors group-hover:text-[#F7931E] sm:mt-7 sm:text-[17px]"
-                            style={{ color: C.navy }}
-                        >
-                            Display Rack Manufacturer in {city}
-                        </h3>
+                        {/* Delhi Location Cards */}
+                        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+                            {locations.map(([city, d, href], i) => (
+                                <a
+                                    key={city}
+                                    href={href}
+                                    className="group relative flex min-h-full flex-col overflow-hidden rounded-2xl border bg-white p-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_-20px_rgba(18,70,156,0.25)] sm:rounded-3xl sm:p-6"
+                                    style={{ borderColor: C.line }}
+                                >
+                                    {/* Top Accent */}
+                                    <div
+                                        className="absolute left-0 top-0 h-1 w-0 transition-all duration-500 group-hover:w-full"
+                                        style={{ background: C.orange }}
+                                    />
 
-                        {/* Description */}
-                        <p className="mt-3 text-[12px] leading-relaxed text-[#44586F] sm:text-[14px]">
-                            {d}
-                        </p>
+                                    {/* Number + Icon */}
+                                    <div className="flex items-center justify-between">
+                                        <span className="font-heading text-xs font-extrabold tracking-widest text-[#12469C]/30">
+                                            {String(i + 1).padStart(2, "0")}
+                                        </span>
 
-                        {/* Bottom Link */}
-                        <div
-                            className="mt-auto mt-5 flex items-center justify-between border-t pt-4"
-                            style={{ borderColor: C.line }}
-                        >
-                            <span className="text-[11px] font-bold text-[#12469C] sm:text-sm">
-                                Explore Location
-                            </span>
+                                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF3E5] transition-all duration-300 group-hover:rotate-6 group-hover:bg-[#f7931e] sm:h-12 sm:w-12">
+                                            <MapPin
+                                                size={21}
+                                                className="text-[#F7931E] transition-colors group-hover:text-white"
+                                            />
+                                        </div>
+                                    </div>
 
-                            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#12469C]/5 transition-all duration-300 group-hover:translate-x-1 group-hover:bg-[#f7931e]">
-                                <ArrowRight
-                                    size={16}
-                                    className="text-[#12469C] transition-colors group-hover:text-white"
-                                />
-                            </span>
+                                    {/* Location Name */}
+                                    <h3
+                                        className="font-heading mt-5 text-[14px] font-extrabold leading-snug transition-colors group-hover:text-[#F7931E] sm:mt-7 sm:text-[17px]"
+                                        style={{ color: C.navy }}
+                                    >
+                                        Display Rack Manufacturer in {city}
+                                    </h3>
+
+                                    {/* Description */}
+                                    <p className="mt-3 text-[12px] leading-relaxed text-[#44586F] sm:text-[14px]">
+                                        {d}
+                                    </p>
+
+                                    {/* Bottom Link */}
+                                    <div
+                                        className="mt-auto mt-5 flex items-center justify-between border-t pt-4"
+                                        style={{ borderColor: C.line }}
+                                    >
+                                        <span className="text-[11px] font-bold text-[#12469C] sm:text-sm">
+                                            Explore Location
+                                        </span>
+
+                                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#12469C]/5 transition-all duration-300 group-hover:translate-x-1 group-hover:bg-[#f7931e]">
+                                            <ArrowRight
+                                                size={16}
+                                                className="text-[#12469C] transition-colors group-hover:text-white"
+                                            />
+                                        </span>
+                                    </div>
+                                </a>
+                            ))}
                         </div>
-                    </a>
-                ))}
-            </div>
 
-            
-        </div>
-    </Container>
-</section>
+
+                    </div>
+                </Container>
+            </section>
 
             {/* ---------------------- CHOOSING A MANUFACTURER --------------------- */}
 
 
             <section
-        
+
                 className="relative overflow-hidden py-12 sm:py-14 bg-gray-200"
             >
                 {/* Background Decorations */}
@@ -1072,8 +1072,8 @@ py-14 sm:py-10">
                                     viewport={{ once: true, amount: 0.1 }}
                                     transition={{ duration: 0.35, delay: i * 0.06 }}
                                     className={`overflow-hidden rounded-xl border bg-white transition-all px-5 duration-300 ${openFaq === i
-                                            ? "border-[#12469C]/30 shadow-lg shadow-[#12469C]/5"
-                                            : "border-[#12469C]/10 shadow-sm hover:border-[#F7931E]/50"
+                                        ? "border-[#12469C]/30 shadow-lg shadow-[#12469C]/5"
+                                        : "border-[#12469C]/10 shadow-sm hover:border-[#F7931E]/50"
                                         }`}
                                 >
                                     <FaqItem
@@ -1139,7 +1139,7 @@ py-14 sm:py-10">
                             available options and the next steps for your enquiry.
                         </p>
 
-         
+
 
                         {/* CTA Buttons */}
                         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">

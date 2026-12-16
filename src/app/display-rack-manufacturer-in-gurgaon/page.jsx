@@ -18,7 +18,7 @@ export const metadata = {
   ],
   alternates: {
     canonical:
-      "https://displayrackmanufacturer.co.in/display-rack-manufacturer-in-gurgaon/",
+      "https://displayrackmanufacturer.co.in/display-rack-manufacturer-in-gurgaon",
   },
 };
 
