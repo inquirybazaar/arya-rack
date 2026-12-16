@@ -588,7 +588,8 @@ export default function Noida() {
               <ContactInquiryForm
                 idPrefix="noida-manufacturer"
                 place="Noida"
-                variant="inline"
+                variant="embedded"
+                showHeader={false}
               />
             </div>
           </motion.div>

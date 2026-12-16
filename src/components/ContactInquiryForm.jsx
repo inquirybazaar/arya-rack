@@ -28,6 +28,7 @@ export default function ContactInquiryForm({
   idPrefix = "inquiry",
   place = "N/A",
   variant = "inline",
+  showHeader = true,
   onSubmit,
   onSubmitted,
 }) {
@@ -78,7 +79,7 @@ export default function ContactInquiryForm({
           : undefined
       }
     >
-      {!isPopup && (
+      {!isPopup && showHeader && (
         <div className="mb-8 flex items-start justify-between gap-4">
           <div>
             <span className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#F26A12]">

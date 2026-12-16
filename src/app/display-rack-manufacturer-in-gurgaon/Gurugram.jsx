@@ -612,7 +612,8 @@ export default function Gurugram() {
               <ContactInquiryForm
                 idPrefix="gurgaon-manufacturer"
                 place="Gurgaon"
-                variant="inline"
+                variant="embedded"
+                showHeader={false}
               />
             </div>
           </motion.div>

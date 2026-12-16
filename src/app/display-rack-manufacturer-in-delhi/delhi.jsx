@@ -764,16 +764,17 @@ export default function Delhi() {
                         requirements. Our team will help you find
                         the right solution.
                     </p>
-                </div>
+                    </div>
 
-                {/* ENQUIRY FORM */}
-                <ContactInquiryForm
+                   {/* ENQUIRY FORM */}
+                    <ContactInquiryForm
                     idPrefix="delhi-manufacturer"
                     place="Delhi"
-                    variant="inline"
-                />
-            </div>
-        </motion.aside>
+                    variant="embedded"
+                    showHeader={false}
+                    />
+                    </div>
+                     </motion.aside>
 
     </Container>
 

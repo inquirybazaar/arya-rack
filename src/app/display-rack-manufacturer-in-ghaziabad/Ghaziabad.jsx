@@ -637,7 +637,8 @@ export default function Ghaziabad() {
               <ContactInquiryForm
                 idPrefix="ghaziabad-manufacturer"
                 place="Ghaziabad"
-                variant="inline"
+                variant="embedded"
+                showHeader={false}
               />
             </div>
           </motion.div>
