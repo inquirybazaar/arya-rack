@@ -1138,11 +1138,7 @@ py-14 sm:py-10">
                             available options and the next steps for your enquiry.
                         </p>
 
-                        <p className="mx-auto mt-3 max-w-7xl text-sm leading-7 !text-white sm:text-base sm:leading-8">
-                            Whether you need supermarket shelving, gondola racks, grocery
-                            displays or specialised retail racks, start with a clear
-                            understanding of what your store needs.
-                        </p>
+         
 
                         {/* CTA Buttons */}
                         <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row sm:flex-wrap">

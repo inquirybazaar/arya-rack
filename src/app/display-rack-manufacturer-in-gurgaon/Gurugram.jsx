@@ -415,8 +415,8 @@ function ContactButtons({ onRequestQuote, dark = false, quoteLabel = "Request a 
     "inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-bold transition duration-300";
 
   const outline = dark
-    ? "border border-white/25 text-white hover:bg-white/10"
-    : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white";
+    ? "border border-white/25 !text-white hover:bg-white/10"
+    : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:!text-white";
 
   return (
     <div className="flex flex-wrap gap-3">
@@ -1155,7 +1155,7 @@ export default function Gurugram() {
 
                 <Link
                   href="/contact-us"
-                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:text-white"
+                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:!text-white"
                 >
                   <Phone size={17} />
                   Contact Our Team
@@ -1165,7 +1165,7 @@ export default function Gurugram() {
                   href={`https://wa.me/${WHATSAPP}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:text-white"
+                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:!text-white"
                 >
                   <MessageCircle size={17} />
                   WhatsApp Enquiry

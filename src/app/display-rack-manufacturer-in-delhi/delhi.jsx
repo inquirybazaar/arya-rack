@@ -394,7 +394,7 @@ function ContactButtons({ dark = false, large = false, onRequestQuote }) {
                 href="/contact-us"
                 className={`${base} ${dark
                         ? "border border-white/25 text-white hover:bg-white/10 focus-visible:ring-white/30"
-                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white focus-visible:ring-blue-200"
+                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:!text-white focus-visible:ring-blue-200"
                     } ${large ? "px-6 py-4" : ""}`}
             >
                 Contact Us
@@ -404,7 +404,7 @@ function ContactButtons({ dark = false, large = false, onRequestQuote }) {
                 href={`tel:${PHONE}`}
                 className={`${base} ${dark
                         ? "border border-white/25 text-white hover:bg-white/10 focus-visible:ring-white/30"
-                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white focus-visible:ring-blue-200"
+                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:!text-white focus-visible:ring-blue-200"
                     } ${large ? "px-6 py-4" : ""}`}
             >
                 <Phone className="h-4 w-4" />
@@ -417,7 +417,7 @@ function ContactButtons({ dark = false, large = false, onRequestQuote }) {
                 rel="noopener noreferrer"
                 className={`${base} ${dark
                         ? "border border-white/25 text-white hover:bg-white/10 focus-visible:ring-white/30"
-                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white focus-visible:ring-blue-200"
+                        : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:!text-white focus-visible:ring-blue-200"
                     } ${large ? "px-6 py-4" : ""}`}
             >
                 <MessageCircle className="h-4 w-4" />

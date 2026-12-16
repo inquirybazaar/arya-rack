@@ -369,42 +369,7 @@ function ContactButtons({ onRequestQuote, dark = false }) {
         <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
       </button>
 
-      <Link
-        href="/contact-us"
-        className={`${base} ${
-          dark
-            ? "border border-white/25 text-white hover:bg-white/10"
-            : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white"
-        }`}
-      >
-        Contact Us
-      </Link>
-
-      <a
-        href={`tel:${PHONE}`}
-        className={`${base} ${
-          dark
-            ? "border border-white/25 text-white hover:bg-white/10"
-            : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white"
-        }`}
-      >
-        <Phone size={16} />
-        Call Us
-      </a>
-
-      <a
-        href={`https://wa.me/${WHATSAPP}`}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={`${base} ${
-          dark
-            ? "border border-white/25 text-white hover:bg-white/10"
-            : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white"
-        }`}
-      >
-        <MessageCircle size={16} />
-        WhatsApp
-      </a>
+  
     </div>
   );
 }
@@ -1055,7 +1020,7 @@ export default function Noida() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-3 rounded-xl 
-                border border-white/25 px-6 bg-white py-4 text-sm font-bold text-white transition hover:bg-white"
+                border border-white/25 px-6 bg-white py-4 text-sm font-bold text-[#0B2960] transition hover:bg-slate-100 hover:text-[#0B2960]"
               >
                 <MessageCircle size={18} />
                 WhatsApp Enquiry
@@ -1205,7 +1170,7 @@ export default function Noida() {
 
                 <a
                   href={`tel:${PHONE}`}
-                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:text-white"
+                  className="inline-flex items-center gap-3 rounded-xl border border-[#12469C]/20 px-7 py-4 text-sm font-bold text-[#12469C] transition hover:bg-[#12469C] hover:!text-white"
                 >
                   <Phone size={17} />
                   Call Our Team

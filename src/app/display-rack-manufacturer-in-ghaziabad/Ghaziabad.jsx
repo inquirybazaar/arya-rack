@@ -442,7 +442,7 @@ function ContactButtons({ onRequestQuote, dark = false }) {
 
   const outline = dark
     ? "border border-white/25 text-white hover:bg-white/10"
-    : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:text-white";
+    : "border border-[#0B2960]/20 text-[#0B2960] hover:bg-[#0B2960] hover:!text-white";
 
   return (
     <div className="flex flex-wrap gap-3">
