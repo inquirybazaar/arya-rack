@@ -44,6 +44,7 @@ import Link from "next/link";
 import Products from "@/components/Products";
 import Popup from "@/components/Popup";
 import Price from "@/components/Price";
+import ContactInquiryForm from "@/components/ContactInquiryForm";
 
 /* -------------------------------------------------------
    CONTACT DETAILS
@@ -593,6 +594,11 @@ export default function Delhi() {
         })),
     };
 
+    const C = {
+    navy: "#12469C",
+    orange: "#F7931E",
+};
+
     return (
         <main className="overflow-hidden bg-white text-slate-800 antialiased">
             <script
@@ -608,219 +614,176 @@ export default function Delhi() {
 
 
 
-            <section className="relative isolate overflow-hidden bg-[#F3F6FC]">
+<motion.section
+    className="relative isolate overflow-hidden"
+    style={{
+        backgroundImage: `
+            linear-gradient(
+                90deg,
+                rgba(243,246,252,0.94) 0%,
+                rgba(255,255,255,0.88) 50%,
+                rgba(238,243,250,0.90) 100%
+            ),
+            url('/green rack.webp')
+        `,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+    }}
+    initial="hidden"
+    whileInView="show"
+    viewport={{ once: true, amount: 0.12 }}
+>
+    {/* BACKGROUND DECORATIONS */}
+    <div className="pointer-events-none absolute -right-20 -top-32 h-[250px] w-[450px] rounded-full border border-[#12469C]/10" />
+    <div className="pointer-events-none absolute -right-10 -top-20 h-[250px] w-[350px] rounded-full border border-[#12469C]/10" />
+    <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-[#F7931E]/5 blur-3xl" />
 
-                {/* Background Decorations */}
-                <div className="pointer-events-none absolute -right-32 -top-32 h-96 w-96 rounded-full bg-[#12469C]/10 blur-3xl" />
-                <div className="pointer-events-none absolute -bottom-32 left-0 h-96 w-96 rounded-full bg-[#F7931E]/10 blur-3xl" />
+    <Container className="relative z-10 grid gap-12 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14 lg:py-24">
 
-                <div className="pointer-events-none absolute inset-0 opacity-[0.035]">
-                    <div className="h-full w-full bg-[linear-gradient(to_right,#12469C_1px,transparent_1px),linear-gradient(to_bottom,#12469C_1px,transparent_1px)] bg-[size:48px_48px]" />
+        {/* LEFT CONTENT */}
+        <motion.div
+            className="max-w-2xl"
+            variants={{
+                hidden: { opacity: 0, x: -40 },
+                show: {
+                    opacity: 1,
+                    x: 0,
+                    transition: {
+                        duration: 0.8,
+                        ease: [0.22, 1, 0.36, 1],
+                    },
+                },
+            }}
+        >
+            {/* LOCATION BADGE */}
+            <p className="inline-flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2 text-xs font-bold tracking-wide text-[#12469C] shadow-sm sm:text-sm">
+                <MapPin size={16} className="text-[#F7931E]" />
+                Arya Insulation Pvt. Ltd. | Delhi, India
+            </p>
+
+            {/* MAIN HEADING */}
+            <h1 className="font-heading mt-6 text-3xl font-extrabold leading-[1.12] text-[#12469C] sm:text-5xl lg:text-[56px]">
+                Display Rack Manufacturer &amp;{" "}
+                <span style={{ color: C.orange }}>
+                    Supplier in Delhi
+                </span>
+            </h1>
+
+            <span
+                className="mt-6 block h-1 w-20 rounded-full"
+                style={{ background: C.orange }}
+            />
+
+            {/* DESCRIPTION */}
+            <p className="mt-7 max-w-xl text-[15px] leading-relaxed text-[#44586F] sm:text-lg">
+                Looking for a reliable display rack manufacturer
+                in Delhi? Arya Insulation Pvt. Ltd. provides
+                high-quality display racks designed to organise,
+                showcase and maximise retail store spaces.
+            </p>
+
+            <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#44586F] sm:text-lg">
+                Our range includes supermarket racks, gondola
+                display racks, grocery and Kirana shop racks,
+                fruit and vegetable racks, clothing racks,
+                shoe racks, pharmacy racks, mobile and electronic
+                store racks, beauty display racks and bakery
+                display racks.
+            </p>
+
+            <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-[#44586F] sm:text-lg">
+                Whether you are setting up a new retail outlet
+                or upgrading an existing store, we offer display
+                rack solutions to suit your requirements.
+                Contact our team to discuss your project and
+                get a customised quotation.
+            </p>
+
+            {/* CTA BUTTONS */}
+            <motion.div
+                className="mt-8 flex flex-wrap gap-4"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: 0.2 }}
+            >
+                <PrimaryButton onClick={openQuotePopup}>
+                    Request a Quotation
+                    <ArrowRight size={17} />
+                </PrimaryButton>
+
+                <button onClick={openQuotePopup} className="bg-white text-black shadow-2xs rounded-2xl px-7 py-3 font-semibold">
+                    Talk to Our Team
+                </button>
+            </motion.div>
+        </motion.div>
+
+        {/* RIGHT ENQUIRY FORM */}
+        <motion.aside
+            className="relative"
+            variants={{
+                hidden: { opacity: 0, y: 45 },
+                show: {
+                    opacity: 1,
+                    y: 0,
+                    transition: {
+                        duration: 0.8,
+                        delay: 0.15,
+                        ease: [0.22, 1, 0.36, 1],
+                    },
+                },
+            }}
+        >
+            <div className="relative overflow-hidden rounded-2xl border border-[#12469C]/10 bg-white p-5 shadow-[0_25px_65px_-25px_rgba(18,52,122,0.25)] sm:rounded-3xl sm:p-7 lg:p-8">
+
+                {/* FORM TOP ACCENT */}
+                <div
+                    className="absolute left-0 top-0 h-1.5 w-full"
+                    style={{ background: C.orange }}
+                />
+
+                {/* FORM HEADING */}
+                <div className="mb-6">
+                    <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F7931E]">
+                        Let's Discuss Your Project
+                    </span>
+
+                    <h2
+                        className="font-heading mt-3 !text-2xl font-extrabold leading-tight sm:text-3xl"
+                        style={{ color: C.navy }}
+                    >
+                        Get a Quick{" "}
+                        <span style={{ color: C.orange }}>
+                            Quotation
+                        </span>
+                    </h2>
+
+                    <p className="mt-3 text-sm leading-relaxed text-[#64748B]">
+                        Tell us about your store and display rack
+                        requirements. Our team will help you find
+                        the right solution.
+                    </p>
                 </div>
 
-                <Container className="relative z-10 grid items-center gap-12 py-14 sm:py-20 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16 lg:py-24">
+                {/* ENQUIRY FORM */}
+                <ContactInquiryForm
+                    idPrefix="delhi-manufacturer"
+                    place="Delhi"
+                    variant="inline"
+                />
+            </div>
+        </motion.aside>
 
-                    {/* LEFT CONTENT */}
-                    <motion.div
-                        initial={shouldReduceMotion ? false : { opacity: 0, x: -35 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.7 }}
-                    >
+    </Container>
 
-                        <span className="inline-flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2 text-xs font-bold uppercase tracking-[0.15em] text-[#12469C] shadow-sm">
-                            <MapPin className="h-4 w-4 text-[#F7931E]" />
-                            Delhi, India
-                        </span>
+    {/* BOTTOM ORANGE ACCENT */}
+    <div
+        className="pointer-events-none absolute bottom-0 left-0 h-1.5 w-full"
+        style={{ background: C.orange }}
+    />
+</motion.section>
 
-                        <h1 className="mt-7 max-w-2xl text-4xl font-extrabold leading-[1.12] tracking-tight text-[#10243F] sm:text-5xl lg:text-[3.55rem]">
-                            Display Rack Manufacturer &amp;{" "}
-                            <span className="text-[#F7931E]">
-                                Supplier in Delhi
-                            </span>
-                        </h1>
-
-                        <div className="mt-6 h-1.5 w-20 rounded-full bg-[#F7931E]" />
-
-                        <p className="mt-7 max-w-2xl text-base leading-8 text-[#52647A] sm:text-lg">
-                            Looking for a display rack manufacturer in Delhi?{" "}
-                            <a
-                                href="https://displayrackmanufacturer.co.in/"
-                                className="font-bold text-[#12469C] hover:text-[#F7931E]"
-                            >
-                                Arya Insulation Pvt. Ltd.
-                            </a>{" "}
-                            is a display rack manufacturer and supplier providing
-                            display rack services for a variety of retail outlets.
-                        </p>
-
-                        <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#64748B] sm:text-base">
-                            Our range of display racks includes supermarket, gondola,
-                            grocery and Kirana shops, fruit and vegetable, clothing,
-                            shoe, pharmacy, mobile and electronic store, beauty and
-                            bakery display racks.
-                        </p>
-
-                        <p className="mt-4 max-w-2xl text-[15px] leading-8 text-[#64748B] sm:text-base">
-                            Contact us to discuss your display rack requirements and
-                            obtain a quotation.
-                        </p>
-
-                        {/* CTA BUTTONS */}
-                        <div className="mt-8">
-                            <ContactButtons
-                                dark
-                                large
-                                onRequestQuote={openQuotePopup}
-                            />
-                        </div>
-
-                      
-
-                    </motion.div>
-
-                    {/* RIGHT ENQUIRY FORM */}
-                    <motion.div
-                        initial={shouldReduceMotion ? false : { opacity: 0, y: 30 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.8, delay: 0.15 }}
-                        className="relative"
-                    >
-
-                        {/* Decorative Background */}
-                        <div className="absolute -right-5 -top-5 h-28 w-28 rounded-full border-[12px] border-[#F7931E]/10" />
-
-                        <div className="relative overflow-hidden rounded-[26px] border border-white bg-white p-5 shadow-[0_25px_70px_-20px_rgba(16,36,63,0.22)] sm:p-8">
-
-                            {/* Top Accent */}
-                            <div className="absolute left-0 top-0 h-1.5 w-full bg-[#F7931E]" />
-
-                            {/* FORM HEADER */}
-                            <div className="mb-7">
-                                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F7931E]">
-                                    Let's Discuss Your Project
-                                </span>
-
-                                <h2 className="mt-3 text-2xl font-extrabold leading-tight text-[#10243F] sm:text-3xl">
-                                    Get a Quick{" "}
-                                    <span className="text-[#F7931E]">Quotation</span>
-                                </h2>
-
-                          
-                            </div>
-
-                            {/* FORM */}
-                            <form action="" method="GET" className="space-y-4">
-
-                                <div className="grid gap-4 sm:grid-cols-2">
-
-                                    <div>
-                                       
-                                        <div className="relative">
-                                            <User size={17} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60" />
-                                            <input
-                                                type="text"
-                                                name="name"
-                                                placeholder="Enter your name"
-                                                required
-                                                className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                            />
-                                        </div>
-                                    </div>
-
-                                    <div>
-                                        
-                                        <div className="relative">
-                                            <Phone size={17} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60" />
-                                            <input
-                                                type="tel"
-                                                name="phone"
-                                                placeholder="Enter mobile number"
-                                                required
-                                                className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                            />
-                                        </div>
-                                    </div>
-
-                                </div>
-
-                                <div>
-                                    
-                                    <div className="relative">
-                                        <Mail size={17} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60" />
-                                        <input
-                                            type="email"
-                                            name="email"
-                                            placeholder="Enter your email"
-                                            required
-                                            className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                        />
-                                    </div>
-                                </div>
-
-                                <div>
-                                    <label className="mb-2 block text-xs font-bold text-[#334155]">
-                                        Select Rack Type*
-                                    </label>
-                                    <div className="relative">
-                                        <Layers3 size={17} className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60" />
-                                        <select
-                                            name="rack_type"
-                                            required
-                                            defaultValue=""
-                                            className="h-[52px] w-full appearance-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-10 text-sm text-gray-600 outline-none transition focus:border-[#F7931E] focus:bg-white"
-                                        >
-                                            <option value="" disabled>Select display rack type</option>
-                                            <option value="Supermarket Rack">Supermarket Rack</option>
-                                            <option value="Gondola Display Rack">Gondola Display Rack</option>
-                                            <option value="Grocery Rack">Grocery Rack</option>
-                                            <option value="Fruit and Vegetable Rack">Fruit and Vegetable Rack</option>
-                                            <option value="Clothing Rack">Clothing Rack</option>
-                                            <option value="Shoe Rack">Shoe Rack</option>
-                                            <option value="Pharmacy Rack">Pharmacy Rack</option>
-                                            <option value="Mobile and Electronic Rack">Mobile and Electronic Rack</option>
-                                            <option value="Beauty Display Rack">Beauty Display Rack</option>
-                                            <option value="Bakery Display Rack">Bakery Display Rack</option>
-                                            <option value="Wall Display Rack">Wall Display Rack</option>
-                                            <option value="Custom Display Rack">Custom Display Rack</option>
-                                            <option value="Other">Other</option>
-                                        </select>
-                                        <ChevronDown size={17} className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-gray-500" />
-                                    </div>
-                                </div>
-
-                                <div>
-                                   
-                                    <div className="relative">
-                                        <MessageSquareText size={17} className="absolute left-4 top-4 text-[#12469C]/60" />
-                                        <textarea
-                                            name="requirements"
-                                            rows={3}
-                                            placeholder="Tell us about your requirements..."
-                                            required
-                                            className="w-full resize-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] py-3.5 pl-11 pr-4 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white"
-                                        />
-                                    </div>
-                                </div>
-
-                                {/* SUBMIT BUTTON */}
-                                <button
-                                    type="submit"
-                                    className="group flex h-[56px] w-full items-center justify-center gap-3 rounded-xl bg-[#F7931E] text-sm font-extrabold text-white shadow-lg shadow-orange-500/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#E77F0B] hover:shadow-xl"
-                                >
-                                    Submit Your Enquiry
-                                    <ArrowRight size={19} className="transition-transform group-hover:translate-x-1" />
-                                </button>
-
-                                <p className="text-center text-xs text-gray-500">
-                                    Share your requirements and our team will get in touch with you.
-                                </p>
-
-                            </form>
-                        </div>
-                    </motion.div>
-
-                </Container>
-            </section>
 
 
 

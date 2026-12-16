@@ -22,6 +22,7 @@ import Products from "@/components/Products";
 import Categories from "@/components/Categories";
 import Industries from "@/components/Industries";
 import Popup from "@/components/Popup";
+import ContactInquiryForm from "@/components/ContactInquiryForm";
 /* ------------------------------------------------------------------
    Display Rack Manufacturer in India
    Arya Insulation Pvt. Ltd. | React + Tailwind (Next.js compatible)
@@ -447,8 +448,8 @@ const scrollCategories = (direction) => {
                 viewport={{ once: true, amount: 0.12 }}
             >
                 {/* Background Decorations */}
-                <div className="pointer-events-none absolute -right-20 -top-32 h-[250px] w-[450px] rounded-full border border-[#12469C]/10" />
-                <div className="pointer-events-none absolute -right-10 -top-20 h-[250px] w-[350px] rounded-full border border-[#12469C]/10" />
+                <div className="pointer-events-none absolute -right-20 -top-32 w-[450px] rounded-full border border-[#12469C]/10" />
+                <div className="pointer-events-none absolute -right-10 -top-20  w-[350px] rounded-full border border-[#12469C]/10" />
                 <div className="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-[#F7931E]/5 blur-3xl" />
 
                 <Container className="relative z-10 grid gap-12 py-12 sm:py-16 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14 lg:py-24">
@@ -508,9 +509,7 @@ const scrollCategories = (direction) => {
                                 <ArrowRight size={17} />
                             </PrimaryButton>
 
-                            <GhostButton onClick={openInquiry}>
-                                Talk to Our Team
-                            </GhostButton>
+                          
                         </motion.div>
                     </motion.div>
 
@@ -530,149 +529,23 @@ const scrollCategories = (direction) => {
                             },
                         }}
                     >
-                        <div className="relative overflow-hidden rounded-2xl border border-[#12469C]/10 bg-white p-5 shadow-[0_25px_65px_-25px_rgba(18,52,122,0.25)] sm:rounded-3xl sm:p-7 lg:p-8">
 
-                            {/* Form Top Accent */}
-                            <div
-                                className="absolute left-0 top-0 h-1.5 w-full"
-                                style={{ background: C.orange }}
-                            />
 
                             {/* FORM HEADING */}
                             <div className="mb-6">
-                                <span className="text-xs font-bold uppercase tracking-[0.18em] text-[#F7931E]">
-                                    Get a Quick Quote
-                                </span>
+                              
 
-                                <h2
-                                    className="font-heading mt-3 !text-2xl font-extrabold leading-tight sm:text-3xl"
-                                    style={{ color: C.navy }}
-                                >
-                                    Setting up a new store?{" "}
-                                    <span style={{ color: C.orange }}>
-                                        Send us:
-                                    </span>
-                                </h2>
+                              
 
 
                             </div>
 
-                            <form
-                                action={QUOTE_URL}
-                                method="GET"
-                                className="space-y-2"
-                            >
-                                {/* NAME + PHONE */}
-                                <div className="grid gap-4 sm:grid-cols-2">
-                                    <div className="relative">
-                                        <User
-                                            size={18}
-                                            className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                                        />
-                                        <input
-                                            type="text"
-                                            name="name"
-                                            placeholder="Your Name*"
-                                            required
-                                            className="h-[54px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-4 text-sm text-gray-800 outline-none transition placeholder:text-gray-500 focus:border-[#F58220] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                        />
-                                    </div>
-
-                                    <div className="relative">
-                                        <Phone
-                                            size={18}
-                                            className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                                        />
-                                        <input
-                                            type="tel"
-                                            name="phone"
-                                            placeholder="Mobile Number*"
-                                            required
-                                            className="h-[54px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-4 text-sm text-gray-800 outline-none transition placeholder:text-gray-500 focus:border-[#F58220] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                        />
-                                    </div>
-                                </div>
-
-                                {/* EMAIL */}
-                                <div className="relative">
-                                    <Mail
-                                        size={18}
-                                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                                    />
-                                    <input
-                                        type="email"
-                                        name="email"
-                                        placeholder="Your Email*"
-                                        required
-                                        className="h-[54px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-4 text-sm text-gray-800 outline-none transition placeholder:text-gray-500 focus:border-[#F58220] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                    />
-                                </div>
-
-                                {/* RACK TYPE */}
-                                <div className="relative">
-                                    <Layers3
-                                        size={18}
-                                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                                    />
-
-                                    <select
-                                        name="rack_type"
-                                        required
-                                        defaultValue=""
-                                        className="h-[54px] w-full appearance-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-10 text-sm text-gray-600 outline-none transition focus:border-[#F58220] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                    >
-                                        <option value="" disabled>
-                                            Select Display Rack Type*
-                                        </option>
-                                        <option value="Wall Display Rack">Wall Display Rack</option>
-                                        <option value="Gondola Display Rack">Gondola Display Rack</option>
-                                        <option value="Supermarket Rack">Supermarket Rack</option>
-                                        <option value="Retail Display Rack">Retail Display Rack</option>
-                                        <option value="Departmental Store Rack">Departmental Store Rack</option>
-                                        <option value="Custom Display Rack">Custom Display Rack</option>
-                                        <option value="Other">Other</option>
-                                    </select>
-
-                                    <span className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-gray-500">
-                                        <ArrowRight size={16} className="rotate-90" />
-                                    </span>
-                                </div>
-
-                                {/* REQUIREMENTS */}
-                                <div className="relative">
-                                    <MessageSquareText
-                                        size={18}
-                                        className="absolute left-4 top-4 text-[#12469C]/60"
-                                    />
-
-                                    <textarea
-                                        name="requirements"
-                                        rows={3}
-                                        placeholder="Your Requirements*"
-                                        required
-                                        className="w-full resize-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] py-4 pl-11 pr-4 text-sm text-gray-800 outline-none transition placeholder:text-gray-500 focus:border-[#F58220] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                                    />
-                                </div>
-
-                                {/* SUBMIT */}
-                                <button
-                                    type="submit"
-                                    className="group flex h-[58px] w-full items-center justify-center gap-3 rounded-xl text-base font-bold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
-                                    style={{ background: C.orange }}
-                                >
-                                    Submit Enquiry
-
-                                    <ArrowRight
-                                        size={19}
-                                        className="transition-transform duration-300 group-hover:translate-x-1"
-                                    />
-                                </button>
-
-                                <p className="text-center text-xs text-gray-500">
-                                    Share your details and our team will get in touch with you.
-                                </p>
-                            </form>
-                        </div>
+                            <ContactInquiryForm
+                                idPrefix="india-manufacturer"
+                                place="India"
+                                variant="inline"
+                            />
+              
                     </motion.aside>
 
                 </Container>
@@ -894,12 +767,117 @@ const scrollCategories = (direction) => {
             {/* ---------------------------- INDUSTRIES --------------------------- */}
             <Industries />
 
+                        {/* ----------------------------- LOCATIONS --------------------------- */}
+
+            
+<section
+    
+    className="relative overflow-hidden py-17 sm:py-15 bg-[#0B2960] !text-white"
+>
+    {/* Background Decorations */}
+    <div className="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-[#12469C]/5 blur-3xl" />
+    <div className="pointer-events-none absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-[#f7931e]/10 blur-3xl" />
+
+    <Container>
+        <div className="relative">
+          
+
+            {/* Location Heading */}
+            <div className=" mb-6 flex flex-wrap items-center justify-between gap-4">
+                <div>
+                    <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#F7931E]">
+                        Explore by location
+                    </span>
+
+                    <h3
+                        className="font-heading mt-2 text-[30px] font-extrabold sm:text-2xl !text-white"
+                       
+                    >
+                        Display Rack Locations in 
+                    </h3>
+                </div>
+
+                <div className="flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2">
+                    <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
+                    <span className="text-xs font-semibold text-[#44586F] sm:text-sm">
+                        Serving Across Delhi
+                    </span>
+                </div>
+            </div>
+
+            {/* Delhi Location Cards */}
+            <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
+                {locations.map(([city, d, href], i) => (
+                    <a
+                        key={city}
+                        href={href}
+                        className="group relative flex min-h-full flex-col overflow-hidden rounded-2xl border bg-white p-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_-20px_rgba(18,70,156,0.25)] sm:rounded-3xl sm:p-6"
+                        style={{ borderColor: C.line }}
+                    >
+                        {/* Top Accent */}
+                        <div
+                            className="absolute left-0 top-0 h-1 w-0 transition-all duration-500 group-hover:w-full"
+                            style={{ background: C.orange }}
+                        />
+
+                        {/* Number + Icon */}
+                        <div className="flex items-center justify-between">
+                            <span className="font-heading text-xs font-extrabold tracking-widest text-[#12469C]/30">
+                                {String(i + 1).padStart(2, "0")}
+                            </span>
+
+                            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF3E5] transition-all duration-300 group-hover:rotate-6 group-hover:bg-[#f7931e] sm:h-12 sm:w-12">
+                                <MapPin
+                                    size={21}
+                                    className="text-[#F7931E] transition-colors group-hover:text-white"
+                                />
+                            </div>
+                        </div>
+
+                        {/* Location Name */}
+                        <h3
+                            className="font-heading mt-5 text-[14px] font-extrabold leading-snug transition-colors group-hover:text-[#F7931E] sm:mt-7 sm:text-[17px]"
+                            style={{ color: C.navy }}
+                        >
+                            Display Rack Manufacturer in {city}
+                        </h3>
+
+                        {/* Description */}
+                        <p className="mt-3 text-[12px] leading-relaxed text-[#44586F] sm:text-[14px]">
+                            {d}
+                        </p>
+
+                        {/* Bottom Link */}
+                        <div
+                            className="mt-auto mt-5 flex items-center justify-between border-t pt-4"
+                            style={{ borderColor: C.line }}
+                        >
+                            <span className="text-[11px] font-bold text-[#12469C] sm:text-sm">
+                                Explore Location
+                            </span>
+
+                            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#12469C]/5 transition-all duration-300 group-hover:translate-x-1 group-hover:bg-[#f7931e]">
+                                <ArrowRight
+                                    size={16}
+                                    className="text-[#12469C] transition-colors group-hover:text-white"
+                                />
+                            </span>
+                        </div>
+                    </a>
+                ))}
+            </div>
+
+            
+        </div>
+    </Container>
+</section>
+
             {/* ---------------------- CHOOSING A MANUFACTURER --------------------- */}
 
 
             <section
-                style={{ background: C.soft }}
-                className="relative overflow-hidden py-12 sm:py-14"
+        
+                className="relative overflow-hidden py-12 sm:py-14 bg-gray-200"
             >
                 {/* Background Decorations */}
                 <div className="pointer-events-none absolute -right-20 top-0 h-72 w-72 rounded-full bg-[#12469C]/5 blur-3xl" />
@@ -977,145 +955,14 @@ const scrollCategories = (direction) => {
 
 
 
-            {/* ----------------------------- LOCATIONS --------------------------- */}
 
-            <section
-                style={{ background: C.soft }}
-                className="relative overflow-hidden py-16 sm:py-24"
-            >
-                {/* Background Decorations */}
-                <div className="pointer-events-none absolute -right-20 top-10 h-72 w-72 rounded-full bg-[#12469C]/5 blur-3xl" />
-                <div className="pointer-events-none absolute -bottom-20 -left-20 h-72 w-72 rounded-full bg-[#f7931e]/10 blur-3xl" />
 
-                <Container>
-                    <div className="relative">
-                        <SectionHead
-                            title="Display Rack Enquiries from Across India"
-                            intro="Indian retailers operate in varied set-ups. Whether you are opening a supermarket, grocery store or retail space in a metro, the first task is to determine the right type of retail shelving for your operation. We accept requests for retail racks from locations across India. Delivery, logistics and contract details are verified depending on the location and nature of the order."
-                        />
-
-                        {/* Location Heading */}
-                        <div className="mt-12 mb-6 flex flex-wrap items-center justify-between gap-4">
-                            <div>
-                                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#F7931E]">
-                                    Explore by location
-                                </span>
-                                <h3
-                                    className="font-heading mt-2 text-xl font-extrabold sm:text-2xl"
-                                    style={{ color: C.navy }}
-                                >
-                                    Our Location Pages
-                                </h3>
-                            </div>
-
-                            <div className="flex items-center gap-2 rounded-full border border-[#12469C]/10 bg-white px-4 py-2">
-                                <span className="h-2 w-2 animate-pulse rounded-full bg-green-500" />
-                                <span className="text-xs font-semibold text-[#44586F] sm:text-sm">
-                                    Serving Across India
-                                </span>
-                            </div>
-                        </div>
-
-                        {/* Location Cards */}
-                        <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
-                            {locations.map(([city, d, href], i) => (
-                                <a
-                                    key={city}
-                                    href={href}
-                                    className="group relative flex min-h-full flex-col overflow-hidden rounded-2xl border bg-white p-4 transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_45px_-20px_rgba(18,70,156,0.25)] sm:rounded-3xl sm:p-6"
-                                    style={{ borderColor: C.line }}
-                                >
-                                    {/* Top Accent */}
-                                    <div
-                                        className="absolute left-0 top-0 h-1 w-0 transition-all duration-500 group-hover:w-full"
-                                        style={{ background: C.orange }}
-                                    />
-
-                                    {/* Number + Icon */}
-                                    <div className="flex items-center justify-between">
-                                        <span className="font-heading text-xs font-extrabold tracking-widest text-[#12469C]/30">
-                                            {String(i + 1).padStart(2, "0")}
-                                        </span>
-
-                                        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF3E5] transition-all duration-300 group-hover:rotate-6 group-hover:bg-[#f7931e] sm:h-12 sm:w-12">
-                                            <MapPin
-                                                size={21}
-                                                className="text-[#F7931E] transition-colors group-hover:text-white"
-                                            />
-                                        </div>
-                                    </div>
-
-                                    {/* City Name */}
-                                    <h3
-                                        className="font-heading mt-5 text-[14px] font-extrabold leading-snug transition-colors group-hover:text-[#F7931E] sm:mt-7 sm:text-[17px]"
-                                        style={{ color: C.navy }}
-                                    >
-                                        Display Rack Manufacturer in {city}
-                                    </h3>
-
-                                    {/* Description */}
-                                    <p className="mt-3 text-[12px] leading-relaxed text-[#44586F] sm:text-[14px]">
-                                        {d}
-                                    </p>
-
-                                    {/* Bottom Link */}
-                                    <div
-                                        className="mt-auto flex items-center justify-between border-t pt-4 mt-5"
-                                        style={{ borderColor: C.line }}
-                                    >
-                                        <span className="text-[11px] font-bold text-[#12469C] sm:text-sm">
-                                            Explore Location
-                                        </span>
-
-                                        <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#12469C]/5 transition-all duration-300 group-hover:translate-x-1 group-hover:bg-[#f7931e]">
-                                            <ArrowRight
-                                                size={16}
-                                                className="text-[#12469C] transition-colors group-hover:text-white"
-                                            />
-                                        </span>
-                                    </div>
-                                </a>
-                            ))}
-                        </div>
-
-                        {/* Bottom Information Banner */}
-                        <div className="mt-8 overflow-hidden rounded-2xl bg-[#102C59] p-5 sm:mt-10 sm:rounded-3xl sm:p-8">
-                            <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
-                                <div className="flex items-start gap-4">
-                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10 text-[#F7931E] sm:h-14 sm:w-14">
-                                        <MapPin size={25} />
-                                    </div>
-
-                                    <div>
-                                        <h3 className="font-heading text-base font-bold !text-white sm:text-xl">
-                                            Looking for Display Racks in Your City?
-                                        </h3>
-                                        <p className="mt-2 max-w-2xl text-xs leading-relaxed !text-white sm:text-sm">
-                                            For locations outside these cities, share your PIN code and
-                                            order requirements to check supply feasibility.
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <button
-                                    type="button"
-                                    onClick={openInquiry}
-                                    className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#f7931e] px-6 py-3 text-sm font-bold text-white transition-all hover:bg-white hover:text-[#102C59]"
-                                >
-                                    Send Your Enquiry
-                                    <ArrowRight size={17} />
-                                </button>
-                            </div>
-                        </div>
-                    </div>
-                </Container>
-            </section>
 
 
             {/* ------------------------------ PROCESS ---------------------------- */}
 
             <section className="relative overflow-hidden bg-gradient-to-b from-white to-[#f3f6fc] 
-py-14 sm:py-20">
+py-14 sm:py-10">
                 <Container>
                     <SectionHead
                         title="How to Get the Right Display Rack for Your Business"
@@ -1155,7 +1002,7 @@ py-14 sm:py-20">
                                 </h3>
 
                                 {/* Description */}
-                                <p className="mt-3 text-[12px] leading-relaxed text-[#44586F] sm:text-[14px]">
+                                <p className="mt-3 text-[12px] leading-relaxed text-[#44586F]">
                                     {d}
                                 </p>
 

@@ -15,6 +15,7 @@ import {
 import Link from "next/link";
 import Products from "@/components/Products";
 import Popup from "@/components/Popup";
+import ContactInquiryForm from "@/components/ContactInquiryForm";
 
 /* =====================================================
    CONTACT DETAILS
@@ -633,135 +634,11 @@ export default function Ghaziabad() {
                 </p>
               </div>
 
-              <form action="" method="GET" className="space-y-4">
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <div className="relative">
-                    <User
-                      size={17}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                    />
-
-                    <input
-                      type="text"
-                      name="name"
-                      placeholder="Enter your name"
-                      required
-                      className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                    />
-                  </div>
-
-                  <div className="relative">
-                    <Phone
-                      size={17}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                    />
-
-                    <input
-                      type="tel"
-                      name="phone"
-                      placeholder="Mobile number"
-                      required
-                      className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                    />
-                  </div>
-                </div>
-
-                <div className="relative">
-                  <Mail
-                    size={17}
-                    className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                  />
-
-                  <input
-                    type="email"
-                    name="email"
-                    placeholder="Enter your email"
-                    required
-                    className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-3 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white focus:ring-2 focus:ring-orange-100"
-                  />
-                </div>
-
-                <div>
-                  <label className="mb-2 block text-xs font-bold text-[#334155]">
-                    Select Rack Type*
-                  </label>
-
-                  <div className="relative">
-                    <Layers3
-                      size={17}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 text-[#12469C]/60"
-                    />
-
-                    <select
-                      name="rack_type"
-                      required
-                      defaultValue=""
-                      className="h-[52px] w-full appearance-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-10 text-sm text-gray-600 outline-none transition focus:border-[#F7931E] focus:bg-white"
-                    >
-                      <option value="" disabled>
-                        Select display rack type
-                      </option>
-
-                      {RACK_TYPES.map((rack) => (
-                        <option key={rack.title} value={rack.title}>
-                          {rack.title}
-                        </option>
-                      ))}
-
-                      <option value="Custom Display Rack">
-                        Custom Display Rack
-                      </option>
-                      <option value="Other">Other</option>
-                    </select>
-
-                    <ChevronDown
-                      size={17}
-                      className="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-gray-500"
-                    />
-                  </div>
-                </div>
-
-                <div className="relative">
-                  <MapPin
-                    size={17}
-                    className="absolute left-4 top-4 text-[#12469C]/60"
-                  />
-
-                  <input
-                    type="text"
-                    name="location"
-                    placeholder="Ghaziabad area / delivery PIN code"
-                    className="h-[52px] w-full rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] pl-11 pr-4 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white"
-                  />
-                </div>
-
-                <div className="relative">
-                  <MessageSquareText
-                    size={17}
-                    className="absolute left-4 top-4 text-[#12469C]/60"
-                  />
-
-                  <textarea
-                    name="requirements"
-                    rows={3}
-                    placeholder="Tell us about your requirements..."
-                    required
-                    className="w-full resize-none rounded-xl border border-[#DCE4EF] bg-[#F8FAFD] py-3.5 pl-11 pr-4 text-sm text-gray-800 outline-none transition focus:border-[#F7931E] focus:bg-white"
-                  />
-                </div>
-
-                <button
-                  type="submit"
-                  className="group flex h-[56px] w-full items-center justify-center gap-3 rounded-xl bg-[#F7931E] text-sm font-extrabold text-white shadow-lg shadow-orange-500/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#E77F0B]"
-                >
-                  Submit Your Enquiry
-                  <ArrowRight size={19} />
-                </button>
-
-                <p className="text-center text-xs text-black">
-                  Share your requirements and our team will get in touch.
-                </p>
-              </form>
+              <ContactInquiryForm
+                idPrefix="ghaziabad-manufacturer"
+                place="Ghaziabad"
+                variant="inline"
+              />
             </div>
           </motion.div>
         </Container>
